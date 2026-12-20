@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d0a">
+<title>Personnel Database | Classified Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#090d0a;--panel:#101711;--panel2:#141e17;--line:#293b30;
+  --green:#8fbd9b;--green2:#547d60;--cream:#e2e8df;--muted:#87958a;
+  --gold:#c5a46d;--red:#b85d55;--mono:"DM Mono",monospace;
+  --sans:"IBM Plex Sans",sans-serif;--display:"Special Elite",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font:15px/1.65 var(--sans);min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.14;z-index:0;background-image:radial-gradient(#a6c4ad 0.55px,transparent .55px);background-size:5px 5px}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 50% 0%,rgba(73,116,82,.14),transparent 58%)}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:var(--green);text-decoration-color:#547d60;text-underline-offset:3px}
+a:hover{color:#d2e8d7}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.shell{position:relative;z-index:1;max-width:1120px;margin:auto;padding:24px 24px 70px}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:0 0 17px;border-bottom:1px solid var(--line);font:11px var(--mono);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.live{display:flex;align-items:center;gap:8px}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px #8fbd9b}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0 25px}
+.brand{display:flex;align-items:center;gap:14px}
+.brandmark{width:42px;height:42px;border:1px solid var(--green2);display:grid;place-items:center;color:var(--green);font:20px var(--display);transform:rotate(-3deg)}
+.brand h1{font:20px var(--display);letter-spacing:.08em;margin:0;color:var(--cream)}
+.brand p{font:10px var(--mono);letter-spacing:.16em;color:var(--muted);margin:4px 0 0}
+.header-meta{text-align:right;font:10px/1.8 var(--mono);color:var(--muted);letter-spacing:.08em}
+.header-meta strong{color:var(--gold);font-weight:400}
+.hero{position:relative;border:1px solid var(--line);background:linear-gradient(115deg,rgba(20,30,23,.97),rgba(12,17,13,.94));padding:38px 42px;margin-bottom:22px;overflow:hidden}
+.hero:after{content:"ARCHIVE / 001";position:absolute;right:28px;top:24px;color:#536b58;font:10px var(--mono);letter-spacing:.16em}
+.hero-kicker{font:10px var(--mono);letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-bottom:13px}
+.hero h2{font:clamp(30px,5vw,48px)/1.12 var(--display);font-weight:400;max-width:650px;margin:0 0 12px;color:#e8eee7}
+.hero p{margin:0;color:#a6b2a8;max-width:570px;font-size:14px}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:20px 0 16px}
+.filters{display:flex;gap:7px;flex-wrap:wrap}
+.filter{background:#0d130f;border:1px solid var(--line);color:#a9b7ac;padding:8px 13px;font:11px var(--mono);letter-spacing:.04em;transition:.18s}
+.filter:hover{border-color:var(--green2);color:var(--cream)}
+.filter[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#0a110c}
+.actions{display:flex;gap:9px;align-items:center}
+.search{width:190px;background:#0d130f;border:1px solid var(--line);padding:9px 11px;color:var(--cream);font:11px var(--mono)}
+.search::placeholder{color:#647268}
+.random{border:1px solid var(--green);background:var(--green);color:#0a110c;padding:10px 17px;font:12px var(--mono);letter-spacing:.08em;font-weight:500;transition:.18s}
+.random:hover{background:#b4d5bd;transform:translateY(-1px)}
+.random span{font-size:15px;margin-left:8px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 20px}
+.stat{border:1px solid var(--line);background:rgba(16,23,17,.72);padding:12px 15px}
+.stat label{display:block;color:var(--muted);font:9px var(--mono);letter-spacing:.13em;text-transform:uppercase}
+.stat strong{display:block;color:var(--cream);font:20px var(--display);margin-top:3px}
+.dossier{position:relative;border:1px solid #496650;background:linear-gradient(135deg,#121b15,#0d130f);padding:26px;display:grid;grid-template-columns:235px minmax(0,1fr);gap:30px;box-shadow:0 18px 55px rgba(0,0,0,.24);animation:appear .32s ease-out}
+.dossier:before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--green2)}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.photo-wrap{position:relative}
+.photo{aspect-ratio:3/4;background:#080d09;border:1px solid #3a5140;position:relative;overflow:hidden}
+.photo img,.photo svg{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.75) contrast(1.05)}
+.photo:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 65%,rgba(0,0,0,.35))}
+.placeholder{height:100%;display:grid;place-items:center;background:linear-gradient(145deg,#18251b,#080d09);color:#52745a}
+.placeholder svg{width:76%;height:76%}
+.photo-stamp{position:absolute;left:12px;bottom:13px;border:1px solid var(--gold);color:var(--gold);background:rgba(8,13,9,.88);padding:3px 8px;font:9px var(--mono);letter-spacing:.12em;transform:rotate(-4deg);z-index:2}
+.file-number{display:flex;justify-content:space-between;margin-top:12px;color:var(--muted);font:9px var(--mono);letter-spacing:.08em}
+.file-number strong{color:var(--gold);font-weight:400}
+.file-main{min-width:0}
+.file-top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}
+.eyebrow{font:10px var(--mono);letter-spacing:.15em;color:var(--gold);text-transform:uppercase}
+.status{border:1px solid var(--red);color:#d58a82;padding:3px 8px;font:9px var(--mono);letter-spacing:.08em;white-space:nowrap}
+.status.ok{border-color:var(--green2);color:var(--green)}
+.name{font:clamp(30px,4vw,42px)/1.08 var(--display);font-weight:400;margin:0 0 7px;color:#edf2eb}
+.years{font:11px var(--mono);color:var(--muted);letter-spacing:.06em}
+.tagline{font-size:15px;color:#c4d0c5;margin:17px 0 22px;max-width:650px}
+.bio{display:grid;gap:15px}
+.bio p{margin:0;color:#b6c1b8;font-size:14px;line-height:1.8}
+.bio-block{padding-left:14px;border-left:1px solid #405745}
+.bio-block .source-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.source-link{font:9px var(--mono);border:1px solid #344a39;padding:3px 7px;text-decoration:none;color:#9fc4a8}
+.source-link:hover{border-color:var(--green);color:var(--cream)}
+.bottom-row{grid-column:1/-1;border-top:1px solid var(--line);padding-top:17px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag-chip{font:9px var(--mono);color:#8fa394;border:1px solid #2d4032;padding:3px 7px}
+.sources-toggle{background:transparent;border:0;color:var(--green);font:11px var(--mono);padding:5px 0}
+.sources-toggle:hover{color:var(--cream)}
+.sources{grid-column:1/-1;border-top:1px dashed var(--line);padding-top:14px;display:none}
+.sources.open{display:block}
+.sources h3{font:15px var(--display);font-weight:400;margin:0 0 12px;color:var(--cream)}
+.source-list{margin:0;padding-left:22px;display:grid;gap:12px}
+.source-list li{padding-left:4px;color:#9eaca1;font-size:12px}
+.source-list a{font-size:12px}
+.source-state{font:9px var(--mono);margin-left:8px;color:var(--red)}
+.source-state.ok{color:var(--green)}
+.quote{display:block;color:#78877c;font-size:11px;margin-top:3px}
+.empty{border:1px dashed var(--line);padding:55px 20px;text-align:center;color:var(--muted);font:12px var(--mono)}
+.empty strong{display:block;font:22px var(--display);color:var(--cream);font-weight:400;margin-bottom:8px}
+.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:25px;padding-top:14px;border-top:1px solid var(--line);color:#637166;font:9px var(--mono);letter-spacing:.08em}
+@media(max-width:700px){
+ .shell{padding:16px 14px 45px}.hero{padding:30px 22px}.hero:after{display:none}
+ header{align-items:flex-start}.header-meta{font-size:9px}
+ .toolbar{align-items:stretch}.filters{width:100%}.actions{width:100%}.search{flex:1;min-width:0}
+ .dossier{grid-template-columns:1fr;padding:19px;gap:20px}
+ .photo-wrap{max-width:220px;margin:auto;width:100%}
+ .bottom-row,.sources{grid-column:1}
+}
+@media(max-width:420px){.brand h1{font-size:16px}.brandmark{width:36px;height:36px}.header-meta{display:none}.stats{gap:6px}.stat{padding:10px}.stat strong{font-size:17px}.filter{padding:7px 9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="topline"><div class="live"><i class="dot"></i> SYSTEM ONLINE <span>·</span> PUBLIC RECORDS UNIT</div><div>ACCESS LEVEL: OPEN / 01</div></div>
+  <header>
+    <div class="brand"><div class="brandmark">A</div><div><h1>PERSONNEL DATABASE</h1><p>THE HUMAN HISTORY ARCHIVE</p></div></div>
+    <div class="header-meta">ARCHIVE STATUS<br><strong>OPERATIONAL</strong> &nbsp; / &nbsp; 2026</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-kicker">RECORDS DIVISION / RANDOM ACCESS</div>
+    <h2>Her insanın<br>bir hikâyesi var.</h2>
+    <p>Arşivden rastgele bir dosya aç. Bilimden tarihe, tarihten iş dünyasına uzanan gerçek hayatları ve dayandıkları kaynakları keşfet.</p>
+  </section>
+
+  <div class="toolbar">
+    <div class="filters" id="groups" role="group" aria-label="Kategori seç"></div>
+    <div class="actions"><input class="search" id="search" type="search" placeholder="Dosyada ara..." aria-label="Kişilerde ara"><button class="random" id="go">DOSYA AÇ <span>↗</span></button></div>
+  </div>
+
+  <section class="stats" aria-label="Arşiv istatistikleri">
+    <div class="stat"><label>Toplam kayıt</label><strong id="total">—</strong></div>
+    <div class="stat"><label>Kategori</label><strong id="category-count">—</strong></div>
+    <div class="stat"><label>Onaylı kaynak</label><strong id="verified">—</strong></div>
+  </section>
+
+  <main id="out" aria-live="polite"><div class="empty"><strong>Arşiv beklemede</strong>İlk dosyayı açmak için yukarıdaki butonu kullan.</div></main>
+  <footer class="footer"><span>PERSONNEL DATABASE / ARCHIVE INTERFACE</span><span>ALL RECORDS SUBJECT TO SOURCE VERIFICATION</span></footer>
+</div>
+
+<script src="people.js"></script>
+<script>
+(function(){
+  const people=window.PEOPLE||[], groups=window.GROUPS||[];
+  let selected="Hepsi", current=null, previous=null;
+  const $groups=document.getElementById("groups"), $out=document.getElementById("out");
+  const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return u}};
+  const filtered=()=>people.filter(p=>(selected==="Hepsi"||p.group===selected)&&(!document.getElementById("search").value.trim()||[p.name,p.group,p.tagline,...(p.tags||[])].join(" ").toLocaleLowerCase("tr").includes(document.getElementById("search").value.trim().toLocaleLowerCase("tr"))));
+  function renderGroups(){
+    $groups.innerHTML=["Hepsi",...groups].map(g=>`<button class="filter" data-group="${esc(g)}" aria-pressed="${g===selected}">${esc(g)}</button>`).join("");
+  }
+  function stats(){
+    document.getElementById("total").textContent=people.length.toString().padStart(2,"0");
+    document.getElementById("category-count").textContent=groups.length.toString().padStart(2,"0");
+    const all=people.reduce((n,p)=>n+(p.sources||[]).filter(s=>s.verified).length,0);
+    document.getElementById("verified").textContent=all.toString().padStart(2,"0");
+  }
+  function fileNo(name){let h=0;for(let i=0;i<name.length;i++)h=(h*31+name.charCodeAt(i))%89999;return 10000+h}
+  function pick(){
+    const pool=filtered();
+    if(!pool.length){$out.innerHTML='<div class="empty"><strong>Kayıt bulunamadı</strong>Bu filtrelerle eşleşen bir dosya yok.</div>';return}
+    let choices=pool.filter(p=>p.name!==previous);
+    if(!choices.length)choices=pool;
+    const p=choices[Math.floor(Math.random()*choices.length)];
+    previous=p.name;current=p;show(p);
+  }
+  function show(p){
+    const sources=p.sources||[], verified=sources.filter(s=>s.verified).length;
+    const all=sources.length>=3&&verified===sources.length;
+    const photo=p.photo?`<img src="${esc(p.photo)}" alt="${esc(p.name)} fotoğrafı">`:`<div class="placeholder"><svg viewBox="0 0 120 160" aria-hidden="true"><circle cx="60" cy="52" r="25" fill="currentColor" opacity=".65"/><path d="M12 160c4-42 20-61 48-61s44 19 48 61" fill="currentColor" opacity=".65"/></svg></div><div class="photo-stamp">TEMSİLİ GÖRSEL</div>`;
+    const paras=(p.paragraphs||[]).map(pa=>{
+      const links=(pa.src||[]).map(i=>sources[i]?`<a class="source-link" href="${esc(sources[i].url)}" target="_blank" rel="noopener noreferrer">[${i+1}] ${esc(host(sources[i].url))}</a>`:"").join("");
+      return `<div class="bio-block"><p>${esc(pa.text)}</p><div class="source-links">${links}</div></div>`;
+    }).join("");
+    const tags=(p.tags||[]).map(t=>`<span class="tag-chip">#${esc(t)}</span>`).join("");
+    const list=sources.map((s,i)=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a><span class="source-state ${s.verified?"ok":""}">${s.verified?"ONAYLANDI":"DOĞRULANMADI"}</span><span class="quote">${s.quote?"Alıntı: “"+esc(s.quote)+"”":"Alıntı eklenmemiş."}</span></li>`).join("");
+    $out.innerHTML=`<article class="dossier">
+      <div class="photo-wrap"><div class="photo">${photo}</div><div class="file-number"><span>RECORD ID</span><strong>#${fileNo(p.name)}</strong></div></div>
+      <div class="file-main">
+        <div class="file-top"><span class="eyebrow">${esc(p.group||"UNCLASSIFIED")} / PERSONNEL FILE</span><span class="status ${all?"ok":""}">${all?"✓ VERIFIED":"UNDER REVIEW"}</span></div>
+        <h2 class="name">${esc(p.name)}</h2><div class="years">${esc(p.years||"")}</div>
+        <p class="tagline">${esc(p.tagline||"")}</p>
+        <div class="bio">${paras}</div>
+      </div>
+      <div class="bottom-row"><div class="tags">${tags}</div><button class="sources-toggle" id="sources-toggle">KAYNAK DOSYASI &nbsp;[ ${sources.length} ] &nbsp;＋</button></div>
+      <section class="sources" id="sources"><h3>Kaynak kayıtları <span style="color:var(--muted);font:10px var(--mono)">/ ${verified} ONAYLI · ${sources.length-verified} BEKLEMEDE</span></h3><ol class="source-list">${list}</ol></section>
+    </article>`;
+    document.getElementById("sources-toggle").addEventListener("click",()=>{
+      const panel=document.getElementById("sources"),open=panel.classList.toggle("open");
+      document.getElementById("sources-toggle").innerHTML=`KAYNAK DOSYASI &nbsp;[ ${sources.length} ] &nbsp;${open?"−":"＋"}`;
+    });
+  }
+  $groups.addEventListener("click",e=>{const b=e.target.closest("[data-group]");if(!b)return;selected=b.dataset.group;renderGroups();});
+  document.getElementById("go").addEventListener("click",pick);
+  document.getElementById("search").addEventListener("input",()=>{if(current&&!filtered().some(p=>p.name===current.name)){$out.innerHTML='<div class="empty"><strong>Arama hazır</strong>Eşleşen kişiyi görmek için DOSYA AÇ butonuna bas.</div>';}});
+  renderGroups();stats();
+})();
+</script>
+</body>
+</html>
