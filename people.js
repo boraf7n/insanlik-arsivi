@@ -28,11 +28,11 @@ window.PEOPLE = [
     group: "Bilim insanı",
     years: "1946 –",
     tagline: "Mardin'in Savur ilçesinden Nobel'e uzanan bir DNA onarımı hikâyesi.",
-    photo: null,
+    photo: "sancar.jpg",
     tags: ["bilim insanı", "hekim", "akademisyen", "Nobel ödüllü"],
     paragraphs: [
       { text: "Aziz Sancar 8 Eylül 1946'da Mardin'in Savur ilçesinde, sekiz çocuklu bir ailenin yedincisi olarak doğdu. Ailesi alt-orta gelirliydi; anne babası okula gitmemişti ama çocuklarının eğitimini önemsiyordu.", src: [0, 1, 3] },
-      { text: "İlk ve orta öğrenimini büyük ölçüde Savur'da yaptı. İlçede lise olmadığı için liseyi Mardin'de okudu. O yıllarda tek tutkusu ders değildi: lisede ve yerel takımlarda kaleciydi, refleksleriyle öne çıkıyordu.", src: [0, 3], },
+      { text: "İlk ve orta öğrenimini büyük ölçüde Savur'da yaptı. İlçede lise olmadığı için liseyi Mardin'de okudu. O yıllarda tek tutkusu ders değildi: lisede ve yerel takımlarda kaleciydi, refleksleriyle öne çıkıyordu.", src: [0, 3] },
       { text: "1969'da İstanbul Üniversitesi Tıp Fakültesi'nden mezun oldu. Sonraki yıllarda ABD'de çalışmalarını sürdürdü ve DNA'nın hasar gördüğünde hücre tarafından nasıl onarıldığını inceledi.", src: [2] },
       { text: "2015'te Tomas Lindahl ve Paul Modrich ile birlikte Nobel Kimya Ödülü'nü aldı; ödül, hücrelerin hasarlı DNA'yı onarma mekanizmalarının haritalanması için verildi. Ödül sırasında Kuzey Karolina Üniversitesi'nde (Chapel Hill) görevliydi. Bilim alanında bu ödülü alan ilk Türk vatandaşı oldu.", src: [1, 2] },
       { text: "Nobel madalyasını ve sertifikasını Anıtkabir'e verdi. Bu başarıda Cumhuriyet'in eğitim devriminin payı olduğunu söyledi.", src: [2] }
