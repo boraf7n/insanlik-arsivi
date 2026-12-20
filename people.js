@@ -28,7 +28,7 @@ window.PEOPLE = [
     group: "Bilim insanı",
     years: "1946 –",
     tagline: "Mardin'in Savur ilçesinden Nobel'e uzanan bir DNA onarımı hikâyesi.",
-    photo: null,
+    photo: "sancar.jpg",
     tags: ["bilim insanı", "hekim", "akademisyen", "Nobel ödüllü"],
     paragraphs: [
       { text: "Aziz Sancar 8 Eylül 1946'da Mardin'in Savur ilçesinde, sekiz çocuklu bir ailenin yedincisi olarak doğdu. Ailesi alt-orta gelirliydi; anne babası okula gitmemişti ama çocuklarının eğitimini önemsiyordu.", src: [0, 1, 3] },
