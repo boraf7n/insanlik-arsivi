@@ -11,7 +11,7 @@ window.PEOPLE = [
     group: "Bilim insanı",
     years: "1867 – 1934",
     tagline: "İki farklı bilim dalında Nobel kazanan ilk kişi.",
-    photo: null,
+    photo: Marie.jpg,
     tags: ["bilim insanı", "fizikçi", "kimyager", "Nobel ödüllü"],
     paragraphs: [
       { text: "Polonya doğumlu Curie, radyoaktivite üzerine yaptığı çalışmalarla tanındı ve 1903'te fizik alanında Nobel Ödülü'nü paylaştı.", src: [0, 1] },
@@ -66,7 +66,7 @@ window.PEOPLE = [
     group: "Tarihi asker",
     years: "MÖ 247 – MÖ 183 civarı",
     tagline: "Alpleri filleriyle aşıp Roma'ya saldıran Kartaca komutanı.",
-    photo: null,
+    photo: hannibal.jpg,
     tags: ["komutan", "devlet adamı"],
     paragraphs: [
       { text: "İkinci Pön Savaşı'nda Hannibal, İber Yarımadası'ndan yola çıkıp Alpler üzerinden İtalya'ya girdi.", src: [0, 1] },
