@@ -61,7 +61,7 @@ a:hover{color:var(--amber)}
 .id{position:absolute;width:112px;padding:6px 6px 4px;background:var(--paper);border:2px solid var(--gd);box-shadow:4px 4px 0 rgba(0,0,0,.7);opacity:.95}
 .id svg{display:block;width:100%;aspect-ratio:3/4;color:color-mix(in srgb,var(--g) 65%,#000)}
 .id i{display:block;font:normal 10px var(--f);color:var(--gd);margin-top:3px;white-space:nowrap}
-body.has #wall{display:none}
+body.has:not(.flagmode) #wall{display:none}
 .hero{position:relative;z-index:2;display:flex;justify-content:center;align-items:center;min-height:calc(100vh - 130px);padding:10px 0}
 .hero-box{background:rgba(0,0,0,.86);border:2px solid var(--g);box-shadow:8px 8px 0 var(--gd);padding:30px 26px;max-width:540px;width:100%;text-align:center}
 .big{font:400 34px/1.15 var(--h);margin:0 0 8px;color:var(--hi)}
@@ -114,12 +114,23 @@ header{flex-wrap:wrap;gap:10px 16px}
 .stats{margin-top:16px;font-size:12px;letter-spacing:.06em;color:var(--gd)}
 .stats b{color:var(--g);font-weight:500}
 body.has .stats{display:none}
+
+#flag{position:fixed;inset:0;z-index:0;opacity:0;pointer-events:none;transition:opacity 4s ease}
+#flag svg{width:100%;height:100%;display:block;filter:saturate(.8)}
+#flag::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,.55) 0,rgba(0,0,0,.1) 55%,rgba(0,0,0,.6) 100%)}
+#flag::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.4) 0 2px,transparent 2px 4px)}
+body.flagmode #flag{opacity:.34}
+body.flagmode #wall{opacity:.55}
+.sec{font:400 22px var(--h);margin:26px 0 8px;padding-top:12px;border-top:1px solid var(--line);color:var(--hi)}
+.sec:first-of-type{margin-top:18px}
+@media(prefers-reduced-motion:reduce){#flag{transition:none}}
 @media(prefers-reduced-motion:reduce){#rain{display:none}.doc{animation:none}}
 </style>
 </head>
 <body>
 <canvas id="rain" aria-hidden="true"></canvas>
 <div id="wall" aria-hidden="true"></div>
+<div id="flag" aria-hidden="true"><svg viewBox="0 0 1.5 1" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="1.5" height="1" fill="#E30A17"/><circle cx="0.5" cy="0.5" r="0.25" fill="#fff"/><circle cx="0.5625" cy="0.5" r="0.2" fill="#E30A17"/><polygon points="0.71125,0.50000 0.93738,0.42653 0.79762,0.61888 0.79762,0.38112 0.93738,0.57347" fill="#fff"/></svg></div>
 <div class="themes" id="themes" role="group" aria-label="Renk teması"></div>
 <div class="wrap">
   <header><h1>&gt; RASTGELE BİRİNİ ÖĞREN</h1><div class="bar" id="groups" role="group" aria-label="Küme seç"></div><input class="search" id="search" type="search" placeholder="Ara: isim, etiket..." aria-label="Kişilerde ara" autocomplete="off"></header>
@@ -155,19 +166,20 @@ function pick(){
   if(pool.length>1)pool=pool.filter(function(p){return p.name!==last});
   var p=pool[Math.floor(Math.random()*pool.length)];last=p.name;show(p)}
 function hsh(t){var h=0;for(var i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))%89999;return h}
-function show(p){document.body.classList.add("has");window.stopRain&&window.stopRain();
+function show(p){document.body.classList.add("has");document.body.classList.toggle("flagmode",p.theme==="bayrak");window.stopRain&&window.stopRain();
   var okc=p.sources.filter(function(s){return s.verified}).length,all=p.sources.length>=3&&okc===p.sources.length;
   var ph=p.photo?'<img src="'+esc(p.photo)+'" alt="'+esc(p.name)+' fotoğrafı">':SIL+'<div class="stamp">TEMSİLİ GÖRSEL</div>';
   var paras=p.paragraphs.map(function(pa){
     var c=pa.src.map(function(i){var s=p.sources[i];return s?'<a class="src" href="'+esc(s.url)+'" target="_blank" rel="noopener"><b>'+(i+1)+'</b>'+esc(host(s.url))+'</a>':""}).join("");
     return '<p class="para">'+esc(pa.text)+'</p><div class="srcs">'+c+'</div>'}).join("");
   var list=p.sources.map(function(s){return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a><span class="st '+(s.verified?'ok">ONAYLANDI':'no">DOĞRULANMADI')+'</span><span class="q">'+(s.quote?'Alıntı: “'+esc(s.quote)+'”':'Alıntı henüz eklenmedi.')+'</span></li>'}).join("");
+  var secs=(p.sections||[]).map(function(sc){return '<h3 class="sec">'+esc(sc.title)+'</h3>'+sc.paragraphs.map(function(pa){var c=pa.src.map(function(i){var s=p.sources[i];return s?'<a class="src" href="'+esc(s.url)+'" target="_blank" rel="noopener"><b>'+(i+1)+'</b>'+esc(host(s.url))+'</a>':""}).join("");return '<p class="para">'+esc(pa.text)+'</p><div class="srcs">'+c+'</div>'}).join("")}).join("");
   var tags=(p.tags||[]).map(function(t){return '<span>#'+esc(t)+'</span>'}).join("");
   $o.innerHTML=(all?'':'<div class="banner">UYARI: Bu dosyanın kaynakları henüz kontrol edilmedi.</div>')
    +'<article class="doc"><div class="stampTop '+(all?'ok">ONAYLANDI':'no">İNCELENİYOR')+'</div>'
-   +'<div class="left"><div class="photo">'+ph+'</div><div class="fno">DOSYA NO '+(10000+hsh(p.name))+'</div>'+(p.photo&&p.photoCredit?'<div class="cr">Fotoğraf: '+esc(p.photoCredit)+'</div>':'')+'</div>'
+   +'<div class="left"><div class="photo">'+ph+'</div><div class="fno">DOSYA NO '+(p.fileNo||(10000+hsh(p.name)))+'</div>'+(p.photo&&p.photoCredit?'<div class="cr">Fotoğraf: '+esc(p.photoCredit)+'</div>':'')+'</div>'
    +'<div><div class="field"><span>KÜME</span>'+esc(p.group)+'</div><div class="field"><span>YILLAR</span>'+esc(p.years)+'</div>'
-   +'<div class="name">'+esc(p.name)+'</div><div class="tag">'+esc(p.tagline)+'</div>'+paras+'</div>'
+   +'<div class="name">'+esc(p.name)+'</div><div class="tag">'+esc(p.tagline)+'</div>'+(p.sections?secs:paras)+'</div>'
    +'<details class="list"><summary><span class="arr">▸</span>KAYNAKLAR<em>'+p.sources.length+' kaynak · '+okc+' onaylı</em></summary><ol>'+list+'</ol></details>'
    +(tags?'<div class="tags" aria-label="Etiketler">'+tags+'</div>':'')+'</article>'}
 document.getElementById("go").addEventListener("click",pick);chips();
