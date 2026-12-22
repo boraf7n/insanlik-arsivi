@@ -1,5 +1,6 @@
 // Küme: Tarihi asker. Yeni kişi eklerken son bloğun sonuna virgül koy, yeni bloğu "]);" satırının hemen üstüne yapıştır (yeni bloğun sonunda virgül olmasın).
 // Her kişi: tags (sol alttaki etiketler), photo ("foto/dosya.jpg" ya da null), photoCredit (fotoğraf künyesi).
+// Özel alanlar: sections (başlıklı bölümler), theme:"bayrak" (arka planda soluk Türk bayrağı), fileNo (dosya numarası).
 window.PEOPLE = window.PEOPLE.concat([
   {
     "name": "Hannibal Barca",
@@ -798,6 +799,482 @@ window.PEOPLE = window.PEOPLE.concat([
       {
         "title": "Encyclopædia Universalis – Alp Arslan",
         "url": "https://www.universalis.fr/encyclopedie/alp-arslan/",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Mustafa Kemal Atatürk",
+    "group": "Tarihi asker",
+    "years": "1881 – 1938",
+    "tagline": "Kurtuluş Savaşı'nın önderi, Türkiye Cumhuriyeti'nin kurucusu ve ilk cumhurbaşkanı.",
+    "photo": "foto/Atatürk.jpg",
+    "theme": "bayrak",
+    "fileNo": "1881",
+    "tags": [
+      "tarihi asker",
+      "devlet adamı",
+      "mareşal",
+      "Cumhuriyet'in kurucusu"
+    ],
+    "paragraphs": [],
+    "sections": [
+      {
+        "title": "Hayatı",
+        "paragraphs": [
+          {
+            "text": "Mustafa Kemal Atatürk 1881'de Selanik'te, Kasımiye Mahallesi'ndeki Islahane Caddesi'nde bulunan pembe bir evde doğdu; babası Ali Rıza Efendi, annesi Zübeyde Hanım'dı. Doğduğu ay ve gün kesin olarak bilinmiyor. Resmî kaynaklar onun, Samsun'a çıktığı 19 Mayıs'ı doğum günü olarak kabul ettiğini belirtir; Kültür ve Turizm Bakanlığı ise 23 Nisan 1881 tarihini verir.",
+            "src": [
+              0,
+              3,
+              2
+            ]
+          },
+          {
+            "text": "Selanik Askerî Rüştiyesi'nde matematik öğretmeni olan Yüzbaşı Mustafa Efendi, onun yeteneğini fark edip adının yanına \"Kemal\"i ekledi. Askerî okullarda yetişen Mustafa Kemal, hayatının büyük bölümünü cephelerde geçirdi: Trablusgarp'tan Balkan Savaşları'na, Birinci Dünya Savaşı'ndan Kurtuluş Savaşı'na kadar birçok savaşta görev yaptı.",
+            "src": [
+              3,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Yaşadığı zorluklar",
+        "paragraphs": [
+          {
+            "text": "Birinci Dünya Savaşı'nda 1915'te 19. Tümen Komutanı olarak Çanakkale'de savaştı; Gelibolu'da düşman saldırılarını durdurdu ve \"Anafartalar Kahramanı\" olarak ün kazandı. Ağustos 1915'te Conkbayırı'nı temizlemek için süngü hücumu başlattığı sırada, anlatılanlara göre cebindeki saate bir şarapnel parçası isabet etti. Çanakkale'de günlerce yağmur altında kaldığı, üşüttüğü ve yüksek ateşle hastalandığı da aktarılır.",
+            "src": [
+              6,
+              35,
+              21
+            ]
+          },
+          {
+            "text": "Mondros Mütarekesi'nden sonra İtilaf devletleri Osmanlı ordularını ele geçirmeye başlayınca, 9. Ordu Müfettişi olarak görevlendirildi. İzmir'in 15 Mayıs 1919'da Yunan kuvvetlerince işgal edilmesinden dört gün sonra, 19 Mayıs 1919'da Samsun'a çıktı. İstanbul'dan 16 Mayıs'ta Bandırma Vapuru'yla ayrılmıştı.",
+            "src": [
+              2,
+              7,
+              0
+            ]
+          },
+          {
+            "text": "28 Mayıs 1919'da Havza'da yayımladığı genelgeyle Kurtuluş Savaşı'nı başlattığı kabul edilir. 22 Haziran 1919'da Amasya Genelgesi'ni yayımladı; 23 Temmuz'da Erzurum'da, 4 Eylül'de Sivas'ta toplanan kongrelere başkanlık etti. 27 Aralık 1919'da Ankara'ya geldi.",
+            "src": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "text": "23 Nisan 1920'de Türkiye Büyük Millet Meclisi Ankara'da açıldı ve Mustafa Kemal, Meclis ile Hükümetin başkanı seçildi. 1919-1922 arasında süren Kurtuluş Savaşı'nı yönetti. Sakarya Zaferi'nden sonra 19 Eylül 1921'de Meclis ona Mareşal rütbesini ve \"Gazi\" unvanını verdi. Savaş, 24 Temmuz 1923'te imzalanan Lozan Antlaşması'yla sonuçlandı.",
+            "src": [
+              18,
+              6,
+              5
+            ]
+          },
+          {
+            "text": "Cumhuriyet'in ilk yıllarında yeni düzene karşı çıkışlar da yaşandı: 1925'te Şeyh Said İsyanı çıktı, 16 Haziran 1926'da Atatürk'e yönelik bir suikast girişimi oldu, 23 Aralık 1930'da Menemen Olayı yaşandı. Atatürk, İzmir'deki suikast girişiminin ardından, kendi bedeninin bir gün toprak olacağını ama Türkiye Cumhuriyeti'nin sonsuza dek ayakta kalacağını söylemiştir.",
+            "src": [
+              9,
+              16
+            ]
+          },
+          {
+            "text": "Sağlığı 1937 başında bozulmaya başladı. Önce bacaklarında kaşıntı çıktı; nedeni uzun süre anlaşılamadı, hatta Çankaya Köşkü'nün karıncalara karşı ilaçlandığı bile anlatılır. Ocak 1938'de Yalova'da \"siroz başlangıcı\" teşhisi kondu. Hastalığı bir süre gizli tutuldu; Atatürk yakınlarına hasta olduğunu söylese de devlet işleriyle ilgilenmeyi sürdürdü.",
+            "src": [
+              17,
+              16,
+              36
+            ]
+          },
+          {
+            "text": "Son yıllarında Hatay'ın Türkiye'ye katılması için büyük çaba harcadı ve bu uğraş onu iyice yordu. 1 Haziran 1938'den itibaren Savarona yatında dinlendi ve tedavi gördü; hastalık ağırlaşınca 24 Temmuz 1938'de Dolmabahçe Sarayı'na getirildi. Eylül 1938'de vasiyetini yazdı. Tedavi çabaları sonuç vermedi: 10 Kasım 1938 sabahı saat 09.05'te Dolmabahçe Sarayı'nda, 57 yaşında hayatını kaybetti.",
+            "src": [
+              19,
+              20,
+              37,
+              1,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Düşünceleri ve devrimleri",
+        "paragraphs": [
+          {
+            "text": "Atatürk'ün devrimlerinin amacı, Türk milletini akıl ve bilimin rehberliğinde çağdaş medeniyetler seviyesinin üzerine çıkarmaktı. Atatürkçü düşüncenin ilkeleri Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik ve Devrimcilik olarak sayılır. 1927'deki CHP İkinci Büyük Kurultayı'nda parti ilkeleri Cumhuriyetçilik, Halkçılık, Milliyetçilik ve Laiklik olarak belirlenmişti.",
+            "src": [
+              10,
+              30,
+              29
+            ]
+          },
+          {
+            "text": "Önce siyasi düzeni değiştirdi: 1 Kasım 1922'de saltanat kaldırıldı, 29 Ekim 1923'te TBMM Cumhuriyet'i ilan etti ve Mustafa Kemal ilk cumhurbaşkanı seçildi. 1938'deki ölümüne kadar dört kez cumhurbaşkanı seçildi. 3 Mart 1924'te hilafet kaldırıldı.",
+            "src": [
+              4,
+              18,
+              8
+            ]
+          },
+          {
+            "text": "Hukuk ve toplum yaşamında köklü değişiklikler yapıldı: 8 Nisan 1924'te şeriye mahkemeleri kaldırıldı, 17 Şubat 1926'da Türk Medeni Kanunu kabul edildi. Şapka Kanunu (25 Kasım 1925) ve uluslararası saat ve takvimin kabulü (26 Aralık 1925) bu dönemin diğer adımlarıdır. 21 Haziran 1934'te Soyadı Kanunu çıktı; 24 Kasım 1934'te TBMM, Mustafa Kemal'e \"Atatürk\" soyadını verdi ve 26 Kasım 1934'te lakap ve unvanlar kaldırıldı.",
+            "src": [
+              9,
+              8,
+              11
+            ]
+          },
+          {
+            "text": "Kadınlara tanınan haklar adım adım genişledi: 1930'daki belediye seçimlerinde seçme ve seçilme hakkı, 1933'te muhtarlık seçimlerine katılma hakkı tanındı; 5 Aralık 1934'te milletvekili seçme ve seçilme hakkı verildi. Kadınların katıldığı ilk genel seçim 8 Şubat 1935'te yapıldı ve 17 kadın milletvekili TBMM'ye girdi.",
+            "src": [
+              9,
+              11
+            ]
+          },
+          {
+            "text": "3 Mart 1924'te çıkarılan Tevhid-i Tedrisat Kanunu ile bütün eğitim kurumları Milli Eğitim Bakanlığı'na bağlandı. 1 Kasım 1928'de yeni Türk harfleri kabul edildi; Atatürk \"Başöğretmen\" olarak vatandaşlara yeni harfleri bizzat öğretti (24 Kasım 1928). Okuma yazma kolaylaştı, basılan kitap sayısı arttı. 12 Nisan 1931'de Türk Tarih Kurumu, 12 Temmuz 1932'de Türk Dil Kurumu kuruldu; Halkevleri de 19 Şubat 1932'de açıldı.",
+            "src": [
+              9,
+              8,
+              11
+            ]
+          },
+          {
+            "text": "Ekonomide 1933'ten itibaren devletçilik politikası yaygın biçimde uygulanmaya başlandı; birinci ve ikinci kalkınma planları hazırlandı, ticaret ve sanayi odaları kuruldu, sanayi, ulaştırma ve madencilik alanlarında yatırımlar yapıldı. Ölçüler Kanunu 26 Mart 1931'de çıktı.",
+            "src": [
+              10,
+              9,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ülkenin geleceği için düşündükleri",
+        "paragraphs": [
+          {
+            "text": "Atatürk'e göre Cumhuriyet, aklın ve bilimin üstünlüğüne dayalı bir yaşam biçimiydi. \"Hayatta en hakiki mürşit ilimdir\" sözü onun bilim anlayışının özeti olarak anılır; Atatürk Kültür, Dil ve Tarih Yüksek Kurumu bu yaklaşımı Cumhuriyet'in en önemli itici gücü olarak tanımlar. Ona atfedilen bir başka sözde medeniyetin, hayatın ve başarının en gerçek rehberi bilim ve fen olarak gösterilir.",
+            "src": [
+              8,
+              23,
+              27
+            ]
+          },
+          {
+            "text": "Eğitimi, kazanılan zaferlerin kalıcı olmasının şartı olarak gördü: ona atfedilen bir sözde, bir millet eğitim ordusuna sahip olmadıkça savaş meydanlarındaki parlak zaferlerin kalıcı sonuç vermeyeceği söylenir. DergiPark'taki bir çalışmaya göre öğretmenleri geleceğin toplumsal mimarları olarak görüyordu. Karma eğitim ve kızların eğitimi de eğitim devriminin önemli başlıkları arasındaydı.",
+            "src": [
+              27,
+              12
+            ]
+          },
+          {
+            "text": "Türk Dil Kurumu'nu, Türkçe'yi incelemek ve gelişmesi için çalışmak amacıyla kurdu. Sanata da büyük önem verirdi: bir ulus sanattan ve sanatçıdan yoksunsa tam bir hayata sahip olamayacağını söylemiştir.",
+            "src": [
+              11,
+              24
+            ]
+          },
+          {
+            "text": "\"Yurtta sulh, cihanda sulh\" ilkesini, Hürriyet Daily News'e göre ilk kez 20 Nisan 1931'de Anadolu gezileri sırasında halka açıkladı. Bu ilke bugün de Atatürkçü düşüncenin bütünleyici ilkeleri arasında sayılır.",
+            "src": [
+              22,
+              30
+            ]
+          },
+          {
+            "text": "Cumhuriyet'i \"en büyük eserim\" diye nitelediği aktarılır. Karar gazetesindeki derlemeye göre, Cumhuriyet'in on yaşını doldururken demokrasinin bütün gereklerini sırası geldikçe uygulamaya koyması gerektiğini söyledi. Cumhuriyet'in fikir serbestliğinden yana olduğunu da belirtmiştir.",
+            "src": [
+              23,
+              24,
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Gençliğe öğütleri",
+        "paragraphs": [
+          {
+            "text": "Atatürk geleceği gençlerde görüyordu: \"Bütün ümidim gençliktedir\" sözü ona atfedilir. Gençliği yetiştirmenin, onlara ilim ve irfanın olumlu fikirlerini vermenin geleceğin aydınlığına giden yol olduğunu söylemiştir. Öğretmenlere de yeni neslin onların eseri olacağını hatırlatmıştır. Gençlere bırakılan öğütlerden biri de gerçeği konuşmaktan korkmamaktır.",
+            "src": [
+              26,
+              25
+            ]
+          },
+          {
+            "text": "15-20 Ekim 1927 arasında, Cumhuriyet Halk Partisi'nin İkinci Büyük Kurultayı'nda, altı gün boyunca toplam 36 saat 33 dakika süren Nutuk'u okudu. Nutuk, \"19 Mayıs 1919'da Samsun'a çıktım\" cümlesiyle başlar ve \"Gençliğe Hitabe\" ile biter. Atatürk, vardıkları sonucun asırlardır çekilen millî felaketlerin ve vatanın her köşesini sulayan kanların bedeli olduğunu söyledi ve bu sonucu Türk gençliğine emanet ettiğini belirtti.",
+            "src": [
+              14,
+              15
+            ]
+          },
+          {
+            "text": "Gençliğe Hitabe'de gence verdiği birinci görev, Türk istiklalini ve Türk Cumhuriyeti'ni sonsuza dek korumak ve savunmaktır; bunu onun varlığının ve geleceğinin tek temeli olarak gösterir. Metnin son satırlarında ise en kötü koşullar içinde bile gence düşen görevin Cumhuriyet'i kurtarmak olduğunu, ihtiyaç duyduğu gücün de kendi damarlarındaki asil kanda bulunduğunu söyler.",
+            "src": [
+              13,
+              28
+            ]
+          },
+          {
+            "text": "Atatürk'ün Hitabe'yi okurken çok duygulandığı ve gözyaşlarını tutamadığı anlatılır. Maarif Vekâleti (Milli Eğitim Bakanlığı), 26 Ekim 1927'de aldığı kararla Gençliğe Hitabe'nin okullardaki bütün sınıflara asılmasını kararlaştırdı.",
+            "src": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Anısı",
+        "paragraphs": [
+          {
+            "text": "Atatürk'ün naaşı 21 Kasım 1938'de Ankara Etnografya Müzesi'ndeki geçici kabre konuldu ve 10 Kasım 1953'te Anıtkabir'e taşındı.",
+            "src": [
+              18
+            ]
+          },
+          {
+            "text": "Her yıl 10 Kasım'da saat 09.05'te saygı duruşu yapılır. 2893 sayılı Türk Bayrağı Kanunu'na göre Türk bayrağı bu günde yas alameti olarak yarıya çekilir; Anıtkabir'deki bayrak ise yalnızca 10 Kasım'da yarıya çekilir. Bu sayfanın arkasındaki bayrak, Türk Bayrağı Tüzüğü'ndeki ölçülere göre çizilmiştir.",
+            "src": [
+              31,
+              32,
+              33,
+              34
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "T.C. Millî Eğitim Bakanlığı – Atatürk: yaşam öyküsündeki olaylar dizini",
+        "url": "https://meb.gov.tr/ataturk/Hayati/Kronoloji",
+        "quote": "Mustafa Kemal, Bandırma Vapuru'yla İstanbul'dan Samsun'a hareket etti.",
+        "verified": true
+      },
+      {
+        "title": "T.C. Millî Eğitim Bakanlığı – Atatürk'ün son yılları ve ölümü",
+        "url": "https://meb.gov.tr/ataturk/Hayati/SonYillari",
+        "quote": "Mustafa Kemal Atatürk aramızdan ayrıldı.",
+        "verified": true
+      },
+      {
+        "title": "T.C. Kültür ve Turizm Bakanlığı – Atatürk, Mustafa Kemal",
+        "url": "https://www.ktb.gov.tr/EN-118282/ataturk-mustafa-kemal.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Hürriyet – Mustafa Kemal Atatürk (hayatı)",
+        "url": "https://www.hurriyet.com.tr/index/ataturk",
+        "quote": "Doğduğu ay ve güne dair net bir bilgi yoktur.",
+        "verified": true
+      },
+      {
+        "title": "Gazi Üniversitesi – Atatürk'ün hayatı ve mücadelesi (PDF)",
+        "url": "https://webftp.gazi.edu.tr/kolej/ysf/pdf/AtaturkKosesi/ATAT%C3%9CRK'%C3%9CN%20HAYATI.pdf",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Habertürk – Mustafa Kemal Atatürk'ün hayatı (kronolojik özet)",
+        "url": "https://www.haberturk.com/mustafa-kemal-ataturk-un-hayati-ozet-kronolojik-siralama-ile-kisaca-ataturk-un-hayatina-dair-bilgiler-hteg-3579696",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Milliyet – Atatürk'ün hayatı, ilkeleri, başarıları",
+        "url": "https://milliyet.com.tr/gundem/mustafa-kemal-ataturkun-hayati-ataturkun-ilkeleri-basarilari-ve-fotograflari-6638538",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Store norske leksikon – Mustafa Kemal Atatürk",
+        "url": "https://snl.no/Mustafa_Kemal_Atat%C3%BCrk",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TÜBİTAK Bilim Çocuk – Atatürk ve devrimleri (PDF)",
+        "url": "https://bilimcocuk.tubitak.gov.tr/wp-content/uploads/sites/157/2025/09/9d25598f-3b84-41dc-8fde-68df01ea6b63.pdf",
+        "quote": "Cumhuriyet, aklın ve bilimin üstünlüğüne dayalı bir yaşam biçimidir.",
+        "verified": true
+      },
+      {
+        "title": "Türk Edebiyatı – Atatürk ilke ve inkılapları",
+        "url": "https://www.turkedebiyati.org/ataturk-ilke-ve-inkilaplari/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Millî Eğitim Bakanlığı EBA – Atatürkçülük ve Türk inkılabı (PDF)",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/files/ehxzebmx2o3.pdf",
+        "quote": "Türk milletini akıl ve bilimin rehberliğinde çağdaş medeniyetler seviyesinin üzerine çıkarmaktır",
+        "verified": true
+      },
+      {
+        "title": "Habertürk – Atatürk'ün sosyal reformları",
+        "url": "https://www.haberturk.com/son-dakika-ataturk-un-sosyal-reformlari-haberler-2538952",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "DergiPark (Erdem) – Atatürk'ün eğitim liderliğinin başarısı",
+        "url": "https://dergipark.org.tr/en/download/article-file/417265",
+        "quote": "geleceğin toplumsal mimarları",
+        "verified": true
+      },
+      {
+        "title": "Belleten (Türk Tarih Kurumu) – Gençliğe Hitabe",
+        "url": "https://belleten.gov.tr/tam-metin/3429/tur",
+        "quote": "Birinci vazifen Türk istiklâlini, Türk Cumhuriyetini ilelebet muhafaza ve müdafaa etmektir.",
+        "verified": true
+      },
+      {
+        "title": "Belleten – Büyük Nutuk'ta Atatürk'ün Gençliğe Hitabesi (Afet İnan)",
+        "url": "https://dergipark.org.tr/en/download/article-file/2757849",
+        "quote": "Bu neticeyi Türk gençliğine emanet ediyorum.",
+        "verified": true
+      },
+      {
+        "title": "Cumhuriyet – Ata'ya mektup",
+        "url": "https://www.cumhuriyet.com.tr/cumhuriyet-in-egesi/ata-ya-mektup-2505215",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "DergiPark (Aydın) – Atatürk'ün son hastalığı",
+        "url": "https://dergipark.org.tr/en/download/article-file/417471",
+        "quote": "Benim naçiz vücudum elbet bir gün toprak olacaktır; ancak Türkiye Cumhuriyeti ilelebet payidar kalacaktır",
+        "verified": true
+      },
+      {
+        "title": "Habertürk – Atatürk'ün hastalık süreci",
+        "url": "https://www.haberturk.com/10-kasim-3635663",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "haberler.com – Atatürk'ü anma (88. yıl)",
+        "url": "https://www.haberler.com/haberler/ulu-onder-mustafa-kemal-ataturkun-ebediyete-20411868-haberi/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Milliyet – Abdullah Karakuş: Atatürk ve dünyaya etkisi",
+        "url": "https://www.milliyet.com.tr/yazarlar/abdullah-karakus/ataturk-ve-dunyaya-etkisi-7480078",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Milliyet – Atatürk'ün resmî raporlara yansıyan sağlık durumu",
+        "url": "https://www.milliyet.com.tr/gundem/atanin-resmi-raporlara-ve-belgelere-yansiyan-saglik-durumu-sihh-vaziyeti-vahimdir-6854939",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sözcü – Çanakkale'de Mustafa Kemal",
+        "url": "https://www.sozcu.com.tr/aleykumselam-wp6757447",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Hürriyet Daily News – Cumhuriyet Bayramı",
+        "url": "https://hurriyetdailynews.com/nation-marks-99th-anniversary-of-republic-day-178077",
+        "quote": "Peace at home, peace in the world",
+        "verified": true
+      },
+      {
+        "title": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu – konuşma metni",
+        "url": "https://ayk.gov.tr/wp-content/uploads/2025/11/YUKSEK-KURUM-BASKANI-BE-PROF.-DR.-DERYA-ORSUN-KONUSMA-METNI.pdf",
+        "quote": "En büyük eserim",
+        "verified": true
+      },
+      {
+        "title": "Karar – Mustafa Kemal Atatürk sözleri",
+        "url": "https://www.karar.com/mustafa-kemal-ataturk-sozleri-1593243",
+        "quote": "Bir ulus sanattan ve sanatçıdan yoksunsa, tam bir hayata sahip olamaz.",
+        "verified": true
+      },
+      {
+        "title": "Gazete Vatan – Atatürk sözleri",
+        "url": "https://www.gazetevatan.com/gundem/ataturk-sozleri-olumunun-83-yilinda-ataturku-sozleriyle-an-mustafa-kemal-ataturkun-en-guzel-sozleri-2001173",
+        "quote": "Gerçeği konuşmaktan korkmayınız.",
+        "verified": true
+      },
+      {
+        "title": "Habertürk – 10 Kasım Atatürk sözleri",
+        "url": "https://www.haberturk.com/bilgi/foto/10-kasim-ataturk-u-anma-gunu-mesajlari-ve-sozleri-2026-en-guzel-anlamli-kisa-uzun-duygusal-resimli-10-kasim-mesajlari-3926097",
+        "quote": "Bütün ümidim gençliktedir.",
+        "verified": true
+      },
+      {
+        "title": "Milliyet – Atatürk sözleri",
+        "url": "https://www.milliyet.com.tr/galeri/ataturk-sozleri-mustafa-kemal-ataturkun-en-unutulmaz-ve-en-anlamli-guzel-sozleri-6398016",
+        "quote": "en hakiki mürşit bilimdir, fendir",
+        "verified": true
+      },
+      {
+        "title": "Kitapyurdu – Nutuk (son satırlar)",
+        "url": "https://www.kitapyurdu.com/kitap/nutuk/248485.html",
+        "quote": "Muhtaç olduğun kudret, damarlarındaki asil kanda mevcuttur.",
+        "verified": true
+      },
+      {
+        "title": "NTV – CHP 103'üncü yaşını kutluyor",
+        "url": "https://www.ntv.com.tr/turkiye/galeri-chp-103uncu-yasini-kutluyor-1741054",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Ottawa Üniversitesi – Atatürk sunumu (ilkeler)",
+        "url": "https://www.site.uottawa.ca/~oren/y/2011/11-Ata.pdf",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "2893 sayılı Türk Bayrağı Kanunu (Alomaliye)",
+        "url": "https://www.alomaliye.com/?p=132475",
+        "quote": "Türk Bayrağı, yas alameti olarak 10 KASIM'da yarıya çekilir.",
+        "verified": true
+      },
+      {
+        "title": "Fotomaç – 10 Kasım'da bayrak kuralları",
+        "url": "https://www.fotomac.com.tr/haber-ozel/2026/11/09/10-kasimda-bayrak-asilir-mi-iste-uygulanacak-kurallar",
+        "quote": "Anıtkabir'deki Türk bayrağı ise yalnızca 10 Kasım'da yarıya çekilir.",
+        "verified": true
+      },
+      {
+        "title": "Türk Bayrağı Tüzüğü (Lexpera) – bayrak ölçüleri",
+        "url": "https://www.lexpera.com.tr/mevzuat/tuzukler/turk-bayragi-tuzugu-1/madde-27",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Flags of the World – Türkiye bayrağı yapım çizelgesi",
+        "url": "https://crwflags.com/fotw/Flags/tr.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sabah – Mustafa Kemal Atatürk kimdir?",
+        "url": "https://www.sabah.com.tr/mustafa-kemal-ataturk-kimdir-",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Habertürk – Atatürk'ün son zamanları",
+        "url": "https://www.haberturk.com/mustafa-kemal-ataturk-un-son-zamanlari-3636017",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Webtekno – Atatürk'ün geçirdiği hastalıklar",
+        "url": "https://www.webtekno.com/ataturk-gecirdigi-hastaliklar-h136754.html",
         "quote": "",
         "verified": true
       }

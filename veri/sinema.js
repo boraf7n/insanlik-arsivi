@@ -120,7 +120,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "Sinemacı",
     "years": "1910 – 1998",
     "tagline": "Rashomon ile Batı'ya Japon sinemasını tanıtan yönetmen.",
-    "photo": "foto/Kurosawa.jpg",
+    "photo": "foto/"Akira.jpg",
     "tags": [
       "sinemacı",
       "yönetmen",
