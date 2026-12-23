@@ -6,7 +6,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "İş insanı",
     "years": "1955 – 2011",
     "tagline": "Apple'ın kurucu ortağı; şirketi ayrılıp geri dönerek yeniden ayağa kaldırdı.",
-    "photo": "foto/Steve.jpg",
+    "photo": null,
     "tags": [
       "iş insanı",
       "girişimci",
@@ -638,6 +638,237 @@ window.PEOPLE = window.PEOPLE.concat([
       {
         "title": "History.com – Andrew Carnegie (sanayi devrimi)",
         "url": "https://www.history.com/topics/industrial-revolution/andrew-carnegie",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "J. P. Morgan",
+    "group": "İş insanı",
+    "years": "1837 – 1913",
+    "tagline": "General Electric ve U.S. Steel'in kuruluşunda rol oynayan Wall Street bankacısı.",
+    "photo": "foto/Morgan.jpg",
+    "tags": [
+      "iş insanı",
+      "bankacı",
+      "sanat koleksiyoncusu"
+    ],
+    "paragraphs": [
+      {
+        "text": "John Pierpont Morgan 17 Nisan 1837'de Hartford, Connecticut'ta doğdu. Varlıklı babasının izinden giderek 1850'lerin sonunda bankacılığa başladı; 1871'de Philadelphialı bankacı Anthony Drexel ile ortaklık kurdu. 1895'te Drexel'in ölümünün ardından firma \"J. P. Morgan & Co.\" adını aldı.",
+        "src": [
+          7,
+          0,
+          3
+        ]
+      },
+      {
+        "text": "1892'de Edison General Electric ile Thomson-Houston'un birleşmesini ayarlayarak General Electric'i kurdu. Firması, AT&T'nin telefon altyapısı için çıkarılan tahvillerin satışına da aracılık etti. Demiryollarını finanse etti.",
+        "src": [
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "1893 krizi sırasında ABD Hazinesi'nin altın rezervi tükenme noktasına geldi. 1895'te Morgan, Avrupa'dan da altın getirten bir bankacı sendikası kurdu; sendika hükümete 60 milyon doları aşan miktarda altın sağladı, karşılığında yaklaşık 30 yıl vadeli tahvil aldı. Encyclopedia.com'a göre Morgan bu işlemde fiilen merkez bankacısı rolünü oynadı. İşlem ekonomiyi dengeledi ama birçok eleştirmeni ve siyasetçiyi tedirgin etti.",
+        "src": [
+          8,
+          2,
+          5
+        ]
+      },
+      {
+        "text": "1898'de Federal Steel'in kuruluşunu finanse etti. 1901'de Andrew Carnegie'nin çelik şirketini yaklaşık 480-500 milyon dolara satın aldı ve diğer çelik şirketleriyle birleştirerek United States Steel Corporation'ı kurdu; bu, dünyanın ilk milyar dolarlık şirketiydi. Aynı yıl James J. Hill ile Northern Securities'i de kurdu; şirket 1904'te Sherman Antitröst Yasası uyarınca açılan dava sonucunda dağıtıldı.",
+        "src": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "1907 paniğinde Morgan, New York'taki bankacılardan bir koalisyon kurarak finans sisteminin çöküşünü önledi; eski bir Amerikan biyografi ansiklopedisine göre kredi arayanlara yüzde 6 faizle 25 milyon dolar dağıttı. Encyclopedia.com bu çözümü Morgan'ın en büyük başarısı sayar. TAMUCC'a göre 1895 ve 1907'deki kurtarma operasyonları, Federal Rezerv'in sonradan kurulmasının önünü açtı.",
+        "src": [
+          2,
+          4,
+          6
+        ]
+      },
+      {
+        "text": "1890'da babası ölünce 12 milyon dolar miras aldı ve bu parayla Avrupa sanatı ile nadir el yazmaları satın aldı. 1865'te Frances Tracy ile evlenmişti; dört çocukları oldu. Eğitim kurumlarının ve müzelerin velinimetiydi. 31 Mart 1913'te Roma'da, 75 yaşında öldü ve servetini oğlu J. P. Morgan Jr.'a bıraktı. Cenaze günü New York Borsası bir süre kapandı.",
+        "src": [
+          3,
+          7,
+          6
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "History.com – J. P. Morgan",
+        "url": "https://www.history.com/topics/19th-century/john-pierpont-morgan",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – J. P. Morgan",
+        "url": "https://www.biography.com/business-figure/jp-morgan",
+        "quote": "first billion-dollar corporation",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – John Pierpont Morgan",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/john-pierpont-morgan",
+        "quote": "financially rescued the United States government twice",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Morgan, J.P. (ekonomi)",
+        "url": "https://www.encyclopedia.com/education/economics-magazines/morgan-jp",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Wikisource – Cyclopædia of American Biography: Morgan, John Pierpont",
+        "url": "https://en.wikisource.org/wiki/The_Cyclop%C3%A6dia_of_American_Biography/Morgan,_John_Pierpont",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Connecticut Temsilciler Meclisi – J. P. Morgan",
+        "url": "https://www.housedems.ct.gov/index.php/node/32693",
+        "quote": "massive private-sector bailout",
+        "verified": true
+      },
+      {
+        "title": "Texas A&M Corpus Christi – J. P. Morgan: kurtarıcı mı günahkâr mı?",
+        "url": "https://online.tamucc.edu/?p=1068",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "New World Encyclopedia – J. P. Morgan",
+        "url": "https://www.newworldencyclopedia.org/entry/J._P._Morgan",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "History.com – John Pierpont Morgan (1895 altın sendikası)",
+        "url": "https://www.history.com/topics/john-pierpont-morgan",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Nuri Demirağ",
+    "group": "İş insanı",
+    "years": "1886 – 1957",
+    "tagline": "Türkiye'nin ilk özel uçak fabrikasını kuran demiryolu müteahhidi ve sanayici.",
+    "photo": "foto/Demirag.jpg",
+    "tags": [
+      "iş insanı",
+      "sanayici",
+      "girişimci",
+      "havacılık öncüsü"
+    ],
+    "paragraphs": [
+      {
+        "text": "Mühürdarzade Nuri Bey (Nuri Demirağ) 1886'da Sivas'ın Divriği ilçesinde doğdu. Babasını küçük yaşta kaybetti; öğrencilik yılları başarılı geçti. Ailesinin geçimine katkıda bulunmak için 17 yaşında Ziraat Bankası'nda işe başladı.",
+        "src": [
+          0
+        ]
+      },
+      {
+        "text": "Demiryolu müteahhidi olarak zenginleşti: Türkiye'nin 10 bin kilometrelik demiryolu ağının yaklaşık 1.250 kilometrelik bölümünü inşa ettiği söylenir. Dağlık ve kayalık arazide balyozlarla dağları delen Naci ve Nuri kardeşlere Mustafa Kemal Atatürk \"Demirağ\" soyadını verdi (bir kaynağa göre 1934'te).",
+        "src": [
+          1,
+          2,
+          7
+        ]
+      },
+      {
+        "text": "Sanayiye de yatırım yaptı: ilk yerli sigara kâğıdı üretimi (bir kaynağa göre 1922'de) ve ilk yerli paraşüt üretimi (1939) onun adıyla anılır. Küre Ansiklopedi'ye göre yatırımları arasında Sümerbank Merinos, SEKA, Sivas Çimento ve Karabük Demir-Çelik de sayılır. İstanbul Boğazı'na köprü ve Keban'a büyük bir baraj yapılması fikirlerini ilk gündeme getirenlerden biridir.",
+        "src": [
+          1,
+          7,
+          3
+        ]
+      },
+      {
+        "text": "1936'da İstanbul Beşiktaş'ta Türkiye'nin ilk özel uçak fabrikasını açtı. Yabancı ülkelerden lisans alıp uçak yapmanın kopyacılık olduğunu söyleyerek yerli tasarım istedi. Tasarımları Türkiye'nin ilk uçak mühendislerinden Selahattin Reşit Alan çizdi: 1936'da tek motorlu Nu.D-36 eğitim uçağı, sonra çift motorlu Nu.D-38. Türk Hava Kurumu fabrikadan 65 planör ve 10 uçak sipariş etti.",
+        "src": [
+          1,
+          0,
+          3,
+          7
+        ]
+      },
+      {
+        "text": "Yeşilköy'de bir havaalanı ve uçuş okulu kurdu: \"Gök Okulu\" 17 Ağustos 1941'de hizmete açıldı ve 1943'e kadar yaklaşık 290 pilot yetiştirdi. Aynı alan sonradan İstanbul Atatürk Havalimanı'nın bir parçası oldu. 1941'de tamamen Türk yapımı ilk uçak İstanbul'dan Divriği'ye uçtu; pilotu Nuri Demirağ'ın oğlu Galip Demirağ'dı.",
+        "src": [
+          2,
+          4,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Uçaklardan biri kaza yapınca Türk Hava Kurumu siparişleri iptal etti; GZT'nin aktardığına göre Demirağ kurumu mahkemeye verdi, ama mahkeme kurum lehine karar verdi ve Nu.D-36'nın yurt dışına satışını yasakladı. Fabrikanın zorluk yaşamasının nedenlerinden biri uçaklara müşteri bulunamamasıdır. Nuri Demirağ 13 Kasım 1957'de İstanbul'da, 71 yaşında şeker hastalığından öldü ve Zincirlikuyu Mezarlığı'na gömüldü.",
+        "src": [
+          2,
+          6,
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "DergiPark – Mühürdarzade Nuri Bey'in (Demirağ) hayatı ve çalışmaları",
+        "url": "https://dergipark.org.tr/en/download/article-file/20539",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sözcü – Nuri Demirağ kimdir?",
+        "url": "https://www.sozcu.com.tr/2015/gunun-icinden/nuri-demirag-kimdir-773782/",
+        "quote": "Avrupa'dan, Amerika'dan lisanslar alıp uçak yapmak kopyacılıktan ibarettir",
+        "verified": true
+      },
+      {
+        "title": "GZT – Türk havacılık tarihinde ilklerin adamı: Nuri Demirağ",
+        "url": "https://www.gzt.com/gundem/turk-havacilik-tarihinde-ilklerin-adami-nuri-demirag-3786364",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Küre Ansiklopedi – Nuri Demirağ",
+        "url": "https://kureansiklopedi.com/tr/detay/nuri-demirag-3d734",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "İstanbul Tarihi – Nuri Demirağ Uçak Fabrikası",
+        "url": "https://istanbultarihi.ist/578-the-nuri-demirag-aircraft-factory",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Ankara Üniversitesi Açık Ders – Sivil havacılık ders notu",
+        "url": "https://acikders.ankara.edu.tr/mod/resource/view.php?id=55524",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "ATAM – Erdal Korkmaz: Özel müteşebbisler ekseninde Türkiye'nin uçak üretme serüveni (PDF)",
+        "url": "https://atam.gov.tr/wp-content/uploads/2024/10/Erdal-KORKMAZ-1.pdf",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Migflug – Nuri Demirağ",
+        "url": "https://migflug.com/tr/ucak-ureticileri/nuri-demirag/",
         "quote": "",
         "verified": true
       }

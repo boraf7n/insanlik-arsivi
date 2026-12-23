@@ -174,7 +174,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "Bilim insanı",
     "years": "1815 – 1852",
     "tagline": "Analitik Makine için yazdığı notlarla bilgisayar tarihine geçen matematikçi.",
-    "photo": "foto/Ada.jpg",
+    "photo": null,
     "tags": [
       "bilim insanı",
       "matematikçi",
@@ -825,6 +825,356 @@ window.PEOPLE = window.PEOPLE.concat([
         "title": "The Irish Times – Stephen Hawking ölüm yazısı",
         "url": "https://www.irishtimes.com/life-and-style/people/remarkable-scientist-who-contributed-greatly-to-our-understanding-of-the-universe-1.3426804",
         "quote": "the greatest unread book in history",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Galileo Galilei",
+    "group": "Bilim insanı",
+    "years": "1564 – 1642",
+    "tagline": "Teleskopla gökyüzüne bakıp modern gözlemsel astronomiyi başlatan bilim insanı.",
+    "photo": "foto/Galileo.jpg",
+    "tags": [
+      "bilim insanı",
+      "astronom",
+      "fizikçi",
+      "matematikçi"
+    ],
+    "paragraphs": [
+      {
+        "text": "Galileo Galilei 15 Şubat 1564'te İtalya'nın Pisa kentinde doğdu. 1589'da Pisa Üniversitesi'nde, 1592'de Padua Üniversitesi'nde matematik profesörü oldu.",
+        "src": [
+          2,
+          6
+        ]
+      },
+      {
+        "text": "1609'da bir Hollanda tasarımını geliştirerek ilk teleskobunu yaptı. Ocak 1610'da Jüpiter'in çevresinde dönen dört yeni \"yıldız\" gördü; bunlar gezegenin dört büyük uydusuydu. Güçlü Toskana Büyük Dükü II. Cosimo de Medici'nin gözüne girmek için uyduların \"Medici Yıldızları\" diye adlandırılmasını önerdi. Teleskopla Ay'ın dağlarını ve kraterlerini, Venüs'ün evrelerini, Güneş lekelerini ve Satürn'ü de gözlemledi; gözlemlerini 1610'da \"Sidereus Nuncius\" (Yıldız Haberçisi) kitabında yayımladı. Cambridge'in bilim tarihi sayfasına göre teleskoptan tam anlamıyla yararlanan ilk astronomdu.",
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Galileo, Kopernik'in Güneş merkezli evren modelini açıkça savunuyordu. Bu yüzden 1616'da kilise yetkilileri önüne çıkarıldı. 1632'de yayımladığı \"İki Büyük Dünya Sistemi Üzerine Diyalog\" adlı kitap, Roma'daki kilise yetkililerince 1616 kararının ihlali sayıldı; Eylül 1632'de Engizisyon tarafından Roma'ya çağrıldı ve yargılandı.",
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "text": "Engizisyon yargılaması Eylül 1632'den Temmuz 1633'e sürdü; Galileo büyük bölümünde saygıyla karşılandı ve hapse atılmadı. 22 Haziran 1633'te, Max Planck Enstitüsü'ne göre işkence tehdidi altında, Engizisyon önünde diz çökerek Kopernik görüşünden döndüğünü açıklamak zorunda kaldı. \"Diyalog\" 1835'e kadar Yasaklı Kitaplar Listesi'nde kaldı.",
+        "src": [
+          5,
+          4,
+          3
+        ]
+      },
+      {
+        "text": "Ömrünün geri kalanını ev hapsinde geçirdi: önce Siena'da, sonra Floransa yakınlarındaki Arcetri'deki evinde. Ziyaretçi kabul etmemesi ve eserlerini İtalya dışında bastırmaması emredilmişti; Biography.com'a göre ikisini de dinlemedi. Bayram günlerinde en yakın kiliseye gidebiliyordu. Af ya da tedavi talepleri reddedildi. 1638'de Hollanda'da yayımlanan \"İki Yeni Bilim\"i bu dönemde yazdı; o sırada kör olmuştu ve sağlığı bozulmuştu.",
+        "src": [
+          4,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Galileo 8 Ocak 1642'de Arcetri'de, 77 yaşında, kalp çarpıntısı ve ateşten sonra öldü. Yale University Press'e göre Kilise, Kopernikçiliğin öğretilmesine ancak 1758'de izin verdi; Galileo'nun siyasi hatası ise yetkilileri kışkırtmasıydı.",
+        "src": [
+          8,
+          7,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "History.com – Galileo Galilei (Engizisyon)",
+        "url": "https://www.history.com/topics/inquisition/galileo-galilei",
+        "quote": "Medician Stars",
+        "verified": true
+      },
+      {
+        "title": "Cambridge Üniversitesi – Galileo Galilei (Starry Messenger)",
+        "url": "https://www.sites.hps.cam.ac.uk/starry/galileo.html",
+        "quote": "first astronomer to make full use of the telescope",
+        "verified": true
+      },
+      {
+        "title": "EBSCO Research Starters – Galileo",
+        "url": "https://ebsco.com/research-starters/history/galileo",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "HAO / UCAR – Galileo Galilei (1564-1642)",
+        "url": "https://www2.hao.ucar.edu/education/scientists/galileo-galilei-1564-1642",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Max Planck Topluluğu – Pisa'dan Rönesans insanı",
+        "url": "https://www.mpg.de/7913162/biography",
+        "quote": "under the threat of torture",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Galileo",
+        "url": "https://www.biography.com/scientists/galileo",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "World History Encyclopedia – Galileo zaman çizelgesi",
+        "url": "https://www.worldhistory.org/timeline/Galileo_Galilei",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Yale University Press – David Wootton: Galileo",
+        "url": "https://yalebooks.yale.edu/?p=4212",
+        "quote": "consisted in provoking the authorities",
+        "verified": true
+      },
+      {
+        "title": "History.com – Galileo Galilei (ölümü)",
+        "url": "https://www.history.com/topics/inventions/galileo-galilei",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "İbn-i Sina (Avicenna)",
+    "group": "Bilim insanı",
+    "years": "980 – 1037",
+    "tagline": "Tıp ve felsefe tarihinin en etkili isimlerinden, \"el-Kanun fi't-Tıb\"ın yazarı.",
+    "photo": "foto/IbniSina.jpg",
+    "tags": [
+      "bilim insanı",
+      "hekim",
+      "filozof"
+    ],
+    "paragraphs": [
+      {
+        "text": "İbn-i Sina'nın tam adı Ebû Ali el-Hüseyin bin Abdullah bin Sînâ'dır; Batı'da Avicenna adıyla bilinir. 980 civarında, o dönem Samani Devleti'nin başkenti olan Buhara yakınlarındaki Afşana köyünde doğdu; bölge bugün Özbekistan sınırları içindedir. Çocukluğunu ve gençliğini Buhara'da geçirdi.",
+        "src": [
+          3,
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Buhara sultanı ölünce yıllarca bir yerden bir yere dolaştı. Hukukçu, idareci ve hekim olarak farklı kentlerde çalıştı; 1015-1022 arasında Hemedan Prensi Şemsüddevle'nin hem hekimi hem veziri oldu. Prens ölünce hapsedildi; Isfahan'ı geçici olarak ele geçiren Alaüddevle sayesinde serbest kaldı ve son yıllarını onun hekimi olarak geçirdi.",
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "En ünlü eseri \"el-Kanun fi't-Tıb\" (Tıbbın Kanunu) beş kitaptan oluşur: ilk kitap genel tıp ilkelerini, ikincisi ilaçları (materia medica) anlatır. Kanun 17. yüzyıla kadar standart tıp kitabı olarak kaldı; 1020 dolaylarında yazılan bu eser Latinceye çevrilerek Avrupa'da da yaygınlaştı.",
+        "src": [
+          2,
+          1,
+          6
+        ]
+      },
+      {
+        "text": "İkinci büyük eseri \"Kitâbü'ş-Şifâ\" (Şifa Kitabı), mantık, fizik, matematik ve metafiziği bir araya getiren bir ansiklopedidir; ilk bölümü matematiğe ayrılmıştır. İbn-i Sina tıpla birlikte geometri, astronomi, aritmetik ve müzik üzerine de yazdı. MacTutor onu İslam dünyasının en etkili filozof-bilim insanı olarak tanımlar.",
+        "src": [
+          1,
+          5,
+          0
+        ]
+      },
+      {
+        "text": "1037'de Hemedan'a doğru bir sefer sırasında rahatsızlandı, hastalığı ağırlaştı ve 57 yaşında öldü. Bir anlatıma göre hizmetçisi onu soymak için yemeğine afyon koymuş, o da tıp bilgisiyle kendini iyileştirmiş ama zayıf düşmüştü ve hastalık nüksetti. Hemedan'a gömüldü; mezarının yakınına bir anıt dikildi.",
+        "src": [
+          1,
+          4,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "MacTutor (St Andrews) – Avicenna",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Avicenna",
+        "quote": "most influential of all Islamic philosopher-scientists",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Ebû Ali el-Hüseyin bin Abdullah bin Sînâ",
+        "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/abu-ali-al-husayn-ibn-abdallah-ibn-sina",
+        "quote": "standard medical text until the seventeenth century",
+        "verified": true
+      },
+      {
+        "title": "ABD Kongre Kütüphanesi – The Canon of Medicine",
+        "url": "https://www.loc.gov/item/2021667335",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "PMC – Ibn Sina (Avicenna) hakkında makale",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077049",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Ibn Sina",
+        "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/ibn-sina",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "MacTutor – Heinz Klaus Strick: Ebû Ali İbn Sina",
+        "url": "https://mathshistory.st-andrews.ac.uk/Strick/Avicenna.pdf",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Larousse – Avicenne",
+        "url": "https://www.larousse.fr/encyclopedie/personnage/Avicenne/106902",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Alan Turing",
+    "group": "Bilim insanı",
+    "years": "1912 – 1954",
+    "tagline": "Bilgisayar biliminin ve yapay zekâ düşüncesinin temellerini atan matematikçi.",
+    "photo": "foto/Turing.jpg",
+    "tags": [
+      "bilim insanı",
+      "matematikçi",
+      "kriptolog",
+      "bilgisayar bilimcisi"
+    ],
+    "paragraphs": [
+      {
+        "text": "Alan Turing 23 Haziran 1912'de Londra'nın Maida Vale semtinde doğdu. Matematikte erken yaşta yetenek gösterdi. Sherborne School'da okudu; Cambridge'de King's College'da araştırmaları sayesinde burs aldı ve 1951'de Royal Society üyeliğine seçildi.",
+        "src": [
+          2,
+          0,
+          7,
+          4
+        ]
+      },
+      {
+        "text": "1936'da yayımladığı \"On Computable Numbers\" makalesinde, her türlü talimatı yürütebilen \"evrensel bir makine\" fikrini ortaya koydu; bu makine sonradan \"Turing makinesi\" diye anıldı. Makalede matematikte evrensel bir doğruluk bulma yönteminin olamayacağını ve matematikte her zaman karar verilemeyen önermeler bulunacağını da kanıtladı. Bu çalışma bilgisayar biliminin temeli sayılır. 1936'da Princeton Üniversitesi'ne gitti ve iki yıl sonra mantık alanında doktorasını tamamladı.",
+        "src": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "text": "1938'de Hükûmet Kod ve Şifre Okulu tarafından işe alındı ve savaşın ilan edildiği günün ertesi, 4 Eylül 1939'da Bletchley Park'a geldi. Dilly Knox'un yönettiği Enigma araştırma bölümünde çalıştı. Polonyalı şifre çözücülerin önceki çalışmalarını geliştirerek, Enigma şifrelerini kırmaya yardım eden \"Bombe\" makinesini tasarladı; makine 1940 sonbaharında kullanılıyordu. Aralık 1939'da Alman donanmasının Enigma mesaj göstergelerini nasıl seçtiğini de çözmüştü.",
+        "src": [
+          4,
+          8
+        ]
+      },
+      {
+        "text": "Bilim Müzesi Grubu'na göre Turing'in ve Bletchley Park ekibinin çalışmasının savaşı birkaç yıl kısalttığı tahmin ediliyor. 1942 başında Bletchley Park'ta ayda yaklaşık 39.000 şifreli mesaj çözülüyordu. Turing Aralık 1942'de ABD'ye gitti, Bell Laboratuvarları'nda güvenli ses iletişimi sistemi üzerinde çalıştı ve Ağustos 1943'te döndü.",
+        "src": [
+          0,
+          7,
+          4
+        ]
+      },
+      {
+        "text": "1945'te Londra'daki Ulusal Fizik Laboratuvarı'na (NPL) katıldı. 1948'den ölümüne kadar Manchester'da yaşadı ve dünyanın ilk depolanmış programlı bilgisayarı olan \"Baby\" üzerinde çalıştı. 1950'de \"Computing Machinery and Intelligence\" makalesinde makinelerin düşünüp düşünemeyeceğini sordu ve bugün \"Turing testi\" denen deneyi önerdi; makalesinde bunu \"taklit oyunu\" diye adlandırır.",
+        "src": [
+          3,
+          0,
+          6
+        ]
+      },
+      {
+        "text": "Ocak 1952'de evine bir hırsız girdi; Turing polise, 19 yaşındaki Arnold Murray ile bir ilişkisi olduğunu söyledi. O dönem Britanya'da eşcinsellik suçtu ve Mart 1952'de \"ağır ahlaksızlık\" suçundan mahkûm edildi. Hapis yerine bir yıl süren hormon \"tedavisi\"ni kabul etti; bu uygulama kimyasal hadım etme olarak tanımlanıyor. Mahkûmiyeti yüzünden güvenlik izni kaldırıldı ve GCHQ'daki şifre çalışmalarına devam etmesi yasaklandı.",
+        "src": [
+          2,
+          8,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Turing 7 Haziran 1954'te Wilmslow'daki evinde, 42. yaş gününe kısa süre kala öldü; adli tıp kararı intihar olarak kaydedildi. Başbakan Gordon Brown 2009'da Britanya hükûmeti adına resmî bir özür diledi; Kraliçe II. Elizabeth 2013'te ölümünden sonra ona af verdi. 2016'da \"Turing Yasası\" ile geçmişte eşcinsellik nedeniyle mahkûm edilen binlerce erkek de ölümünden sonra affedildi. 2021'de Bank of England'ın yeni 50 sterlinlik banknotunda onun portresi yer aldı.",
+        "src": [
+          4,
+          3,
+          2,
+          5,
+          9
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Science Museum Group – Alan Turing",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37701/alan-turing",
+        "quote": "laying the groundwork for the invention of the modern computer",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Alan Turing",
+        "url": "https://www.biography.com/scientists/alan-turing",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Alan Turing (hayatı ve af)",
+        "url": "https://www.biography.com/scientists/a94577420/alan-turing",
+        "quote": "mathematics will always contain undecidable propositions",
+        "verified": true
+      },
+      {
+        "title": "Physics Today – Alan Turing",
+        "url": "https://physicstoday.aip.org/news/alan-turing",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Bletchley Park – Alan Turing kısa biyografisi (PDF)",
+        "url": "https://bletchleypark.org.uk/wp-content/uploads/record_attachments/1800.pdf",
+        "quote": "producing a stream of ideas",
+        "verified": true
+      },
+      {
+        "title": "York Üniversitesi – Alan Turing (LGBT+ Tarih Ayı)",
+        "url": "https://www.york.ac.uk/schools-and-colleges/lgbtq-history-month/alan-turing",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "MacTutor – Turing: Churchill'in en iyi atı (PDF)",
+        "url": "https://mathshistory.st-andrews.ac.uk/SH/turing_sh.pdf",
+        "quote": "imitation game",
+        "verified": true
+      },
+      {
+        "title": "Washington Üniversitesi – Alan M. Turing (Britannica metni, PDF)",
+        "url": "https://faculty.washington.edu/seattle/Turing-Machines-2008/4.pdf",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "George Mason Üniversitesi – Alan Turing",
+        "url": "https://mason.gmu.edu/~dajit",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Waterloo Üniversitesi (CEMC) – Alan Mathison Turing (PDF)",
+        "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2025/Alan%20Mathison%20Turing.pdf",
+        "quote": "",
         "verified": true
       }
     ]

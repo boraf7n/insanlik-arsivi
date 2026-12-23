@@ -809,7 +809,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "Tarihi asker",
     "years": "1881 – 1938",
     "tagline": "Kurtuluş Savaşı'nın önderi, Türkiye Cumhuriyeti'nin kurucusu ve ilk cumhurbaşkanı.",
-    "photo": "foto/Atatürk.jpg",
+    "photo": "foto/Ataturk.jpg",
     "theme": "bayrak",
     "fileNo": "1881",
     "tags": [
@@ -1275,6 +1275,345 @@ window.PEOPLE = window.PEOPLE.concat([
       {
         "title": "Webtekno – Atatürk'ün geçirdiği hastalıklar",
         "url": "https://www.webtekno.com/ataturk-gecirdigi-hastaliklar-h136754.html",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Kanuni Sultan Süleyman",
+    "group": "Tarihi asker",
+    "years": "1494 – 1566",
+    "tagline": "Osmanlı'yı gücünün zirvesine taşıyan, 46 yıl hüküm süren padişah.",
+    "photo": "foto/Kanuni.jpg",
+    "tags": [
+      "tarihi asker",
+      "padişah",
+      "komutan"
+    ],
+    "paragraphs": [
+      {
+        "text": "Kanuni Sultan Süleyman Trabzon'da doğdu; doğum tarihi kaynaklarda 1494 ya da 1495 olarak veriliyor. Babası Yavuz Sultan Selim, annesi Hafsa Hatun'dur. Babası 21 Eylül 1520'de ölünce 30 Eylül'de, 26 yaşında tahta çıktı. Osmanlı'nın onuncu ve en uzun süre hüküm süren padişahıydı: yaklaşık 46 yıl.",
+        "src": [
+          1,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "İlk seferini Belgrad'a yaptı: 29 Ağustos 1521'de şehri Macarlardan aldı; bu, büyük atası Fatih'in başaramadığı bir hedefti. 1522'de Rodos'u Hospitalier Şövalyeleri'nden aldı. TDV İslâm Ansiklopedisi'ne göre Belgrad ile Rodos onun iki ana hedefiydi; Belgrad, Orta Avrupa'nın anahtarı durumundaydı.",
+        "src": [
+          2,
+          1,
+          5,
+          4
+        ]
+      },
+      {
+        "text": "29 Ağustos 1526'da Mohaç Muharebesi'nde Macaristan Kralı II. Layoş'u yendi; Layoş savaşta öldü ve Macaristan Krallığı çöktü. 1529'da ordusuyla Viyana önlerine kadar ilerledi ama şehri alamadı; 1532'de çıktığı büyük sefer karışık sonuçlar verdi.",
+        "src": [
+          1,
+          4,
+          0,
+          6
+        ]
+      },
+      {
+        "text": "Süleyman döneminde Osmanlı gücü denizlerde de zirveye çıktı. Hukuk düzenlemeleri nedeniyle \"Kanuni\" lakabıyla anıldı: Ohio State University'nin Origins sitesine göre kanunları derleyip düzenlemesi ona bu unvanı kazandırdı ve bugün hâlâ dünya çapında \"Kanuni\" diye bilinir. ABD Kongre Binası'ndaki bir bas-relief ile dünyanın büyük kanun koyucuları arasında anılır.",
+        "src": [
+          3,
+          6
+        ]
+      },
+      {
+        "text": "Kanuni'nin emriyle yaptırılan Süleymaniye Külliyesi, dönemin ihtişamını günümüze taşıyan en önemli eserlerden biridir. Hukuk, diplomasi, mimari ve edebiyat alanlarında da kalıcı bir miras bıraktı. Hürrem adındaki bir cariyeyle ömür boyu sürecek bir ilişki yaşadı; sekiz oğlu ve iki kızı olduğu belirtilir.",
+        "src": [
+          3,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "1566'da yetmiş yaşını aşmış olmasına ve sağlık sorunlarına rağmen son kez ordunun başında sefere çıktı; hedef Zigetvar Kalesi'ydi. Yaklaşık bir ay süren kuşatma sırasında sağlığı ağırlaştı ve Süleyman, 6-7 Eylül 1566 arasında (kaynaklar farklı gün veriyor) otağında öldü. Cenaze töreni Fatih Camii'nde yapıldı.",
+        "src": [
+          3,
+          1,
+          5
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "World History Encyclopedia – Kanuni Sultan Süleyman (Türkçe)",
+        "url": "https://www.worldhistory.org/trans/tr/1-21599/kanuni-sultan-suleyman/",
+        "quote": "Osmanlı İmparatorluğu'nun onuncu ve en uzun süre hüküm süren padişahıydı",
+        "verified": true
+      },
+      {
+        "title": "İslam ve İhsan – Kanuni Sultan Süleyman kimdir?",
+        "url": "https://www.islamveihsan.com/kanuni-sultan-suleyman-kimdir.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Michigan Üniversitesi (Larimore) – Süleyman dönemi zaman çizelgesi",
+        "url": "https://public.websites.umich.edu/sarhaus/larimore02/Suleyman2.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sabah – Büyük sultanın ölüm yıldönümü",
+        "url": "https://www.sabah.com.tr/yasam/buyuk-sultanin-olum-yildonumu-7655936",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "World History Encyclopedia – Suleiman I",
+        "url": "https://www.worldhistory.org/Suleiman_I/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi – Süleyman I",
+        "url": "https://islamansiklopedisi.org.tr/suleyman-i",
+        "quote": "Orta Avrupa'nın kilidi",
+        "verified": true
+      },
+      {
+        "title": "Ohio State Üniversitesi (Origins) – Süleyman the Magnificent",
+        "url": "https://origins.osu.edu/milestones/suleyman-suleiman-the-magnificent-ottoman-empire",
+        "quote": "law giver",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Yavuz Sultan Selim",
+    "group": "Tarihi asker",
+    "years": "1470 civarı – 1520",
+    "tagline": "Sekiz yılda Osmanlı topraklarını 2,5 kattan fazla büyüten padişah.",
+    "photo": "foto/Yavuz.jpg",
+    "tags": [
+      "tarihi asker",
+      "padişah",
+      "komutan"
+    ],
+    "paragraphs": [
+      {
+        "text": "Yavuz Sultan Selim, 1470 dolaylarında Amasya'da doğdu (kaynaklarda doğum yılı 1467 ile 1470 arasında veriliyor). Kardeşleriyle ve babasıyla yaptığı mücadeleyi kazanarak 24 Nisan 1512'de tahta çıktı. Osmanlı'nın dokuzuncu padişahıdır ve saltanatı yalnızca sekiz yıl sürdü.",
+        "src": [
+          2,
+          6,
+          0
+        ]
+      },
+      {
+        "text": "Tahta çıkınca ilk hedefi, Osmanlı için ciddi bir dinî ve siyasi tehdit sayılan Safevi Şahı İsmail oldu. 20 Mart 1514'te Edirne'den yola çıktı; beş ay süren çetin bir seferin sonunda 23 Ağustos 1514'te Çaldıran'da Şah İsmail'i yendi. Tebriz'e girdi, ancak kış şartları yüzünden Amasya'ya dönüldü; Erzincan ve Bayburt ele geçirilmişti. Doğu ve Güneydoğu Anadolu da Osmanlı hâkimiyetine girdi.",
+        "src": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Memlük Devleti'nin Safevilerle yakınlaştığını öğrenince Haziran 1516'da ikinci doğu seferine çıktı. 24 Ağustos 1516'da Mercidabık'ta Memlük ordusunu yendi; Mısır hükümdarı Kansu Gavri bu savaşta öldü ve Suriye Osmanlı topraklarına katıldı.",
+        "src": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "text": "9 Ocak 1517'de Gazze'den Mısır'a doğru yola çıktı; zorlu bir çöl yolculuğunun ardından 22 Ocak 1517'de Ridaniye'de yeniden toparlanan Memlük ordusunu bozguna uğrattı. Kahire'ye girdi (kaynaklar bu tarihi 24 Ocak ya da 4 Şubat olarak veriyor) ve Memlük Devleti'ne son verdi. Mekke, Medine ve Kudüs gibi kutsal yerler Osmanlı himayesine girdi; \"Hâdimü'l-Haremeyn\" unvanı da bu dönemde kullanılmaya başlandı.",
+        "src": [
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "text": "Mısır seferinin ardından kutsal emanetleri İstanbul'a getirdi. Osmanlı anlatılarına göre halifelik de Osmanlı'ya geçti. Tarihçi Erhan Afyoncu'ya göre Mısır'ın fethi, Osmanlılar için İstanbul'un fethi kadar önemliydi; Hindistan ticaretinden elde edilen gelir imparatorluğu ekonomik olarak güçlendirdi. AA'ya göre Selim'in saltanatında Osmanlı toprakları 2,5 kattan fazla genişledi.",
+        "src": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Yavuz Sultan Selim, Eylül 1520'de, henüz elli yaşında, \"aslan pençesi\" denen bir çıban yüzünden öldü. Ölüm günü kaynaklarda farklı veriliyor (12 Eylül ya da 21-22 Eylül); Erhan Afyoncu ölüm yerini Çorlu olarak yazıyor. Yerine oğlu Kanuni Sultan Süleyman geçti.",
+        "src": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Habertürk – Yavuz Sultan Selim",
+        "url": "https://www.haberturk.com/yavuz-sultan-selim-992506",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "İslam ve İhsan (AA) – Kutsal emanetleri ve hilafeti İstanbul'a getiren padişah",
+        "url": "https://www.islamveihsan.com/kutsal-emanetleri-ve-hilafeti-istanbula-getiren-osmanli-sultani-yavuz-sultan-selim.html/amp",
+        "quote": "topraklarını 2,5 kattan fazla genişletti",
+        "verified": true
+      },
+      {
+        "title": "Sabah – Erhan Afyoncu: Büyük Cihangir 500 yıl önce gözlerini yumdu",
+        "url": "https://www.sabah.com.tr/yazarlar/erhan-afyoncu/2020/09/27/buyuk-cihangir-500-yil-once-dunyaya-gozlerini-yumdu",
+        "quote": "Kaleler değil ülkeler fethetti",
+        "verified": true
+      },
+      {
+        "title": "GZT – Yavuz Sultan Selim'in fırtına gibi geçen hayatı",
+        "url": "https://www.gzt.com/tarih/yavuz-sultan-selimin-firtina-gibi-gecen-hayati-4217973",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sabah – Yavuz Sultan Selim",
+        "url": "https://www.sabah.com.tr/yavuz-sultan-selim",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "En Son Haber – Osmanlı'nın en önemli sultanı: Yavuz Sultan Selim",
+        "url": "https://www.ensonhaber.com/osmanlinin-en-onemli-sultani-yavuz-sultan-selim-h1545747",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "EBSCO Research Starters – Memlük-Osmanlı savaşları",
+        "url": "https://www.ebsco.com/research-starters/history/mamluk-ottoman-wars",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Timur (Timurlenk)",
+    "group": "Tarihi asker",
+    "years": "1336 – 1405",
+    "tagline": "Semerkant merkezli Timurlu İmparatorluğu'nu kuran fatih.",
+    "photo": "foto/Timur.jpg",
+    "tags": [
+      "tarihi asker",
+      "emir",
+      "komutan"
+    ],
+    "paragraphs": [
+      {
+        "text": "Timur (Timurlenk), 1336 dolaylarında Semerkant yakınlarında doğdu. 1366'da Emir Hüseyin ile birlikte Maveraünnehir'i ele geçirdi; bir anlatıma göre Hüseyin'e ihanet edip onu öldürttü ve 1370 civarında bölgenin tek hâkimi oldu. Hükümdarlığını meşrulaştırmak için eşlerinden birinin Moğol hanlarıyla bağlantısından yararlandı.",
+        "src": [
+          2,
+          7,
+          1
+        ]
+      },
+      {
+        "text": "1370'ten 1405'e kadar durmadan sefer yaptı. Başlıca ikametgâhı Semerkant'tı ama ömrünün büyük bölümünü seferlerde geçirdi. İran'ın, Irak'ın ve bugünkü Afganistan'ın çoğunu hâkimiyetine aldı, Altın Orda'nın güney Rusya bozkırlarındaki topraklarını harap etti. 1370-1380 arasındaki seferler Harezm'in fethiyle sonuçlandı.",
+        "src": [
+          3,
+          9
+        ]
+      },
+      {
+        "text": "1398-99 kışında Hindistan'a girdi: Sultan Mahmud Şah II'nin ordusunu Panipat'ta yendi ve Delhi Sultanlığı'nın başkenti Delhi'yi yağmaladı. Delhi'nin eski haline gelmesi yüz yıldan fazla sürdü; Timur, Delhi'den getirilen taşlarla Semerkant'ta bir cami yaptırdı. Kaynaklarda Delhi önünde zırhlı savaş fillerine karşı kazanılan bir zaferden de söz edilir.",
+        "src": [
+          1,
+          7,
+          8
+        ]
+      },
+      {
+        "text": "1399'da Suriye'ye girip Halep'i yağmaladı; 1401'de Bağdat'ı yıktı. Anlatılara göre Bağdat'ta kelle piramidi yaptırdı; fethettiği halkları yıldırmak için korkunç yollara başvurduğuna dair pek çok hikâye de dolaşır.",
+        "src": [
+          2,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Osmanlı Sultanı I. Bayezid İstanbul'u kuşatmaya hazırlanırken Timur doğudan saldırdı. İkisi arasında meydan okuyan, hakaret dolu mektuplar gidip geldi. 28 Temmuz 1402'de Ankara Savaşı'nda Bayezid yenildi ve esir alındı; birkaç ay sonra esirken öldü. Bu yenilgi 11 yıl süren bir Osmanlı iç savaşını başlattı. Larousse'a göre Timur bu sırada İzmir'i de aldı.",
+        "src": [
+          2,
+          5,
+          6,
+          4
+        ]
+      },
+      {
+        "text": "Timur 1404'te Semerkant'a döndü ve Çin'deki Ming Hanedanı'na karşı bir sefere hazırlandı; ilk kez bir kış seferi planlıyordu. Çin'e giderken hastalandı ve Şubat 1405'te Otrar'da (bugünkü Kazakistan) öldü; kaynaklar ölüm gününü 14 ile 19 Şubat arasında veriyor. Cenazesi Semerkant'a götürüldü ve Gur-ı Emir türbesine gömüldü.",
+        "src": [
+          0,
+          7,
+          8,
+          5
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "World History Encyclopedia – Timur",
+        "url": "https://www.worldhistory.org/Timur",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "World History Encyclopedia – Timur (ansiklopedi maddesi)",
+        "url": "https://www.worldhistory.org/wiki/T/Timur.htm",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "World History Encyclopedia – Timur zaman çizelgesi",
+        "url": "https://www.worldhistory.org/timeline/Timur",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Oxford Bibliographies – Timur",
+        "url": "https://academic.oup.com/reference/62399/reference-article/571521553",
+        "quote": "spent much of his life on campaign",
+        "verified": true
+      },
+      {
+        "title": "Store norske leksikon – Timur Lenk",
+        "url": "https://snl.no/Timur_Lenk",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "The Diplomat – The Death of Timur",
+        "url": "https://thediplomat.com/2016/02/the-death-of-timur",
+        "quote": "touched off the 11-year Ottoman civil war",
+        "verified": true
+      },
+      {
+        "title": "Larousse – Timur Lang",
+        "url": "https://www.larousse.fr/encyclopedie/personnage/Timur_Lang/146831",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "WorldAtlas – Tamerlane: son büyük fatih",
+        "url": "https://worldatlas.com/middle-ages/tamerlane-the-last-great-conqueror-of-central-asia.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "History Hit – Timur'un ölümü",
+        "url": "https://www.historyhit.com/1405-death-dread-conqueror-timur/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopædia Universalis – Tamerlan",
+        "url": "https://www.universalis.fr/encyclopedie/tamerlan-timour-timur-leng/2-les-triomphes-militaires/",
         "quote": "",
         "verified": true
       }

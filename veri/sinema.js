@@ -120,7 +120,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "Sinemacı",
     "years": "1910 – 1998",
     "tagline": "Rashomon ile Batı'ya Japon sinemasını tanıtan yönetmen.",
-    "photo": "foto/Akira.jpg",
+    "photo": "foto/Kurosawa.jpg",
     "tags": [
       "sinemacı",
       "yönetmen",
@@ -788,6 +788,348 @@ window.PEOPLE = window.PEOPLE.concat([
       {
         "title": "Larousse – Orson Welles",
         "url": "https://www.larousse.fr/encyclopedie/personnage/Orson_Welles/149605",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Yılmaz Güney",
+    "group": "Sinemacı",
+    "years": "1937 – 1984",
+    "tagline": "Türk sinemasının \"Çirkin Kral\"ı; Altın Palmiye'li \"Yol\"un senaristi.",
+    "photo": "foto/YilmazGuney.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "oyuncu",
+      "senarist",
+      "yazar"
+    ],
+    "paragraphs": [
+      {
+        "text": "Yılmaz Güney, asıl adıyla Yılmaz Pütün, 1 Nisan 1937'de Adana yakınlarında bir köyde doğdu. Babası Kürt kökenli bir tarım işçisiydi; kendisi daha sonra \"topraksız bir köylü ailesinin çocuğu\" olduğunu söyledi. 1957'de İstanbul'a İktisat Fakültesi'nde okuma hayaliyle geldi ama devam edemedi: 1955'ten beri süren bir dava onu önce 7,5 yıl ağır hapis ve 2,5 yıl sürgün cezasına çarptırdı; sonradan ceza 1,5 yıl ağır hapse ve altı ay sürgüne indirildi. Eğitimini \"hayatın okulunda\" sürdürdüğünü anlatır.",
+        "src": [
+          9,
+          0
+        ]
+      },
+      {
+        "text": "1959'da Atıf Yılmaz'ın yanında sinemaya başladı; oyuncu olarak \"Çirkin Kral\" lakabıyla tanındı. 1968-1970 arasında askerliğini yaptı. 1970'te senaristi, yönetmeni, yapımcısı ve başrol oyuncusu olduğu \"Umut\"ta, define umuduyla hayatını harcayan yoksul bir at arabacısını (Cabbar) canlandırdı. Film Adana Altın Koza Film Festivali'nden altı ödülle döndü ve Türk sinema tarihinde bir dönüm noktası sayılır. 1972'de \"Boynu Bükük Öldüler\" romanıyla Orhan Kemal Roman Ödülü'nü aldı. Rudaw'a göre 114 filmde oyuncu, 26 filmde yönetmen, 64 filmde senarist olarak yer aldı.",
+        "src": [
+          7,
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "text": "12 Mart muhtırasının ardından yeniden tutuklandı; 1972'de \"devrimcilere yardım\" gerekçesiyle 10 yıl hapis ve sürgün cezası aldı. Daha önce, 1961'de bir öyküsünde komünizm propagandası yaptığı gerekçesiyle 1,5 yıl hapse mahkûm edilmişti. Cezaevindeyken eşine yazdığı mektuplar \"Selimiye Mektupları\" adıyla kitaplaştı ve \"Güney\" adlı bir sanat-kültür dergisi çıkardı.",
+        "src": [
+          0,
+          3,
+          5,
+          4,
+          21
+        ]
+      },
+      {
+        "text": "Güney'in hayatının en tartışmalı olayı \"Yumurtalık Olayı\"dır. 13 Eylül 1974'te \"Endişe\" filminin Adana'nın Yumurtalık ilçesindeki çekimleri sırasında bir gazinoda çıkan tartışmada Yumurtalık Hâkimi Sefa Mutlu tabancayla vurularak öldürüldü. Ankara 1. Ağır Ceza Mahkemesi, 13 Temmuz 1976'da Güney'i \"asli fail\" sayarak 19 yıl hapse mahkûm etti (haksız tahrikle öldürmeden 18 yıl, ruhsatsız silahtan 1 yıl). Güney mahkemede hâkimi kendisinin vurmadığını, silahın başka biri tarafından ateşlenmiş olabileceğini savundu. Mahkûmiyet bugün de geçerlidir. 2023'te ailesi davanın yeniden görülmesini ve Mutlu'nun mezarının açılıp otopsi yapılmasını istedi; dilekçede hâkimin olay sırasında alkollü olduğu, üçüncü bir kişinin ateş etmiş olabileceği ve yargılamanın taraflı yapıldığı ileri sürüldü. 200'ü aşkın sanatçı ve yazar yeniden yargılama çağrısı yaptı. Haberler.com'a göre ailenin AİHM'e yaptığı başvuru, davanın yeniden görüldüğü ya da Güney'in aklandığı anlamına gelmiyor. Sefa Mutlu'nun ailesi ise Güney'in katil olduğunu söylüyor. Güney 1981'de cezaevinden izinle çıkıp yurt dışına gitti.",
+        "src": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "text": "Güney hakkındaki bir başka tartışma, kadınlara yönelik şiddet iddialarıdır. İlk eşi Nebahat Çehre, Güney'in kendisine birden çok kez fiziksel şiddet uyguladığını ve bu yüzden ondan ayrıldığını anlattı; ayrıca Güney'in arabasıyla kendisine çarptığını ve \"Eşrefpaşalı\" (1966) çekimlerinde başının üstüne konan bardağa silahla ateş ettiğini söyledi. Güney'in eski yardımcısı Abdurrahman Keskiner de bu olayları gördüğünü söyleyerek benzer anlatımlarda bulundu. Bunlar mahkeme kararı değil, kişilerin anlatımlarıdır; baktığım kaynaklarda Güney'in kadına şiddetten verilmiş bir mahkûmiyet kararı geçmiyor. Eşi Fatoş Güney ise Güney'in kadına şiddet uygulayan biri olarak gösterilmesine itiraz ediyor ve bu imajın Çehre'nin röportajlarıyla beslendiğini savunuyor.",
+        "src": [
+          1,
+          17,
+          19,
+          18,
+          20
+        ]
+      },
+      {
+        "text": "Cezaevindeyken yazdığı senaryolardan \"Sürü\" (1978) Zeki Ökten, \"Yol\" (1981) Şerif Gören tarafından çekildi. Norveç ansiklopedisi SNL'e göre Yol'u hücresinden, asistanı Gören'in yardımıyla yönetti; film sonradan Güney'in sürgüne gittiği İsviçre ve Fransa'da tamamlandı. Kenan Tekeş'in yazısına göre Güney filmi Fransa'ya götürüp orada kurguladı.",
+        "src": [
+          6,
+          8,
+          10
+        ]
+      },
+      {
+        "text": "Yol, 1982'de Cannes Film Festivali'nde Costa-Gavras'ın \"Kayıp\" (Missing) filmiyle birlikte Altın Palmiye'yi paylaştı ve FIPRESCI Ödülü'nü de aldı. Cannes'ın resmî kayıtlarında film Şerif Gören ve Yılmaz Güney yönetmenliğinde, Güney'in senaryosu ve diyaloglarıyla yer alır. Yol, Altın Palmiye kazanan ilk Türk filmi oldu; Türkiye'de ise uzun yıllar yasaklı kaldı.",
+        "src": [
+          2,
+          0,
+          10
+        ]
+      },
+      {
+        "text": "Altın Palmiye'den sonra, 1983'te vatandaşlıktan çıkarıldı. Son filmi \"Duvar\"ı (1983) Paris'te sürgünde çekti. 9 Eylül 1984'te Paris'te mide kanserinden öldü ve Père Lachaise Mezarlığı'na (62. bölüm) gömüldü. Ölümünden sonra eşi Fatoş Güney öncülüğünde Yılmaz Güney Vakfı kuruldu. Adana Altın Koza Film Festivali'nde 2008'den beri adına bir ödül veriliyor.",
+        "src": [
+          7,
+          10,
+          6,
+          4,
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bianet – Yılmaz Güney anılıyor",
+        "url": "https://bianet.org/haber/ben-yilmaz-putun-topraksiz-bir-koylu-ailenin-cocuguyum-230568",
+        "quote": "hayatın okulunda",
+        "verified": true
+      },
+      {
+        "title": "Bianet – Yılmaz Güney kimdir?",
+        "url": "https://bianet.org/haber/yilmaz-guney-kimdir-299607",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Anadolu Ajansı (haberler.com) – Türkiye'ye ilk Altın Palmiye'yi kazandıran sanatçı",
+        "url": "https://www.haberler.com/guncel/portre-turkiye-ye-ilk-altin-palmiye-odulu-20217852-haberi/",
+        "quote": "Altın Palmiye kazanan ilk Türk filmi",
+        "verified": true
+      },
+      {
+        "title": "Anadolu Ajansı – Türkiye'ye ilk Altın Palmiye ödülü kazandıran sanatçı Yılmaz Güney",
+        "url": "https://www.aa.com.tr/tr/kultur/turkiyeye-ilk-altin-palmiye-odulu-kazandiran-sanatci-yilmaz-guney/4050476",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Posta – Yılmaz Güney vefatının yıl dönümünde anılıyor",
+        "url": "https://www.posta.com.tr/magazin/yilmaz-guney-vefatinin-yil-donumunde-aniliyor-cirkin-kral-lakapli-yilmaz-guneyin-vefatinin-36-yili-2276224",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Rudaw – Yılmaz Güney (1)",
+        "url": "https://rudaw.net/turkish/categories/culture/1283703",
+        "quote": "Çirkin Kral",
+        "verified": true
+      },
+      {
+        "title": "Rudaw – Yılmaz Güney (2)",
+        "url": "https://rudaw.net/turkish/culture/09092020",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NTV – İyi ki doğdun Çirkin Kral",
+        "url": "https://www.ntv.com.tr/turkiye/iyi-ki-dogdun-cirkin-kral,XIte-hua30-Mv-k8NGFw9w",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Store norske leksikon – Yilmaz Güney",
+        "url": "https://snl.no/Yilmaz_Güney",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Fransız Mülteci Koruma Ofisi (OFPRA) – Yılmaz Güney",
+        "url": "https://ofpra.gouv.fr/en/images-gallery/famous-refugees/yilmaz-guney-filmmaker-actor-and-writer",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Bianet – Kenan Tekeş: Yılmaz Güney Doğu'ya",
+        "url": "https://bianet.org/yazi/yilmaz-guney-dogu-ya-140744",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Bianet – Güney ailesi mahkemeye başvurdu: Sefa Mutlu'nun mezarı açılsın",
+        "url": "https://bianet.org/haber/yilmaz-guneyin-ailesi-mahkemeye-basvurdu-sefa-mutlunun-mezari-acilsin-288469",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sözcü – Yılmaz Güney davası yeniden görülsün",
+        "url": "https://www.sozcu.com.tr/yilmaz-guney-davasi-yeniden-gorulsun-p4358",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "En Son Haber – Aslı Didari: Yılmaz Güney'in sanatı güzel de ya Sefa Mutlu'nun hayalleri?",
+        "url": "https://www.ensonhaber.com/yazarlar/asli-didari/yilmaz-guneyin-sanati-guzel-de-ya-olen-hakimin-hayalleri",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "En Son Haber – Hâkim Sefa Mutlu'nun kardeşi konuştu",
+        "url": "https://www.ensonhaber.com/yilmaz-guneyin-vurdugu-hakimin-kardesi-konustu-2012-09-19.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Bianet – Sanatçı ve yazarlardan çağrı: Yılmaz Güney yeniden yargılansın",
+        "url": "https://bianet.org/haber/sanatci-ve-yazarlardan-cagri-yilmaz-guney-yeniden-yargilansin-289478",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Haberler.com – Yılmaz Güney'in 50 yıllık dosyasında yeni mektup",
+        "url": "https://www.haberler.com/magazin/yilmaz-guneyin-50-yillik-cinayet-dosyasinda-soke-20457579-haberi/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Milli Gazete – Nebahat Çehre ve Yılmaz Güney neden ayrıldı?",
+        "url": "https://www.milligazete.com.tr/nebahat-cehre-ve-yilmaz-guney-neden-ayrildi-kac-yil-evli-kaldilar-evlilikleri-ve-yasadiklari-olaylar",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Habertürk – Fatoş Güney, Nebahat Çehre'yi sorumlu tuttu",
+        "url": "https://www.haberturk.com/kesfet/fatos-guney-farah-zeynep-abdullah-in-sozlerinden-nebahat-cehre-yi-sorumlu-tuttu-iste-olayin-perde-3931479",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Yeni Şafak – Abdurrahman Keskiner'in anlatımı",
+        "url": "https://www.yenisafak.com/kultur-sanat/bu-da-dayakci-yilmaz-guney-417349",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Hürriyet – Fatoş Güney'den salvolar",
+        "url": "https://www.hurriyet.com.tr/kelebek/hayat/fatos-guneyden-salvolar-43396825",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Karar – Yılmaz Güney kimdir?",
+        "url": "https://www.karar.com/karar-biyografi/yilmaz-guney-kimdir-ne-zaman-ve-nasil-oldu-1631792",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Federico Fellini",
+    "group": "Sinemacı",
+    "years": "1920 – 1993",
+    "tagline": "La Strada'dan 8½'a, dünya sinemasının en etkili İtalyan yönetmenlerinden biri.",
+    "photo": "foto/Fellini.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "senarist"
+    ],
+    "paragraphs": [
+      {
+        "text": "Federico Fellini 20 Ocak 1920'de İtalya'nın Rimini kentinde doğdu. Gezgin tüccar olan babası Urbano sonradan \"La Dolce Vita\" ve \"8½\" filmlerinde bir karakter olarak göründü; annesi Ida Romalıydı ve 1939'da onunla birlikte Roma'ya gitti. Fellini orada Roma Üniversitesi'ne kaydoldu. Sinemaya yazar olarak girdi.",
+        "src": [
+          3,
+          4
+        ]
+      },
+      {
+        "text": "1950'de \"Luci del varietà\" ile yönetmenliğe adım attı; 1953'te \"I Vitelloni\"yi çekti. Gerçek çıkışı, eşi Giulietta Masina'nın da oynadığı \"La Strada\" (1954) oldu: film 1954'te Venedik'te Büyük Ödül'ü, ardından En İyi Yabancı Film Oscar'ını kazandı; bu, o dalın ilk Oscar'ı olarak anılır.",
+        "src": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "text": "\"Cabiria'nın Geceleri\" (1957) ona En İyi Yabancı Film dalında ikinci Oscar'ını getirdi. \"La Dolce Vita\" (1960), TCM'ye göre bir gazetecinin gözünden, Marcello Mastroianni'nin canlandırdığı Fellini'nin alter egosuyla çağdaş İtalyan toplumuna geniş bir bakış sunar. Film Cannes'da Altın Palmiye'yi kazandı ve Fellini'ye En İyi Yönetmen Oscar adaylığı getirdi. \"Paparazzi\" sözcüğü, filmdeki fotoğrafçı karakter Paparazzo'dan türemiştir.",
+        "src": [
+          0,
+          2,
+          3,
+          6
+        ]
+      },
+      {
+        "text": "\"8½\" (1963), bir yönetmenin yaratıcılık bunalımını anlatan filmdir; Sky TG24 filmi bir yönetmenin yaratıcılığı ve acıları üzerine bir yolculuk olarak tanımlar. Film üçüncü En İyi Yabancı Film Oscar'ını getirdi. Ardından \"Giulietta degli spiriti\" (1965) ve \"Satyricon\" (1969) geldi.",
+        "src": [
+          8,
+          0,
+          5
+        ]
+      },
+      {
+        "text": "\"Roma\" (1972) ve \"Amarcord\"u (1973) çekti; Amarcord da En İyi Yabancı Film Oscar'ı kazandı. Cannes 1987'de ona özel bir ödül verdi. Fellini 12 Oscar adaylığı aldı ve yönettiği dört film bu dalda Oscar kazandı.",
+        "src": [
+          0,
+          7,
+          1
+        ]
+      },
+      {
+        "text": "1993'te 65. Akademi Ödülleri'nde, tüm kariyeri için verilen onursal Oscar'ı aldı; Cambridge'e göre bu onun beşinci Oscar'ıydı. Birkaç ay sonra, 31 Ekim 1993'te Roma'da kalp krizinden öldü; 73 yaşındaydı.",
+        "src": [
+          7,
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Encyclopedia.com – Fellini, Federico",
+        "url": "https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/federico-fellini",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Cambridge University Press – Federico Fellini: a life in the cinema",
+        "url": "https://www.cambridge.org/core/books/films-of-federico-fellini/federico-fellini-a-life-in-the-cinema/4A6D7F7311BA7DA572D13E2D6F83F8F9",
+        "quote": "reached the pinnacle of international success",
+        "verified": true
+      },
+      {
+        "title": "TCM – Federico Fellini biyografisi",
+        "url": "https://www.tcm.com/articles/featured-directors/60371/federico-fellini-bio",
+        "quote": "panoramic view of contemporary Italian society",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Federico Fellini",
+        "url": "https://www.imdb.com:443/name/nm0000019",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Store norske leksikon – Federico Fellini",
+        "url": "https://snl.no/Federico_Fellini",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Apple TV – Federico Fellini",
+        "url": "https://tv.apple.com/us/person/federico-fellini/umc.cpc.1v87eks1ew4t7gkbq2p9f5bvv",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Lex.dk – Federico Fellini",
+        "url": "https://lex.dk/Federico_Fellini",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Plex – Federico Fellini",
+        "url": "https://watch.plex.tv/fr/person/federico-fellini",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sky TG24 – Ultimo Fellini, anma belgeseli",
+        "url": "https://tg24.sky.it/spettacolo/cinema/2026/10/31/ultimo-fellini-docufilm-anniversario-morte",
         "quote": "",
         "verified": true
       }
