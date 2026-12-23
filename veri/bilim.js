@@ -174,7 +174,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "Bilim insanı",
     "years": "1815 – 1852",
     "tagline": "Analitik Makine için yazdığı notlarla bilgisayar tarihine geçen matematikçi.",
-    "photo": null,
+    "photo": "foto/Ada.jpg" ,
     "tags": [
       "bilim insanı",
       "matematikçi",

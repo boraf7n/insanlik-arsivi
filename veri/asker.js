@@ -809,7 +809,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "Tarihi asker",
     "years": "1881 – 1938",
     "tagline": "Kurtuluş Savaşı'nın önderi, Türkiye Cumhuriyeti'nin kurucusu ve ilk cumhurbaşkanı.",
-    "photo": "foto/Ataturk.jpg",
+    "photo": "foto/Atatürk.jpg",
     "theme": "bayrak",
     "fileNo": "1881",
     "tags": [

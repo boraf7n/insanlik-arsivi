@@ -6,7 +6,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "İş insanı",
     "years": "1955 – 2011",
     "tagline": "Apple'ın kurucu ortağı; şirketi ayrılıp geri dönerek yeniden ayağa kaldırdı.",
-    "photo": null,
+    "photo": "foto/Steve.jpg",
     "tags": [
       "iş insanı",
       "girişimci",
