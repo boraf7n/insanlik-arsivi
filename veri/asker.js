@@ -1618,5 +1618,258 @@ window.PEOPLE = window.PEOPLE.concat([
         "verified": true
       }
     ]
+  },
+  {
+    "name": "Barbaros Hayreddin Paşa",
+    "group": "Tarihi asker",
+    "years": "1478 civarı – 1546",
+    "tagline": "Osmanlı donanmasını Akdeniz'in hâkimi yapan Kaptan-ı Derya.",
+    "photo": "foto/Barbaros.jpg",
+    "tags": [
+      "tarihi asker",
+      "amiral",
+      "Kaptan-ı Derya",
+      "denizci"
+    ],
+    "paragraphs": [
+      {
+        "text": "Barbaros Hayreddin Paşa'nın asıl adı Hızır'dır; Midilli Adası'nda, yaklaşık 1478'de doğdu (kaynaklarda doğum yılı 1466 ile 1478 arasında veriliyor). Ağabeyleri İshak, Oruç ve İlyas'tı. Küçük yaşta Eğriboz, Midilli ve Selanik arasında deniz ticaretiyle uğraştı.",
+        "src": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "text": "Hızır ve Oruç Reis 1516-1517'de İspanyollara karşı Tenes, Tlemsen ve Oran kentlerini ele geçirip Cezayir'i denetimlerine aldı. Hızır Reis 1520-1525 arasında Avrupa'nın Akdeniz kıyılarını vurdu ve 1525'te Cezayir'i yeniden ele geçirdi. Ağabeyinin ölümünden sonra Cezayir'in yönetimini üstlendi ve Cezayir'i Osmanlı hâkimiyetine bağladı.",
+        "src": [
+          8,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Kanuni Sultan Süleyman onu 1533'te İstanbul'a davet etti. 28 Aralık 1533'te Kanuni'yle görüşen Barbaros, Kemankeş Ahmet Paşa'nın yerine Kaptan-ı Derya (Osmanlı donanma komutanı) oldu; makam o zamana kadar Gelibolu sancakbeyliği derecesindeydi, Barbaros'la birlikte beylerbeylik rütbesine yükseldi. \"Hayreddin\" ismini Kanuni verdi. Kaptan-ı Derya olduktan sonra ilk işi Tersane-i Amire'yi (Osmanlı Tersanesi) yeniden düzenlemek ve donanmayı modernleştirmek oldu.",
+        "src": [
+          5,
+          1,
+          4
+        ]
+      },
+      {
+        "text": "1534'te Tunus'u ele geçirdi. 1536'da daha güçlü bir donanmayla İtalya kıyılarını vurdu ve 1536-37'de Ege Denizi'ndeki Venedik adalarını Osmanlı topraklarına kattı.",
+        "src": [
+          7,
+          2
+        ]
+      },
+      {
+        "text": "Preveze Deniz Savaşı 27 Eylül 1538'de (bazı kaynaklar 28 Eylül yazıyor) yapıldı. Barbaros, Cenevizli amiral Andrea Doria'nın komutasındaki Haçlı donanmasına karşı yaklaşık 122 kadırgayla çıktı; Türkiye Gazetesi'ne göre Haçlı donanması 600 gemilikti. Barbaros 36 tekneyi ele geçirdi ve 2.175 mürettebatı esir aldı. Bu zafer Osmanlı'nın Akdeniz'deki üstünlüğünü pekiştirdi.",
+        "src": [
+          3,
+          4,
+          5,
+          2
+        ]
+      },
+      {
+        "text": "Fransa Kralı I. Fransuva'yı desteklemek için Nice seferine çıktı. Şarlken, Preveze'nin intikamını almak için 1541'de Cezayir'e saldırdı ama başarılı olamadı. Barbaros 1544'te İstanbul'a döndü ve 4 Temmuz 1546'da (bazı kaynaklar 5 Temmuz yazıyor), Beşiktaş'taki yalısında, 68 yaşında öldü. \"Denizin reisi öldü\" denildiği aktarılır. Vasiyeti üzerine \"deniz sesi işitilen bir yere\" gömüldü: Mimar Sinan'ın yaptığı türbesi Beşiktaş'tadır. Kaptan paşaları hil'atlerini yıllarca bu türbede giydi.",
+        "src": [
+          3,
+          6,
+          1,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Küre Ansiklopedi – Barbaros Hayreddin Paşa",
+        "url": "https://kureansiklopedi.com/en/detay/barbaros-hayreddin-pasa-e48fd",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Küre Ansiklopedi – Barbaros Hayreddin Pasha (İngilizce)",
+        "url": "https://kureansiklopedi.com/detay/barbaros-hayreddin-pasha-3ad71",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sabah – Barbaros Hayreddin Paşa",
+        "url": "https://www.sabah.com.tr/barbaros-hayreddin-pasa",
+        "quote": "Osmanlı Devleti'nin ilk kaptan paşası",
+        "verified": true
+      },
+      {
+        "title": "TRT Haber – Barbaros Hayreddin Paşa ve denizlerde en parlak dönem",
+        "url": "https://www.trthaber.com/haber/yasam/barbaros-hayreddin-pasa-ve-denizlerde-en-parlak-donem-421731.html",
+        "quote": "deniz sesi işitilen bir yere gömülmek",
+        "verified": true
+      },
+      {
+        "title": "Türkiye Gazetesi – Denizler hâkimi Barbaros Hayreddin Paşa",
+        "url": "https://www.turkiyegazetesi.com.tr/kose-yazilari/ahmet-demirbas/denizler-hakimi-barbaros-hayreddin-pasa-1801145",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Haber7 – Barbaros Hayrettin Paşa kimdir?",
+        "url": "https://www.haber7.com/yasam/haber/3043027-barbaros-hayrettin-pasa-kimdir-barbaros-hayrettin-pasa-nasil-oldu",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "En Son Haber – Kaptan-ı Derya: Barbaros Hayrettin Paşa",
+        "url": "https://www.ensonhaber.com/kaptan-i-derya-barbaros-hayrettin-pasa-h1547271",
+        "quote": "Denizin reisi öldü",
+        "verified": true
+      },
+      {
+        "title": "TRT Haber – Kaptan-ı Derya Barbaros Hayrettin Paşa",
+        "url": "https://www.trthaber.com/haber/kultur-sanat/kaptan-i-derya-barbaros-hayrettin-pasa-950189.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "En Son Haber – Nam-ı diğer Kızıl Sakal",
+        "url": "https://www.ensonhaber.com/yasam/nam-i-diger-kizil-sakal-barbaros-hayreddin-pasa-kimdir-yasami-ve-olumu",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Horatio Nelson",
+    "group": "Tarihi asker",
+    "years": "1758 – 1805",
+    "tagline": "Trafalgar'da İngiltere'ye zafer kazandıran ve savaşın içinde ölen amiral.",
+    "photo": "foto/Nelson.jpg",
+    "tags": [
+      "tarihi asker",
+      "amiral",
+      "denizci"
+    ],
+    "paragraphs": [
+      {
+        "text": "Horatio Nelson 29 Eylül 1758'de İngiltere'nin Norfolk bölgesindeki Burnham Thorpe'ta doğdu. 1771'de, amcası Kaptan Maurice Suckling'in komuta ettiği HMS Raisonnable'da deniz asteğmeni (midshipman) olarak denize açıldı. 11 Mart 1787'de Frances (Fanny) Nisbet ile evlendi.",
+        "src": [
+          9,
+          10,
+          0
+        ]
+      },
+      {
+        "text": "Savaşlarda ağır yaralar aldı: Mayıs 1794'te Korsika'da sağ gözünü kaybetti (kaynaklar Bastia ya da Calvi kuşatması diyor). 24 Temmuz 1797'de Santa Cruz de Tenerife saldırısında sağ kolunu kaybetti; Royal Museums Greenwich'e göre kol, gemisi Theseus'ta ameliyatla, uyuşturucusuz kesildi. İngiltere'ye döndüğünde yenilgiye uğramış ve moralsizdi; yaralar onu geri tutmadı, kahramanlık ününü artırdı.",
+        "src": [
+          0,
+          2,
+          5
+        ]
+      },
+      {
+        "text": "1 Ağustos 1798'de Abukir Körfezi'nde (Nil Muharebesi), Napoléon'un Mısır seferini destekleyen Fransız donanmasını yok etti. Bu zafer için \"Nil Baronu\" unvanını aldı ve Napoléon'un Akdeniz'deki stratejik umutlarını boşa çıkardı.",
+        "src": [
+          4,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "1 Ocak 1801'de koramiralliğe yükseltildi ve 2 Nisan 1801'de Kopenhag Muharebesi'nde Danimarka donanmasına saldırdı. Anlatıya göre başkomutan Parker'ın savaşı bırakma işaretini, dürbününü kör gözüne dayayıp işareti göremediğini söyleyerek görmezden geldi; RMG bunu \"iddia edilen\" bir olay olarak aktarır. Bu zaferle \"Vikont\" unvanını aldı.",
+        "src": [
+          1,
+          8,
+          4
+        ]
+      },
+      {
+        "text": "Nelson, 1793'te Napoli'deki İngiliz Büyükelçisi Sir William Hamilton'la ve genç eşi Emma'yla tanışmıştı. Napoleon.org'a göre Nil Savaşı'ndan sonra Emma Hamilton'a âşık oldu; ilişkileri 1799'da başladı ve Nelson 1787'den beri evliydi. 1801'de kızları Horatia doğdu (kaynaklar 29 Ocak ya da 5 Şubat veriyor). William Hamilton 1803'te ölünce Nelson ve Emma tamamen birlikte yaşadı. Trafalgar'dan hemen önce vasiyetine eklediği bir ekte ulusun Emma Hamilton'a göz kulak olmasını istedi, ama bu istek yerine getirilmedi.",
+        "src": [
+          4,
+          0,
+          6,
+          1
+        ]
+      },
+      {
+        "text": "21 Ekim 1805'te İspanya'nın Trafalgar Burnu açıklarında Fransız-İspanyol birleşik donanmasını yendi. İspanyol bir nişancı tarafından vurulan Nelson, amiral gemisi HMS Victory'de, yaklaşık üç saat sonra, bayrak kaptanı Thomas Hardy'nin kollarında öldü; son sözlerinin \"Şimdi tatmin oldum. Tanrı'ya şükür, görevimi yaptım\" olduğu aktarılır. 47 yaşındaydı. Encyclopedia.com'a göre yirmi düşman gemisi ele geçirildi, bir gemi havaya uçtu ve İngilizler hiç gemi kaybetmedi; zafer Napoléon'un denizlerdeki gücüne son verdi.",
+        "src": [
+          5,
+          7,
+          6,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Royal Museums Greenwich – Nelson zaman çizelgesi",
+        "url": "https://www.rmg.co.uk/taxonomy/term/67568",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Royal Museums Greenwich – Horatio Nelson araştırma rehberi",
+        "url": "https://www.rmg.co.uk/discover/researchers/research-guides/research-guide-n1-horatio-nelson",
+        "quote": "putting his telescope to his blind eye",
+        "verified": true
+      },
+      {
+        "title": "Royal Museums Greenwich – Amiral Nelson, lider",
+        "url": "https://www.rmg.co.uk/discover/explore/nelson-leader",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Ulusal Arşivler (İngiltere) – Horatio Nelson'ın hayatı ve kariyeri",
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/georgians/the-life-and-career-of-horatio-nelson/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Fondation Napoléon – Horatio Nelson",
+        "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/nelson-horatio/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Londra Müzesi – Amiral Nelson kimdi?",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/who-was-admiral-nelson",
+        "quote": "Now I am satisfied. Thank God, I have done my duty.",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Nelson, Horatio",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/nelson-horatio",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "The Week – Horatio Nelson nasıl öldü?",
+        "url": "https://theweek.com/97120/how-did-horatio-nelson-die",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Brown Üniversitesi – Horatio Nelson",
+        "url": "https://library.brown.edu/cds/napoleon/nelson.html",
+        "quote": "could not see the signal",
+        "verified": true
+      },
+      {
+        "title": "Store norske leksikon – Horatio Nelson",
+        "url": "https://snl.no/Horatio_Nelson",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Avustralya Ulusal Denizcilik Müzesi – Amiral Lord Horatio Nelson",
+        "url": "https://collections.sea.museum/people/11397/admiral-lord-horatio-nelson",
+        "quote": "",
+        "verified": true
+      }
+    ]
   }
 ]);

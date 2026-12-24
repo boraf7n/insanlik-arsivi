@@ -174,7 +174,7 @@ window.PEOPLE = window.PEOPLE.concat([
     "group": "Bilim insanı",
     "years": "1815 – 1852",
     "tagline": "Analitik Makine için yazdığı notlarla bilgisayar tarihine geçen matematikçi.",
-    "photo": "foto/Ada.jpg" ,
+    "photo": "foto/Ada.jpg",
     "tags": [
       "bilim insanı",
       "matematikçi",
@@ -1174,6 +1174,232 @@ window.PEOPLE = window.PEOPLE.concat([
       {
         "title": "Waterloo Üniversitesi (CEMC) – Alan Mathison Turing (PDF)",
         "url": "https://cemc.uwaterloo.ca/sites/default/files/documents/2025/Alan%20Mathison%20Turing.pdf",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Rosalind Franklin",
+    "group": "Bilim insanı",
+    "years": "1920 – 1958",
+    "tagline": "DNA'nın yapısının çözülmesinde belirleyici X ışını görüntüsünü çeken kimyager.",
+    "photo": "foto/Franklin.jpg",
+    "tags": [
+      "bilim insanı",
+      "kimyager",
+      "kristalograf"
+    ],
+    "paragraphs": [
+      {
+        "text": "Rosalind Elsie Franklin 25 Temmuz 1920'de Londra'da, beş çocuğun ikincisi olarak doğdu. Cambridge Üniversitesi'nde fiziksel kimya alanında doktora yaptı; Paris'te X ışını kırınımı yöntemlerini öğrendi.",
+        "src": [
+          4,
+          3,
+          5
+        ]
+      },
+      {
+        "text": "1950-51'de Londra'daki King's College'da John Randall'ın biyofizik biriminde çalışmaya başladı (kaynaklar 1950 ve Ocak 1951 diyor). Randall ona DNA'yı X ışınlarıyla incelemeyi verdi. Öğrencisi Raymond Gosling'le birlikte, DNA'nın \"B\" biçiminin ünlü kırınım görüntüsünü, \"Fotoğraf 51\"i çekti; King's College'a göre Mayıs 1952'de.",
+        "src": [
+          2,
+          3,
+          0,
+          4,
+          7
+        ]
+      },
+      {
+        "text": "Ocak ya da Şubat 1953'te (kaynaklar farklı ay veriyor) Maurice Wilkins, Fotoğraf 51'i Biography.com'a göre Franklin'in izni ve haberi olmadan, Cambridge'de çalışan James Watson'a gösterdi. Watson ve Crick bu görüntüyü DNA'nın çift sarmal modeli için kullandı ve modeli 7 Mart 1953'te yayımladı. Mayıs 1953'te Nature dergisinde, Watson ve Crick'in makalesiyle birlikte Franklin ve Gosling'in makalesi de yer aldı.",
+        "src": [
+          3,
+          7,
+          2
+        ]
+      },
+      {
+        "text": "Franklin Mart 1953'te King's College'dan ayrılıp Birkbeck College'a geçti; J. D. Bernal'ın desteğiyle bağımsız olarak virüslerin yapısını incelemeye başladı. Tütün mozaik virüsü (TMV), RNA ve çocuk felci virüsü üzerinde çalıştı; ASU'ya göre beş yılda on yedi makale yayımladı. Live Science, Birkbeck'teki bu çalışmaların modern virolojinin temelini attığını yazar.",
+        "src": [
+          6,
+          2,
+          8,
+          9
+        ]
+      },
+      {
+        "text": "Franklin 1956'da yumurtalık kanserine yakalandı ve 16 Nisan 1958'de, 37 yaşında öldü (bazı kaynaklar 38 yazıyor). Live Science, kanserin radyasyona uzun süre maruz kalmasından kaynaklanmış olabileceğini aktarır. Watson, Crick ve Wilkins 1962'de Nobel Fizyoloji veya Tıp Ödülü'nü aldı; ödül ölümünden sonra verilmediği için Franklin ödülün dışında kaldı. ASU'ya göre ödül konuşmasında yalnızca Crick, Franklin'in katkısını andı.",
+        "src": [
+          5,
+          6,
+          1,
+          8
+        ]
+      },
+      {
+        "text": "Franklin, King's College'dan ayrıldıktan sonra da Watson ve Crick'le görüşmeyi sürdürdü; History.com'a göre Crick ve eşi Odile ile iyi arkadaş oldu.",
+        "src": [
+          7
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "King's College London – Rosalind Franklin",
+        "url": "https://www.kcl.ac.uk/news/spotlight/rosalind-franklin",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "King's College London – Rosalind Franklin (haber)",
+        "url": "https://www.kcl.ac.uk/news/rosalind-franklin",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "King's College London – Fotoğraf 51 ve DNA'nın yapısının keşfi",
+        "url": "https://www.kcl.ac.uk/photo-51-and-the-discovery-of-dna",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Rosalind Franklin",
+        "url": "https://www.biography.com/scientists/rosalind-franklin",
+        "quote": "without Franklin's permission or knowledge",
+        "verified": true
+      },
+      {
+        "title": "ABD Ulusal Tıp Kütüphanesi – Rosalind Franklin biyografik genel bakış",
+        "url": "https://profiles.nlm.nih.gov/spotlight/kr/feature/biographical",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Science Museum Group – Rosalind Franklin",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/cp37285/rosalind-franklin",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Live Science – Rosalind Franklin",
+        "url": "https://www.livescience.com/39804-rosalind-franklin.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "History.com – Rosalind Franklin ve DNA'nın keşfi",
+        "url": "https://www.history.com/news/rosalind-franklin-dna-discovery",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "ASU Embryo Project – Rosalind Elsie Franklin",
+        "url": "https://embryo.asu.edu/pages/rosalind-elsie-franklin-1920-1958",
+        "quote": "seventeen articles in five years",
+        "verified": true
+      },
+      {
+        "title": "Memorial Üniversitesi (Scarr) – RE Franklin",
+        "url": "https://www.mun.ca/biology/scarr/4270_Franklin.html",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Piri Reis",
+    "group": "Bilim insanı",
+    "years": "1465 civarı – 1553",
+    "tagline": "Amerika kıyılarını gösteren 1513 dünya haritasıyla ve Kitâb-ı Bahriye ile tanınan Osmanlı denizcisi.",
+    "photo": "foto/PiriReis.jpg",
+    "tags": [
+      "bilim insanı",
+      "denizci",
+      "haritacı",
+      "amiral"
+    ],
+    "paragraphs": [
+      {
+        "text": "Muhyiddin Pîrî (Piri Reis), 1465 ile 1470 arasında bir tarihte Gelibolu'da doğdu (kaynaklar farklı yıl veriyor). Babasının adı Hacı Mehmed'di. Denizci Kemal Reis'in yeğeniydi ve amcasıyla birlikte Akdeniz'de gemilerde görev yaptı.",
+        "src": [
+          3,
+          5,
+          2
+        ]
+      },
+      {
+        "text": "Amcası Kemal Reis 1511'de ölünce Piri Reis Gelibolu'ya yerleşti ve kartografi çalışmalarına başladı. Mart-Nisan 1513'te, bugün yalnızca Amerika kıyılarını gösteren kısmı günümüze ulaşan ilk dünya haritasını çizdi. Sabah'a göre bu haritada Atlas Okyanusu, İber Yarımadası, Afrika'nın batısı ve Yeni Dünya yer alıyordu.",
+        "src": [
+          2,
+          5,
+          4
+        ]
+      },
+      {
+        "text": "Yavuz Sultan Selim'in Mısır seferinde donanmada kendi gemisiyle görev yaptı ve Kahire'de 1513 tarihli haritasını padişaha sundu (1517). Kanuni Sultan Süleyman döneminde Belgrad (1521) ve Rodos (1522) seferlerinde de donanmada yer aldı.",
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "1521'de ilk \"Kitâb-ı Bahriye\"yi (Denizcilik Kitabı) Kanuni'ye sundu; Sabah'a göre bu eser dünya denizciliğinin ilk kılavuz kitaplarından biri sayılır. Sadrazam İbrahim Paşa'nın isteği üzerine kitabını temize çekerek 1526'da ikinci sürümünü, 1528'de de ikinci dünya haritasını Kanuni'ye sundu. Sabah'a göre bu ikinci harita, döneminin teknik açıdan en gelişmiş örneğidir.",
+        "src": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Son yıllarında Hint Kaptanı olarak Hint Okyanusu'nda görev yaptı. 1552'de 30 gemilik bir donanmayla Süveyş'ten Portekizlilere ait Hürmüz Kalesi'ne yöneldi: Maskat'ı kuşatıp fethetti ve 128 Portekizli askeri esir aldı, ardından Hürmüz'ü kuşattı. Hürmüz'ü almadan Basra'ya çekilmeye karar verdi.",
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Sonradan Hürmüz'ü altın ve mücevher karşılığında bıraktığı iddiasıyla suçlandı. GZT'ye göre çok geçmeden bir Portekiz donanmasının Hürmüz önlerine gelmesi, bu suçlamanın haksız olduğunu gösterir. Sabah'a göre Piri Reis, Basra Valisi Kubat Paşa'ya ganimetten istediği haracı vermedi ve Mısır Beylerbeyi tarafından hizmette kusur gerekçesiyle suçlandı. Kahire'de idam edildi (kaynaklar 1553 ya da 1554 diyor) ve mal varlığına devlet tarafından el konuldu.",
+        "src": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "TDV İslâm Ansiklopedisi – Pîrî Reis",
+        "url": "https://islamansiklopedisi.org.tr/piri-reis",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "GZT – Keşifler çağında bir Osmanlı",
+        "url": "https://www.gzt.com/tarih/kesifler-caginda-bir-osmanli-2628529",
+        "quote": "Keşifler Çağı Haritacısı",
+        "verified": true
+      },
+      {
+        "title": "Sabah – Piri Reis kimdir?",
+        "url": "https://www.sabah.com.tr/piri-reis-kimdir",
+        "quote": "dünya denizciliğinin ilk kılavuz kitabı",
+        "verified": true
+      },
+      {
+        "title": "İSAM – Mahmut Ak: Hind Donanması Kaptanı ve Bahriye müellifi Piri Reis",
+        "url": "https://makale.isam.org.tr/bitstreams/c9b63740-be05-4871-9a94-92c69f7af258/download",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Masaryk Üniversitesi – 1513 haritası üzerine makale (PDF)",
+        "url": "https://digilib.phil.muni.cz/en/_flysystem/fedora/pdf/AH2024-1-15.pdf",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Redalyc – Piri Reis ve Kitab-ı Bahriye (PDF)",
+        "url": "https://www.redalyc.org/pdf/273/27312362007.pdf",
         "quote": "",
         "verified": true
       }

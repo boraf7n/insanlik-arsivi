@@ -873,5 +873,387 @@ window.PEOPLE = window.PEOPLE.concat([
         "verified": true
       }
     ]
+  },
+  {
+    "name": "Warren Buffett",
+    "group": "İş insanı",
+    "years": "1930 – 2026",
+    "tagline": "\"Omaha Kahini\"; Berkshire Hathaway'i kuran ve değer yatırımının en ünlü ismi.",
+    "photo": "foto/Buffett.jpg",
+    "tags": [
+      "iş insanı",
+      "yatırımcı",
+      "hayırsever"
+    ],
+    "paragraphs": [
+      {
+        "text": "Warren Edward Buffett 30 Ağustos 1930'da Nebraska'nın Omaha kentinde doğdu. Babası, dört dönem kongre üyeliği yapan borsa komisyoncusu Howard Buffett'tı. 11 yaşında ilk hissesini aldı. Babası Kongre'de çalışırken Washington'da liseye gitti; bir süre Wharton'da okuduktan sonra Nebraska Üniversitesi'ne geçip 1950'de mezun oldu.",
+        "src": [
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "text": "Harvard'ın işletme okuluna kabul edilmedi; bunun yerine Columbia İşletme Okulu'na gitti ve \"değer yatırımının babası\" sayılan Benjamin Graham'ın öğrencisi oldu. Graham'ın şirketinde bir süre çalıştı. Graham'a \"kahramanım\" derdi ve yatırım öğrenmek isteyen herkese Graham'ın \"Akıllı Yatırımcı\" kitabını önerirdi. Charlie Munger'ın tavsiyesiyle sonradan yalnızca ucuz şirketler aramak yerine iyi şirketleri makul fiyata almaya yöneldi.",
+        "src": [
+          4,
+          0,
+          3
+        ]
+      },
+      {
+        "text": "1950'lerin ortasında Omaha'ya döndü; 25 yaşında akrabalarından ve arkadaşlarından 105.000 dolar toplayıp evinden yönettiği bir yatırım ortaklığı kurdu (1956). Ortaklık 1962'de Berkshire Hathaway hisselerini hisse başına 7,60 dolardan almaya başladı; Buffett 1965'te, o dönem zor durumdaki bir tekstil üreticisi olan Berkshire'ın denetimini ele geçirdi. 1958'de 31.500 dolara aldığı Omaha'daki evde ömür boyu yaşamayı sürdürdü.",
+        "src": [
+          1,
+          7,
+          6
+        ]
+      },
+      {
+        "text": "Berkshire'ı, 2023'te ölen ortağı Charlie Munger'la birlikte tekstilden sigortaya ve birçok sektöre yayılan dev bir holdinge çevirdi. Kiplinger'a göre 1965'ten 2025'e kadar Berkshire hisseleri yüzde 6.000.000'dan fazla getiri sağladı; altmış yıl boyunca portföy yıllık ortalama yüzde 19,7 getirirken S&P 500 yüzde 10,5 getirdi. Buffett'ın yıllık hissedar mektupları yatırımcılar arasında okunması gereken metinler sayılırdı; Berkshire'ın yıllık toplantısına ise \"kapitalistlerin Woodstock'u\" derdi.",
+        "src": [
+          5,
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Salomon Brothers skandalı sırasında (1990'ların başı) şirketin yönetimini üstlendi, anlaşma sağlanmasına yardım etti ve 1992'de görevden ayrıldı. Washington Post'un yayıncısı Katharine Graham'la yakın arkadaş oldu; Berkshire 1965'te Post'a yatırım yapmaya başlamıştı. 2010'da Barack Obama ona Başkanlık Özgürlük Madalyası verdi.",
+        "src": [
+          1,
+          7,
+          4
+        ]
+      },
+      {
+        "text": "Servetinin yüzde 99'unu hayır işlerine bağışlayacağını açıkladı; 2010'da Bill ve Melinda French Gates'le birlikte, milyarderleri servetlerinin en az yarısını bağışlamaya çağıran \"Giving Pledge\"i başlattı. Kaynaklara göre 2006-2026 arasında yaklaşık 65-66 milyar dolarlık hisse bağışladı; çoğu Gates Vakfı'na gitti. 2026'da Gates Vakfı'nı bağışlarından çıkardı ve kalan Berkshire hisselerinin nasıl dağıtılacağına üç çocuğunun karar vermesini istedi (2034 sonuna kadar).",
+        "src": [
+          0,
+          1,
+          4,
+          3
+        ]
+      },
+      {
+        "text": "Berkshire'ın CEO'luğunu 2025'in sonunda Greg Abel'e devretti (Abel Ocak 2026'da CEO oldu); Eylül 2026'da yönetim kurulu başkanlığından da ayrıldı ve yerine oğlu Howard Buffett geçti. Hissedarlara yazdığı mektupta \"Zaman Baba her zaman kazanır\" diye yazdı. Buffett 1 Aralık 2026'da, 96 yaşında huzur içinde öldü; ölüm nedeni açıklanmadı. 1952'de evlendiği ilk eşi Susan Thompson'dan 1970'lerin sonunda ayrılmış ama boşanmamıştı; Susan 2004'te öldü. 2006'da Astrid Menks'le evlendi. Üç çocuğu var.",
+        "src": [
+          1,
+          5,
+          3,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "CBS News – Warren Buffett öldü",
+        "url": "https://www.cbsnews.com/newyork/news/warren-buffett-berkshire-hathaway-dies-age-96/",
+        "quote": "the ovarian lottery",
+        "verified": true
+      },
+      {
+        "title": "AP (Gulf News) – Warren Buffett, Omaha Kahini, 96 yaşında öldü",
+        "url": "https://gulfnews.com/world/americas/warren-buffett-berkshire-hathaways-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96-1.500768343",
+        "quote": "Woodstock for capitalists",
+        "verified": true
+      },
+      {
+        "title": "Axios – Warren Buffett öldü",
+        "url": "https://axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "KTVU – Warren Buffett, milyarder yatırımcı, 96 yaşında öldü",
+        "url": "https://www.ktvu.com/news/warren-buffett-billionaire-investor-dies-96",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "The Boston Globe – Warren Buffett ölüm yazısı",
+        "url": "https://bostonglobe.com/2026/12/01/business/warren-buffett-obit/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Kiplinger – Warren Buffett öldü",
+        "url": "https://www.kiplinger.com/investing/warren-buffett-has-died-age-96",
+        "quote": "Father Time always wins",
+        "verified": true
+      },
+      {
+        "title": "The Conversation – Warren Buffett neden milyarder akranları için bir örnek",
+        "url": "https://theconversation.com/why-warren-buffett-is-a-model-for-his-billionaire-peers-164145",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TheWrap – Warren Buffett öldü",
+        "url": "https://www.thewrap.com/industry-news/business/warren-buffett-dead-berkshire-hathaway/",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Ratan Tata",
+    "group": "İş insanı",
+    "years": "1937 – 2024",
+    "tagline": "Tata Grubu'nu küresel bir şirkete dönüştüren Hint sanayici.",
+    "photo": "foto/Tata.jpg",
+    "tags": [
+      "iş insanı",
+      "sanayici",
+      "hayırsever"
+    ],
+    "paragraphs": [
+      {
+        "text": "Ratan Naval Tata 28 Aralık 1937'de Bombay'da (bugünkü Mumbai) doğdu. ThePrint'in zaman çizelgesine göre mimarlık eğitimi aldı. Tata Grubu'nda yıllarca çalıştı ve 1986'da Tata Sons'un başkan yardımcılığına getirildi.",
+        "src": [
+          6,
+          9,
+          1
+        ]
+      },
+      {
+        "text": "Mart 1991'de amcası J. R. D. Tata'nın yerine Tata Sons'un (Tata Grubu'nun holding şirketi) ve Tata Vakıfları'nın başkanı oldu; bu, Hindistan'ın ekonomik serbestleşme yıllarına denk geldi. Aynı yıl Tata Motors binek araç pazarına girdi; 1998'de Tata Indica piyasaya çıktı.",
+        "src": [
+          9,
+          8,
+          6
+        ]
+      },
+      {
+        "text": "Başkanlığı döneminde grup küresel bir yapıya büründü: 2000'de Tata Tea, İngiliz çay markası Tetley'i yaklaşık 430 milyon dolara aldı; 2007'de Tata Steel, İngiliz-Hollandalı çelik üreticisi Corus'u borçlanarak satın aldı (kaynaklara göre bedeli yaklaşık 11-13 milyar dolar); 2008'de Tata Motors, Jaguar ve Land Rover'ı Ford'dan 2,3 milyar dolara nakit olarak aldı. Fortune'a göre grup 100'den fazla ülkede faaliyet gösteriyor ve Mart 2024'te biten yılda 165 milyar dolar gelir elde etti.",
+        "src": [
+          0,
+          6,
+          8
+        ]
+      },
+      {
+        "text": "En çok konuşulan projelerinden biri Tata Nano'ydu: Al Jazeera'ya göre Tata bu küçük otomobilin geliştirilmesinde yakından çalıştı, ancak Batı Bengal'de fabrika kurulacak arazinin kamulaştırılmasına yönelik protestolar yüzünden proje yarıda bırakılmak zorunda kaldı. 2008'deki Mumbai saldırılarının ardından Taj Public Service Welfare Trust'ı kurdu.",
+        "src": [
+          4,
+          6
+        ]
+      },
+      {
+        "text": "2012'de 75 yaşına gelince Tata Sons başkanlığından ayrıldı (28 Aralık 2012) ve \"Fahri Başkan\" (Chairman Emeritus) unvanını aldı. Ekim 2016'da Cyrus Mistry'nin başkanlıktan uzaklaştırılmasının ardından geçici başkan olarak geri döndü; 2017'de görevi N. Chandrasekaran'a devretti. Tata Vakıfları'nın başında ölümüne kadar kaldı; NBC'ye göre Tata Sons'un sermayesinin yaklaşık üçte ikisi hayır kurumlarının elinde.",
+        "src": [
+          5,
+          9,
+          7,
+          3
+        ]
+      },
+      {
+        "text": "Hindistan hükûmeti ona 2000'de Padma Bhushan'ı (üçüncü en yüksek sivil nişan), 2008'de Padma Vibhushan'ı (ikinci en yüksek sivil nişan) verdi; 2010'da Oslo İş Dünyası Barış Ödülü'nü aldı. Aynı yıl Tata grubu şirketleri ve vakıfları Harvard Business School'a 50 milyon dolar bağışladı. Ratan Tata 9 Ekim 2024'te Mumbai'de, 86 yaşında öldü.",
+        "src": [
+          1,
+          2,
+          6,
+          8
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fortune (Bloomberg) – Ratan Tata öldü",
+        "url": "https://fortune.com/asia/2024/10/09/ratan-tata-chairman-patriarch-india-conglomerate-dies/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Business Standard – Ratan Tata zaman çizelgesi",
+        "url": "https://business-standard.com/companies/news/ratan-tata-passes-away-at-86-a-look-at-his-life-and-enduring-legacy-124101000005_1.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "USC Today – Ratan N. Tata anma yazısı",
+        "url": "https://today.usc.edu/?p=58485",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NBC News – Ratan Tata öldü",
+        "url": "https://www.nbcnews.com/news/world/ratan-tata-put-indias-tata-group-global-map-dies-86-rcna174802",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Al Jazeera – Ratan Tata, büyük ve cesur düşünmeyi bilen adam",
+        "url": "https://www.aljazeera.com/economy/2024/10/11/indias-ratan-tata-the-man-who-knew-how-to-think-big-and-bold",
+        "quote": "think big and bold",
+        "verified": true
+      },
+      {
+        "title": "Tata.com – Ratan N. Tata",
+        "url": "https://tata.com/management-team/rnt",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "ThePrint – Ratan Tata zaman çizelgesi",
+        "url": "https://theprint.in/india/1937-2024-a-timeline-of-ratan-tatas-odyssey-from-architecture-grad-to-doyen-of-india-inc/2306536",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Indian Television – Ratan Tata'yı anmak",
+        "url": "https://indiantelevision.com/mam/remembering-ratan-tata-the-industrialist-who-built-businesses-with-a-conscience/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Outlook Business – Ratan Tata",
+        "url": "https://www.outlookbusiness.com/corporate/ratan-tata-the-business-legend-who-captured-indias-heart",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Business Standard – Ratan Tata kariyer dönüm noktaları",
+        "url": "https://www.business-standard.com/india-news/ratan-tata-birth-anniversary-career-milestones-124122800379_1.html",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Coco Chanel",
+    "group": "İş insanı",
+    "years": "1883 – 1971",
+    "tagline": "Modayı sadeleştiren, küçük siyah elbiseyi ve Chanel N°5'i yaratan Fransız modacı.",
+    "photo": "foto/Chanel.jpg",
+    "tags": [
+      "iş insanı",
+      "modacı",
+      "girişimci"
+    ],
+    "paragraphs": [
+      {
+        "text": "Gabrielle Bonheur Chanel 19 Ağustos 1883'te Fransa'nın Saumur kentinde, yoksul koşullarda, evlilik dışı bir çocuk olarak doğdu; Encyclopedia.com onun hastane/bakımevi türü bir yerde doğduğunu yazar. Gezgin satıcı olan babası Albert Chanel'di, annesi Jeanne Devolle. Annesi ölünce 12 yaşında babası onu bir Katolik yetimhanesine bıraktı.",
+        "src": [
+          3,
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "text": "İlk müşterileri prensesler ve düşeslerdi ama onlara sekreter gibi sade giysiler giydirdi: inci takılar, trençkotlar, örgü kazaklar. Kadınların saçlarını kısaltıp korseleri bırakmalarını teşvik etti. 5 Mayıs 1921'de yeni bir koleksiyon tanıttığı gün Chanel N°5 parfümü satışa çıktı ve dünyaca ünlü oldu. Biography.com'a göre N°5 büyük bir gelir kaynağı olunca Chanel, anlaşmanın şartlarını yeniden müzakere etmek için defalarca dava açtı.",
+        "src": [
+          4,
+          2,
+          8
+        ]
+      },
+      {
+        "text": "1926'da \"küçük siyah elbise\"yi (little black dress) yarattı. Siyahı yas rengi olmaktan çıkarıp şık bir akşam giysisi olarak gösterdi; Encyclopedia.com'a göre siyahın her şeyi kapsadığını söylerdi. 1956'da ünlü Chanel tayyörünü tanıttı.",
+        "src": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Sevdiği adamlar arasında Büyük Dük Dimitri (1922-24) ve Westminster Dükü (1924-30) vardı; Samuel Goldwyn'le Hollywood için 1930'da bir sözleşme imzaladı. 1930'lardaki ekonomik buhran ve ardından Dünya Savaşı'nın başlaması şirketine zarar verdi: 1939'da dükkânlarını kapattı ve çalışanlarını çıkardı.",
+        "src": [
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Alman işgali sırasında Hans Günther von Dincklage adlı Alman subayıyla ilişki yaşadı; Dincklage kendisinden yaklaşık 13 yaş küçüktü ve Alman istihbaratıyla bağlantılıydı. Ritz Otel'deki dairesinde kalmasına özel izin verildi; otel aynı zamanda Alman askerî karargâhı olarak kullanılıyordu. Yazar Vaughan'a göre Abwehr onu \"F-7124\" ajan numarası ve \"Westminster\" kod adıyla kaydetti; Herodote bu kaydı 1941'e tarihler. Bu iddialar tartışılıyor: Biography.com'a göre savaştan sonra sorgulandı ama işbirlikçilikle suçlanmadı; Winston Churchill'in perde arkasında ona yardım etmiş olabileceği öne sürüldü.",
+        "src": [
+          1,
+          4,
+          6,
+          5,
+          7,
+          0
+        ]
+      },
+      {
+        "text": "Savaştan sonra 1946'da Paris'te tutuklandı ve ardından İsviçre'ye taşındı; DPMA'ya göre yıllarca Dincklage'la orada yaşadı ve ancak 1954'te Paris'e döndü. 1954'te moda dünyasına geri döndü; küçük siyah elbise ve tüvit takımlar ünlülüğünü pekiştirdi. Entrepreneur'a göre itibarı bu savaş ilişkisinden sonra hiçbir zaman tam olarak toparlanmadı.",
+        "src": [
+          3,
+          2,
+          4
+        ]
+      },
+      {
+        "text": "Chanel 10 Ocak 1971'de 87 yaşında, uzun süre yaşadığı Paris'teki Ritz Otel'deki dairesinde öldü. Mezar taşını, burcu Aslan'a atıfla beş aslan başıyla kendisi tasarlamıştı.",
+        "src": [
+          0,
+          6,
+          9
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biography.com – Coco Chanel",
+        "url": "https://www.biography.com/history-culture/coco-chanel",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Coco Chanel (Westminster Dükü ve savaş yılları)",
+        "url": "https://www.biography.com/personality/coco-chanel",
+        "quote": "there is only one Chanel",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Chanel, Coco",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chanel-coco-1883-1971",
+        "quote": "Black has it all",
+        "verified": true
+      },
+      {
+        "title": "Alman Patent ve Marka Dairesi (DPMA) – Coco Chanel",
+        "url": "https://dpma.de/english/our_office/publications/ingeniouswomen/cocochanel/index.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Entrepreneur – Gabrielle “Coco” Chanel",
+        "url": "https://www.entrepreneur.com/article/197624",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Hérodote – Coco Chanel",
+        "url": "https://www.herodote.net/histoire/synthese.php?ID=372",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Coco Chanel: born to survive (BBC makalesinin yeniden yayını)",
+        "url": "https://grinchenko-inform.kubg.edu.ua/coco-chanel-born-to-survive",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Snopes – Coco Chanel Nazi casusu muydu?",
+        "url": "https://www.snopes.com/2017/03/06/coco-chanel-nazi-spy/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Coco Chanel hakkında 8 şık gerçek",
+        "url": "https://www.biography.com/news/coco-chanel-8-fashionable-facts-on-her-130th-birthday",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "web.de – Coco Chanel",
+        "url": "https://web.de/magazine/wirtschaft/thema/coco-chanel",
+        "quote": "",
+        "verified": true
+      }
+    ]
   }
 ]);

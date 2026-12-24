@@ -1134,5 +1134,367 @@ window.PEOPLE = window.PEOPLE.concat([
         "verified": true
       }
     ]
+  },
+  {
+    "name": "Ingmar Bergman",
+    "group": "Sinemacı",
+    "years": "1918 – 2007",
+    "tagline": "Ölüm, inanç ve ilişkiler üzerine sinema yapan İsveçli yönetmen.",
+    "photo": "foto/Bergman.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "senarist",
+      "tiyatro yönetmeni"
+    ],
+    "paragraphs": [
+      {
+        "text": "Ernst Ingmar Bergman 14 Temmuz 1918'de İsveç'in Uppsala kentinde doğdu. Ingmar Bergman Vakfı onu film ve tiyatro yönetmeni, yazar, tiyatro müdürü ve oyun yazarı olarak tanıtır; en bilinen filmleri arasında \"Yedinci Mühür\", \"Yaban Çilekleri\" ve \"Persona\" sayılır. Otobiyografisi \"Büyülü Fener\"dir (The Magic Lantern).",
+        "src": [
+          5,
+          2
+        ]
+      },
+      {
+        "text": "Kariyerinin ilk yıllarında kendi sesini bulmaya çalıştı; Apple TV'ye göre \"Summer with Monika\" (1955) ile hedefi tutturdu. Project MUSE'a göre \"Bir Yaz Gecesinin Gülüşmeleri\", \"Yedinci Mühür\" ve \"Yaban Çilekleri\" İsveç sinemasını uluslararası alanda yeniden öne çıkardı.",
+        "src": [
+          8,
+          2
+        ]
+      },
+      {
+        "text": "\"Yedinci Mühür\" (1957), veba salgınıyla kırılan ortaçağ Avrupası'nda, hayal kırıklığına uğramış bir şövalyenin (Max von Sydow) Ölüm'le satranç oynadığı bir alegoridir. \"Yaban Çilekleri\" (1957) yaşlanan bir profesörün geçmişteki hayal kırıklıklarını gözden geçirmesini anlatır ve başyapıtlarından sayılır. TCM'ye göre Bergman iki filmi tematik olarak birbirinin eşi olarak tasarlamıştı.",
+        "src": [
+          0,
+          6,
+          2
+        ]
+      },
+      {
+        "text": "Sonraki yıllarda \"Persona\" (1966) ve \"Bir Evliliğin Sahneleri\" gibi filmler çekti. PBS'ye göre \"Bakire Pınarı\" (1960), \"Camın Ardında\" (1961) ve \"Fanny ve Alexander\" (1982) En İyi Yabancı Film Oscar'ını kazandı. \"Fanny ve Alexander\" için Al Jazeera dört, SNL beş Oscar yazar; Bergman filmi sinemaya veda olarak düşünmüştü.",
+        "src": [
+          5,
+          3,
+          7,
+          4
+        ]
+      },
+      {
+        "text": "Bergman'ın sahne çalışması da en az sineması kadar büyüktü. Al Jazeera'ya göre 54 film, 126 tiyatro oyunu ve 39 radyo oyunu yönetti; Trinity College Cambridge'e göre 170'ten fazla oyun sahneledi. 1963-1966 arasında Stockholm'deki Kraliyet Dramatik Tiyatrosu'nun başındaydı. Strindberg'in oyunlarını sık sık sahneledi ve onu esin kaynağı olarak gösterdi.",
+        "src": [
+          3,
+          9
+        ]
+      },
+      {
+        "text": "30 Ocak 1976'da, Kraliyet Dramatik Tiyatrosu'nda Strindberg'in \"Ölüm Dansı\"nı prova ederken, altı yıl önceki bir işlem yüzünden vergi kaçakçılığı suçlamasıyla gözaltına alındı; TCM'ye göre bu işlem, oyunculara ödeme için kullanılan 500.000 İsveç kronuyla ilgiliydi.",
+        "src": [
+          0
+        ]
+      },
+      {
+        "text": "Bergman 2003'te sinemadan çekildi, ama televizyon, tiyatro ve yazarlıkla uğraşmayı sürdürdü. 30 Temmuz 2007'de, 89 yaşında, yaşamının son yıllarını geçirdiği Fårö adasındaki evinde doğal nedenlerle öldü.",
+        "src": [
+          3,
+          1,
+          8
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "TCM – Ingmar Bergman biyografisi",
+        "url": "https://www.tcm.com/articles/featured-directors/60367/ingmar-bergman-bio",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TCM – Ingmar Bergman (1918-2007)",
+        "url": "https://www.tcm.com/articles/178893/ingmar-bergman-1918-2007",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Project MUSE – Film tarihiyle tam bütünleşme: Ingmar Bergman'a saygı",
+        "url": "https://muse.jhu.edu/article/252627",
+        "quote": "one of the world's most important filmmakers of the twentieth century",
+        "verified": true
+      },
+      {
+        "title": "Al Jazeera – Film yönetmeni Ingmar Bergman öldü",
+        "url": "https://www.aljazeera.com/features/2007/7/30/film-maker-ingmar-bergman-dead",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Store norske leksikon – Ingmar Bergman",
+        "url": "https://snl.no/Ingmar_Bergman",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Ingmar Bergman Vakfı – Bergman hakkında",
+        "url": "https://ingmarbergman.se/en/node/23578",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "EBSCO Research Starters – Ingmar Bergman",
+        "url": "https://ebsco.com/research-starters/biography/ingmar-bergman",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "PBS NewsHour – Bergman 89 yaşında öldü",
+        "url": "https://www.pbs.org/newshour/nation/remember-july-dec07-bergman_07-30",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Apple TV – Ingmar Bergman",
+        "url": "https://tv.apple.com/ca/person/ingmar-bergman/umc.cpc.70lfjut963iwqq9e1yfp6nrpr",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Trinity College Cambridge – Ingmar Bergman film koleksiyonu",
+        "url": "https://lib-filmcollection.trin.cam.ac.uk/?p=51561",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Satyajit Ray",
+    "group": "Sinemacı",
+    "years": "1921 – 1992",
+    "tagline": "Apu Üçlemesi'yle Hint sinemasını dünyaya tanıtan Bengalli yönetmen.",
+    "photo": "foto/Ray.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "senarist"
+    ],
+    "paragraphs": [
+      {
+        "text": "Satyajit Ray 2 Mayıs 1921'de Kalküta'da (bugünkü Kolkata) doğdu. Babası Bengalce edebiyatın önde gelen şair ve yazarlarından Sukumar Ray'dı. Lex.dk'ye göre Bengal kültür seçkinlerinin en önemli ailelerinden birinden geliyordu.",
+        "src": [
+          0,
+          5
+        ]
+      },
+      {
+        "text": "1950'de Kalküta'lı bir yayıncı ona Bibhutibhushan Bandyopadhyay'ın yarı otobiyografik romanı \"Pather Panchali\"nin çocuk basımını resimleme işini verdi. Bu roman, Bengal'in küçük bir köyünde büyüyen Apu adlı çocuğu anlatır ve ilk filminin konusu oldu.",
+        "src": [
+          2,
+          0
+        ]
+      },
+      {
+        "text": "İlk filmi \"Pather Panchali\" (1955) büyük maddi zorluklarla tamamlandı: çekimler bir yıldan uzun süre durdu. IMDb biyografisine göre film, Hint sinemasının Batı'da neredeyse hiç bilinmediği bir dönemde, 1956 Cannes'da \"En İyi İnsani Belge\" ödülünü kazandı ve ona uluslararası bir kariyer açtı. Film toplam 11 uluslararası ödül kazandı.",
+        "src": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "text": "\"Aparajito\" (1956) ve \"Apur Sansar\" (1959) ile birlikte \"Apu Üçlemesi\"ni tamamladı; bu üçleme, sinemanın en büyük üç parçalı filmi sayılır. Ardından \"Jalsaghar\" (1958), \"Postmaster\" (1961), \"Charulata\" (1964) ve \"Aranyer Din Ratri\" (1970) gibi filmler çekti. IMDb'ye göre Ray, işi üzerinde mutlak denetim kuran bir yönetmendi. \"Goopy–Bagha\" üçlemesini de (1969–1992) çekti.",
+        "src": [
+          2,
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Ray 1978'de Oxford Üniversitesi'nden fahri doktora aldı. 1983'te BFI Fellowship'ine, 1992'de Hindistan'ın en yüksek sivil nişanı olan Bharat Ratna'ya layık görüldü.",
+        "src": [
+          4,
+          6
+        ]
+      },
+      {
+        "text": "1992'de ona yaşam boyu başarı onursal Oscar'ı verildi; Ray ödülü Kalküta'da hastane odasında, uydu bağlantısıyla aldı. Ödülü ölümünden 24 gün önce kabul etti ve bunu film kariyerindeki en büyük başarısı olarak nitelendi. Zee News'e göre bu ödülü alan ilk ve tek Hintli oldu. 23 Nisan 1992'de, 71. doğum gününden dokuz gün önce, kalp rahatsızlığı nedeniyle öldü.",
+        "src": [
+          2,
+          3,
+          1,
+          7,
+          0
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "IMDb – Satyajit Ray biyografisi",
+        "url": "https://www.imdb.com/name/nm0006249/bio",
+        "quote": "exercised such total control over his work",
+        "verified": true
+      },
+      {
+        "title": "Zee News – Satyajit Ray: günün sözü (hümanist)",
+        "url": "https://zeenews.india.com/people/quote-of-the-day-by-satyajit-ray-i-am-not-conscious-of-being-a-humanist-3053464.html",
+        "quote": "I am interested in human beings",
+        "verified": true
+      },
+      {
+        "title": "BeMuse (Roots.gov.sg) – Apu Üçlemesi'nin ötesinde: Satyajit Ray sineması",
+        "url": "https://www.roots.gov.sg/stories-landing/stories/beyond-the-apu-trilogy/story",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "The Daily Star – Satyajit Ray",
+        "url": "https://archive.thedailystar.net/campus/2008/06/02/feature_satyajit.htm",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "ACMI – Satyajit Ray",
+        "url": "https://www.acmi.net.au/creators/24727",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Lex.dk – Satyajit Ray",
+        "url": "https://lex.dk/Satyajit_Ray",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Satyajit Ray ödülleri",
+        "url": "https://www.imdb.com/name/nm0006249/awards",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Zee News – Satyajit Ray: günün sözü",
+        "url": "https://zeenews.india.com/people/quote-of-the-day-by-satyajit-ray-the-solutions-that-are-worth-anything-are-3043020.html",
+        "quote": "first and only Indian",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Steven Spielberg",
+    "group": "Sinemacı",
+    "years": "1946 –",
+    "tagline": "Jaws'tan Schindler'in Listesi'ne, sinemanın en çok hasılat yapan yönetmeni.",
+    "photo": "foto/Spielberg.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "yapımcı",
+      "senarist"
+    ],
+    "paragraphs": [
+      {
+        "text": "Steven Allan Spielberg 18 Aralık 1946'da Ohio'nun Cincinnati kentinde doğdu. Babası Arnold Spielberg bilgisayar tasarımı alanında çalışan bir elektrik mühendisi, annesi Leah ise konser piyanisti ve restoran işletmecisiydi. Gençlik yıllarında arkadaşlarıyla amatör 8 mm \"macera\" filmleri çekti.",
+        "src": [
+          5,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Televizyon için çektiği \"Duel\" (1971-72) ona sinema yönetmenliği kapısını açtı. İlk büyük sinema denemesi \"The Sugarland Express\" (1974) oldu. Ardından \"Jaws\" (1975) onu uluslararası bir yıldız yönetmen yaptı; Kennedy Center'a göre modern yaz gişe filmi türünü bu film tanımladı. Prodüksiyon şirketi Amblin, kısa filmi \"Amblin'\"den adını aldı.",
+        "src": [
+          5,
+          0,
+          3
+        ]
+      },
+      {
+        "text": "\"Close Encounters of the Third Kind\" (1977) ve \"E.T.\" (1982), Biography.com'a göre dünyanın ve ötesinin harikaları karşısındaki çocuksu şaşkınlığı işledi; \"Jaws\" ise ilkel korkuları. TCM'ye göre Spielberg'in filmleri arasında Indiana Jones serisi de büyük hasılat yaptı.",
+        "src": [
+          0,
+          6,
+          3
+        ]
+      },
+      {
+        "text": "1993'te \"Jurassic Park\"ı çekti; film 9 Haziran 1993'te gösterime girdi ve CNN'e göre 1 milyar doları aşan hasılatıyla Spielberg'in en çok kazanan filmi oldu. Aynı yıl \"Schindler's List\"i, Hello Magazine'e göre Jurassic Park'tan sonra storyboard'larını bir kenara atıp siyah-beyaz bir kamerayla çekti. Film yaklaşık 230 milyon dolar hasılat yaptı.",
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "text": "Schindler's List, 1.100 Yahudi'nin hayatını kurtaran iş insanı Oskar Schindler'in gerçek hikâyesini anlatır. 21 Mart 1994'te Spielberg'e ilk En İyi Yönetmen Oscar'ını getirdi; film En İyi Film Oscar'ını da kazandı ve toplam yedi Oscar aldı. Biography.com'a göre Spielberg film için maaş almadı; maaşını ve filmden elde edilecek kârı Shoah Vakfı'na bağışladı. TCM ise kârın Righteous Persons Foundation'a gittiğini, ardından Shoah Vakfı'nı kurduğunu yazar. 1994'te kurulan Shoah Vakfı, Holokost tanıklarının görüntülü tanıklıklarını toplar.",
+        "src": [
+          2,
+          0,
+          1,
+          6,
+          3
+        ]
+      },
+      {
+        "text": "1994'te Jeffrey Katzenberg ve David Geffen'le birlikte DreamWorks SKG stüdyosunu kurdu; Paramount stüdyoyu 2005'te satın aldı. 1995'te Amerikan Film Enstitüsü'nün 23. Yaşam Boyu Başarı Ödülü'nü aldı. 1998'de \"Saving Private Ryan\"la ikinci En İyi Yönetmen Oscar'ını kazandı (ödül 1999 töreninde verildi) ve ABD Donanması'nın en yüksek sivil ödülünü aldı. Tom Hanks'le birlikte HBO'nun \"Band of Brothers\" dizisinin yapımcılığını üstlendi (2001).",
+        "src": [
+          4,
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "text": "Kennedy Center'a göre Spielberg altı kez En İyi Yönetmen Oscar'ına aday gösterildi ve iki kez kazandı; filmlerinden yedisi En İyi Film adayı oldu (Schindler's List kazandı). TCM'ye göre Spielberg tüm zamanların en çok hasılat yapan yönetmeni ve bugün Amblin Partners'ın başkanıdır.",
+        "src": [
+          3,
+          6
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biography.com – Steven Spielberg",
+        "url": "https://www.biography.com/director/steven-spielberg",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "CNN (KVIA) – Steven Spielberg hızlı bilgiler",
+        "url": "https://kvia.com/cnn-national/2024/12/11/steven-spielberg-fast-facts-2/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Jewish Virtual Library – Steven Spielberg",
+        "url": "https://www.jewishvirtuallibrary.org/steven-spielberg",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Kennedy Center – Steven Spielberg",
+        "url": "https://www.kennedy-center.org/artists/s/so-sz/steven-spielberg/",
+        "quote": "defined the modern summer blockbuster",
+        "verified": true
+      },
+      {
+        "title": "WRAL – Steven Spielberg hızlı bilgiler",
+        "url": "https://www.wral.com/archive/17156489/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Steven Spielberg biyografisi",
+        "url": "https://www.imdb.com:443/name/nm0000229",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TCM Film Festivali – Steven Spielberg",
+        "url": "https://filmfestival.tcm.com/?p=5672",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Hello! – Steven Spielberg biyografisi",
+        "url": "https://www.hellomagazine.com/profiles/2009100830/steven-spielberg/",
+        "quote": "",
+        "verified": true
+      }
+    ]
   }
 ]);
