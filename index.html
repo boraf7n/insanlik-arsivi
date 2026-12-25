@@ -240,7 +240,7 @@ body.has .big,body.has .lead,body.has .stats{display:none}
   transform:scaleX(1);
 }
 .prev-toast.run .prev-toast-bar{
-  animation:prevShrink 10s linear forwards;
+  animation:prevShrink 5s linear forwards;
 }
 .prev-toast:hover .prev-toast-bar{
   animation-play-state:paused;
@@ -252,6 +252,35 @@ body.has .big,body.has .lead,body.has .stats{display:none}
 @media(max-width:1180px){
   .prev-toast{top:auto;bottom:18px;left:16px;transform:translateY(12px)}
   .prev-toast.show{transform:translateY(0)}
+}
+
+
+.doc.sec-dock{grid-template-columns:190px 235px 1fr;gap:24px}
+.sec-dock-panel{
+  border:1px solid var(--line);
+  background:rgba(0,0,0,.55);
+  padding:12px 14px;
+  align-self:start;
+  position:sticky;
+  top:18px;
+}
+.sec-dock-title{font:400 15px var(--h);color:var(--hi);margin:0 0 10px;letter-spacing:.05em;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.sec-dock-list{display:flex;flex-direction:column;gap:6px}
+.sec-dock-item{
+  width:100%;text-align:left;background:rgba(6,9,7,.9);border:1px solid var(--line);
+  color:var(--hi);padding:6px 9px;font:inherit;font-size:12px;cursor:pointer;
+  transition:border-color .14s,color .14s,background .14s;
+}
+.sec-dock-item:hover{border-color:var(--g);color:var(--amber);background:color-mix(in srgb,var(--g) 10%,#000)}
+.sec-dock-item small{display:block;color:var(--gd);font-size:10px;margin-top:2px}
+@media(max-width:920px){
+  .doc.sec-dock{grid-template-columns:190px 1fr}
+  .sec-dock-panel{grid-column:1/-1;position:static}
+  .sec-dock-list{flex-direction:row;flex-wrap:wrap}
+  .sec-dock-item{width:auto}
+}
+@media(max-width:620px){
+  .doc.sec-dock{grid-template-columns:1fr}
 }
 
 .doc-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
@@ -433,6 +462,8 @@ var recent = [], lastKey = "";
 var $q = document.getElementById("search"), $o = document.getElementById("out"), $hb = document.getElementById("histBar");
 var historyList = [], histPos = -1, currentPerson = null;
 var savedKeys = Object.create(null), readKeys = Object.create(null);
+var secDockMode = false;
+try{secDockMode = localStorage.getItem("arsiv_sec_dock") === "1";}catch(e){}
 try{
   (JSON.parse(localStorage.getItem("arsiv_saved")||"[]")||[]).forEach(function(k){savedKeys[k]=true});
   (JSON.parse(localStorage.getItem("arsiv_read")||"[]")||[]).forEach(function(k){readKeys[k]=true});
@@ -561,14 +592,38 @@ function show(p,opts){
   var ph=p.photo?'<img src="'+esc(p.photo)+'" alt="'+esc(p.name)+' fotoğrafı">':SIL+'<div class="stamp">TEMSİLİ GÖRSEL</div>';
   var paras=renderParas(p.paragraphs,sources);
   var list=sources.map(function(s){return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a><span class="st '+(s.verified?'ok">ONAYLANDI':'no">DOĞRULANMADI')+'</span><span class="q">'+(s.quote?'Alıntı: “'+esc(s.quote)+'”':'Alıntı henüz eklenmedi.')+'</span></li>'}).join("");
-  var secs=(p.sections&&p.sections.length)?p.sections.map(function(sc){return '<h3 class="sec">'+esc(sc.title)+'</h3>'+renderParas(sc.paragraphs,sources)}).join(""):paras;
+  var hasSecs = !!(p.sections && p.sections.length);
+  var secsInline = hasSecs ? p.sections.map(function(sc, idx){
+    return '<h3 class="sec" id="sec-'+idx+'">'+esc(sc.title)+'</h3>'+renderParas(sc.paragraphs,sources);
+  }).join("") : paras;
+  var dockPanel = (hasSecs && secDockMode) ? (
+    '<aside class="sec-dock-panel" aria-label="Bölüm indeksi">'
+    +'<div class="sec-dock-title">BÖLÜMLER</div>'
+    +'<div class="sec-dock-list">'
+    +p.sections.map(function(sc, idx){
+      var pc = (sc.paragraphs||[]).length;
+      return '<button type="button" class="sec-dock-item" data-sec-idx="'+idx+'">'+esc(sc.title)+'<small>'+pc+' paragraf</small></button>';
+    }).join("")
+    +'</div></aside>'
+  ) : '';
+  var secBtn = hasSecs ? (
+    '<button type="button" class="doc-btn" id="btnSecDock" aria-pressed="'+String(secDockMode)+'">'
+    +(secDockMode ? '▤ Bölümler Solda' : '▥ Bölümleri Sola Al')
+    +'</button>'
+  ) : '';
   var tags=(p.tags||[]).map(function(t){return '<span>#'+esc(t)+'</span>'}).join("");
   $o.innerHTML=(all?'':'<div class="banner">UYARI: Bu dosyanın kaynakları henüz kontrol edilmedi.</div>')
-   +'<article class="doc"><div class="stampTop '+(all?'ok">ONAYLANDI':'no">İNCELENİYOR')+'</div>'
+   +'<article class="doc'+(hasSecs && secDockMode ? ' sec-dock' : '')+'"><div class="stampTop '+(all?'ok">ONAYLANDI':'no">İNCELENİYOR')+'</div>'
    +'<div class="left"><div class="photo">'+ph+'</div><div class="fno">DOSYA NO '+esc(p.fileNo||(10000+hsh(p.name)))+'</div>'+(p.photo&&p.photoCredit?'<div class="cr">Fotoğraf: '+esc(p.photoCredit)+'</div>':'')+'</div>'
+   +dockPanel
    +'<div><div class="field"><span>KÜME</span>'+esc(p.group)+'</div><div class="field"><span>YILLAR</span>'+esc(p.years)+'</div>'
-   +'<div class="name">'+esc(p.name)+'</div><div class="tag">'+esc(p.tagline)+'</div>'+'<div class="doc-actions">'+'<button type="button" class="doc-btn" id="btnSave" aria-pressed="'+(!!savedKeys[personKey(p)])+'">'+(savedKeys[personKey(p)]?'★ Kaydedildi':'☆ Kaydet')+'</button>'+'<button type="button" class="doc-btn" id="btnCopy">Özet Kopyala</button>'+'<button type="button" class="doc-btn" id="btnLink">Bağlantı Kopyala</button>'+'</div>'+secs+'</div>'
-   +'<details class="list"><summary><span class="arr">▸</span>KAYNAKLAR<em>'+sources.length+' kaynak · '+okc+' onaylı</em></summary><ol>'+list+'</ol></details>'
+   +'<div class="name">'+esc(p.name)+'</div><div class="tag">'+esc(p.tagline)+'</div>'+'<div class="doc-actions">'
+   +'<button type="button" class="doc-btn" id="btnSave" aria-pressed="'+(!!savedKeys[personKey(p)])+'">'+(savedKeys[personKey(p)]?'★ Kaydedildi':'☆ Kaydet')+'</button>'
+   +'<button type="button" class="doc-btn" id="btnCopy">Özet Kopyala</button>'
+   +'<button type="button" class="doc-btn" id="btnLink">Bağlantı Kopyala</button>'
+   +secBtn
+   +'</div>'+secsInline+'</div>'
+   +'<details class="list" id="kaynaklarBox"><summary><span class="arr">▸</span>KAYNAKLAR<em>'+sources.length+' kaynak · '+okc+' onaylı</em></summary><ol>'+list+'</ol></details>'
    +(tags?'<div class="tags" aria-label="Etiketler">'+tags+'</div>':'')+'</article>';
   currentPerson = p;
   var pk = personKey(p);
@@ -602,7 +657,7 @@ function showPrevToast(person, idx){
   void $pt.offsetWidth;
   $pt.classList.add("show","run");
   if(ptTimer) clearTimeout(ptTimer);
-  ptTimer = setTimeout(hidePrevToast, 10000);
+  ptTimer = setTimeout(hidePrevToast, 5000);
 }
 if($pt){
   $pt.addEventListener("mouseenter", function(){
@@ -629,7 +684,18 @@ function renderHistoryBar(){
   }
 }
 function bindDocActions(p, pk){
-  var bSave = document.getElementById("btnSave"), bCopy = document.getElementById("btnCopy"), bLink = document.getElementById("btnLink");
+  var bSave = document.getElementById("btnSave"), bCopy = document.getElementById("btnCopy"), bLink = document.getElementById("btnLink"), bDock = document.getElementById("btnSecDock");
+  if(bDock) bDock.addEventListener("click", function(){
+    secDockMode = !secDockMode;
+    try{localStorage.setItem("arsiv_sec_dock", secDockMode ? "1" : "0");}catch(e){}
+    show(p, {fromHistory:true});
+  });
+  $o.querySelectorAll("[data-sec-idx]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var el = document.getElementById("sec-" + btn.getAttribute("data-sec-idx"));
+      if(el) el.scrollIntoView({behavior:"smooth", block:"start"});
+    });
+  });
   if(bSave) bSave.addEventListener("click", function(){
     if(savedKeys[pk]) delete savedKeys[pk]; else savedKeys[pk] = true;
     persistSets();
