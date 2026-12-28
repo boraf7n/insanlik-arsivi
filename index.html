@@ -54,52 +54,44 @@ h1{margin:0;font:400 21px var(--h);letter-spacing:.04em;white-space:nowrap}
 .next:hover{filter:brightness(1.1)}
 .next:active{transform:translateY(4px);box-shadow:0 1px 0 var(--gd)}
 
-/* Fallout + Metro Exodus 3D Vintage Radyo */
+/* POPE-FM Vintage Radyo */
 .radio-box{
-  position:fixed;top:16px;right:16px;z-index:35;width:254px;
-  background:
-    radial-gradient(circle at 10px 10px,rgba(255,255,255,.16) 0 2px,transparent 2.4px),
-    radial-gradient(circle at calc(100% - 10px) 10px,rgba(255,255,255,.16) 0 2px,transparent 2.4px),
-    radial-gradient(circle at 10px calc(100% - 10px),rgba(255,255,255,.12) 0 2px,transparent 2.4px),
-    radial-gradient(circle at calc(100% - 10px) calc(100% - 10px),rgba(255,255,255,.12) 0 2px,transparent 2.4px),
-    linear-gradient(155deg,#18201b 0%,#0b100d 46%,#060807 100%);
+  position:fixed;top:16px;right:16px;z-index:35;width:258px;
+  background:linear-gradient(155deg,#18201b 0%,#0b100d 46%,#060807 100%);
   border:1px solid color-mix(in srgb,var(--gd) 75%,#7d8a83);
   border-top:2px solid color-mix(in srgb,var(--g) 55%,#c7d1ca);
   border-right:4px solid #040605;
   border-bottom:6px solid #020302;
   border-radius:8px;
-  box-shadow:
-    0 14px 28px rgba(0,0,0,.88),
-    0 1px 0 rgba(255,255,255,.08) inset,
-    0 -4px 10px rgba(0,0,0,.75) inset;
+  box-shadow:0 10px 22px rgba(0,0,0,.85),0 1px 0 rgba(255,255,255,.07) inset;
   padding:10px 12px 11px;font-size:11px;color:var(--hi);
-  transform:perspective(720px) rotateY(-5deg) rotateX(2deg);
-  transition:transform .2s ease,opacity .18s ease;
+  transform:perspective(720px) rotateY(-4deg) rotateX(1.5deg);
+  backface-visibility:hidden;
+  transition:transform .2s ease;
+  contain:layout style;
 }
-.radio-box:hover{transform:perspective(720px) rotateY(-1deg) rotateX(0deg)}
+.radio-box:hover{transform:perspective(720px) rotateY(0deg) rotateX(0deg)}
 .radio-box.hidden{display:none}
 
 .radio-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:6px;border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:5px}
 .radio-brand{display:flex;align-items:center;gap:6px;font:400 11px var(--h);letter-spacing:.12em;color:color-mix(in srgb,var(--g) 75%,#dce4de);text-shadow:0 1px 0 #000}
 .radio-tube{width:8px;height:11px;border-radius:4px 4px 2px 2px;background:#1c1712;border:1px solid #4c4236;box-shadow:inset 0 2px 3px rgba(0,0,0,.9);transition:background .25s,box-shadow .25s}
-.radio-box.playing .radio-tube{background:#ff9d3b;border-color:#ffd08a;box-shadow:0 0 9px rgba(255,157,59,.85),inset 0 0 3px #fff3d6}
-.radio-freq{font:500 12px var(--f);color:var(--amber);letter-spacing:.06em;text-shadow:0 0 7px color-mix(in srgb,var(--amber) 45%,transparent)}
+.radio-box.playing .radio-tube{background:#ff9d3b;border-color:#ffd08a;box-shadow:0 0 8px rgba(255,157,59,.85),inset 0 0 3px #fff3d6}
+.radio-freq{font:500 12px var(--f);color:var(--amber);letter-spacing:.06em}
 
 /* Gömülü nixie/cam skala */
 .radio-dial{
   position:relative;height:18px;
-  background:
-    repeating-linear-gradient(90deg,rgba(255,190,90,.05) 0 1px,transparent 1px 28px),
-    linear-gradient(180deg,#090604 0%,#18110b 50%,#070503 100%);
+  background:linear-gradient(180deg,#090604 0%,#18110b 50%,#070503 100%);
   border:1px solid #3a2d20;border-top-color:#050403;border-bottom-color:#5a4632;
   border-radius:4px;
-  box-shadow:inset 0 3px 6px rgba(0,0,0,.95),0 1px 0 rgba(255,255,255,.05);
+  box-shadow:inset 0 3px 6px rgba(0,0,0,.95);
   margin-bottom:6px;overflow:hidden
 }
 .radio-ticks{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,201,77,.48) 0 1px,transparent 1px 7px);opacity:.55}
-.radio-needle{position:absolute;top:0;bottom:0;width:2px;background:#ff4b3a;left:6%;box-shadow:0 0 7px #ff4b3a;transition:left .38s cubic-bezier(.22,1,.36,1)}
+.radio-needle{position:absolute;top:0;bottom:0;width:2px;background:#ff4b3a;left:6%;box-shadow:0 0 6px #ff4b3a;transition:left .32s cubic-bezier(.22,1,.36,1)}
 
-/* Şarkı adı ekranı */
+/* Şarkı adı ekranı - sadece sığmazsa çok yavaş kayar */
 .radio-track-wrap{
   overflow:hidden;white-space:nowrap;
   border:1px solid var(--line);border-radius:3px;
@@ -108,49 +100,67 @@ h1{margin:0;font:400 21px var(--h);letter-spacing:.04em;white-space:nowrap}
   padding:4px 7px;margin-bottom:7px;font-size:11px;color:var(--hi)
 }
 .radio-track{display:inline-block}
-.radio-track.scroll{padding-left:100%;animation:radioMarquee 14s linear infinite}
+.radio-track.scroll{padding-left:100%;animation:radioMarquee 26s linear infinite}
 @keyframes radioMarquee{0%{transform:translateX(0)}100%{transform:translateX(-100%)}}
 
 /* Mekanik 3D tuşlar */
-.radio-ctrl{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-bottom:7px}
+.radio-ctrl{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-bottom:7px}
 .r-btn{
+  display:inline-flex;align-items:center;justify-content:center;
   background:linear-gradient(180deg,#202823 0%,#0d120f 65%,#070a08 100%);
   border:1px solid #3c4740;border-top-color:#637067;border-bottom:3px solid #020302;
   border-radius:4px;
-  color:var(--hi);font:inherit;font-size:11px;padding:4px 7px;cursor:pointer;flex:1;
-  box-shadow:0 2px 0 rgba(0,0,0,.78),inset 0 1px 0 rgba(255,255,255,.08);
-  transition:border-color .15s,color .15s,transform .06s,box-shadow .06s;
+  color:var(--hi);font:inherit;font-size:11px;padding:4px 6px;cursor:pointer;flex:1;
+  box-shadow:0 2px 0 rgba(0,0,0,.78);
+  transition:border-color .15s,color .15s,transform .06s;
 }
 .r-btn:hover{border-color:var(--g);color:var(--amber)}
-.r-btn:active{transform:translateY(2px);box-shadow:0 0 0 rgba(0,0,0,.78)}
-.r-btn.play-btn{color:var(--g);border-color:var(--gd);flex:1.4}
-.r-btn.close-btn{flex:0;padding:4px 7px;color:#b5bfb8}
+.r-btn:active{transform:translateY(2px);box-shadow:none}
+.r-btn.play-btn{color:var(--g);border-color:var(--gd);flex:1.3}
+.r-btn.shuf-btn{flex:0 0 28px;padding:4px;color:var(--gd)}
+.r-btn.shuf-btn[aria-pressed="true"]{color:var(--g);border-color:var(--g);box-shadow:0 0 6px color-mix(in srgb,var(--g) 35%,transparent)}
+.r-btn.shuf-btn svg{width:13px;height:13px;display:block}
+.r-btn.close-btn{flex:0 0 26px;padding:4px;color:#b5bfb8}
 
-/* Radyo üstü ses kontrolü */
+/* Radyo üstü ses kontrolü & YouTube tarzı dinamik hoparlör SVG */
 .radio-vol-row{display:flex;align-items:center;gap:6px;padding-top:6px;border-top:1px dashed rgba(255,255,255,.12)}
 .r-mute-btn{
+  display:inline-flex;align-items:center;justify-content:center;
   background:linear-gradient(180deg,#202823 0%,#0b0f0c 100%);
   border:1px solid #3c4740;border-bottom:2px solid #020302;border-radius:4px;
-  color:var(--hi);font-size:11px;padding:2px 6px;cursor:pointer;
+  color:var(--hi);padding:3px 6px;cursor:pointer;min-width:28px;height:24px;
 }
 .r-mute-btn:hover{border-color:var(--g)}
 .r-mute-btn[aria-pressed="true"]{border-color:var(--red);color:var(--red)}
 .radio-vol-row input[type="range"]{flex:1;height:4px;accent-color:var(--amber);cursor:pointer}
 .radio-vol-val{min-width:29px;text-align:right;font-size:10px;color:var(--amber)}
 
+.vol-svg{width:16px;height:16px;display:block;overflow:visible}
+.vol-svg .vw{opacity:0;transform-origin:11px 12px;transform:scale(.82);transition:opacity .18s ease,transform .18s ease}
+.vol-svg .vx{opacity:0;transform-origin:18px 12px;transform:scale(.7);transition:opacity .15s ease,transform .15s ease}
+.vol-svg.lvl-1 .vw1{opacity:1;transform:scale(1)}
+.vol-svg.lvl-2 .vw1,.vol-svg.lvl-2 .vw2{opacity:1;transform:scale(1)}
+.vol-svg.lvl-3 .vw1,.vol-svg.lvl-3 .vw2,.vol-svg.lvl-3 .vw3{opacity:1;transform:scale(1)}
+.vol-svg.lvl-0 .vx{opacity:1;transform:scale(1)}
+
 @media(max-width:1240px){
-  .radio-box{top:auto;bottom:24px;right:78px;width:228px;transform:none}
+  .radio-box{top:auto;bottom:24px;right:78px;width:236px;transform:none}
   .radio-box:hover{transform:none}
 }
 
-/* Hero & duvar */
+/* Hero, duvar ve Atatürk bayrak modu */
 #wall{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;contain:strict}
 #wall::after{content:"";position:absolute;inset:0;z-index:2;background:radial-gradient(ellipse at center,rgba(0,0,0,.8) 0,rgba(0,0,0,.28) 60%,rgba(0,0,0,.6) 100%)}
 body.has:not(.flagmode) #wall{display:none}
-.id{position:absolute;width:108px;padding:5px;background:var(--paper);border:1px solid var(--gd);opacity:.62;contain:layout style}
+body.flagmode #wall{opacity:.22;filter:saturate(.35) contrast(1.15)}
+.id{position:absolute;width:108px;padding:5px;background:var(--paper);border:1px solid var(--gd);opacity:.62;contain:layout style paint}
 .id img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;filter:grayscale(1) contrast(1.12)}
 .id img.err{display:none}
 .id i{display:block;font:normal 10px var(--f);color:var(--gd);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+
+#flagBg{position:fixed;inset:0;z-index:1;pointer-events:none;display:none;contain:strict;background:radial-gradient(ellipse at center,rgba(135,14,18,.34) 0%,rgba(90,8,12,.52) 58%,rgba(12,2,3,.88) 100%)}
+body.flagmode #flagBg{display:block}
+#flagBg svg{width:100%;height:100%;display:block;opacity:.24}
 
 .hero{position:relative;z-index:2;display:flex;justify-content:center;align-items:center;min-height:calc(100vh - 170px);padding:10px 0}
 .hero-box{background:rgba(0,0,0,.9);border:2px solid var(--g);box-shadow:8px 8px 0 var(--gd);outline:1px solid var(--gd);outline-offset:6px;padding:34px 28px;max-width:540px;width:100%;text-align:center}
@@ -161,8 +171,8 @@ body.has .hero-box{padding:12px;box-shadow:4px 4px 0 var(--gd);max-width:none;ou
 body.has .big,body.has .lead,body.has .stats{display:none}
 
 /* Dosya kartı */
-@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.doc{background:var(--paper);border:2px solid var(--g);padding:26px;display:grid;grid-template-columns:190px 1fr;gap:28px;position:relative;margin-top:16px;animation:rise .32s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.doc{background:var(--paper);border:2px solid var(--g);padding:26px;display:grid;grid-template-columns:190px 1fr;gap:28px;position:relative;margin-top:16px;animation:rise .28s ease-out;contain:layout style}
 @media(max-width:620px){.doc{grid-template-columns:1fr}}
 .photo{border:2px solid var(--line);outline:1px solid var(--gd);outline-offset:4px;aspect-ratio:3/4;background:#020503;overflow:hidden;position:relative;margin-bottom:14px}
 .photo img,.photo svg{width:100%;height:100%;object-fit:cover;display:block}
@@ -182,7 +192,7 @@ a:hover{color:var(--amber)}
 .src-divider{height:1px;background:var(--line);margin:10px 0 14px;opacity:.75}
 body.hide-inline-srcs .srcs{display:none}
 .doc-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
-.doc-btn{background:#040705;color:var(--hi);border:1px solid var(--gd);padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}
+.doc-btn{background:#040705;color:var(--hi);border:1px solid var(--gd);padding:4px 10px;font:inherit;font-size:12px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
 .doc-btn:hover{border-color:var(--g);color:var(--amber)}
 .doc-btn[aria-pressed="true"]{border-color:var(--g);color:var(--g)}
 .photo-sections{margin-top:16px;display:flex;flex-direction:column;gap:6px}
@@ -190,6 +200,8 @@ body.hide-inline-srcs .srcs{display:none}
 .photo-sec-btn:hover{border-color:var(--g)}
 .photo-sec-btn small{display:block;color:var(--gd);font-size:10px}
 .sec{font:400 21px var(--h);margin:22px 0 8px;padding-top:10px;border-top:1px solid var(--line);color:var(--hi)}
+
+.father-note{grid-column:1/-1;border-top:1px dashed var(--line);padding-top:10px;margin-top:2px;font:400 13px var(--h);letter-spacing:.14em;color:var(--amber);opacity:.9;text-align:right}
 
 .memo-box{grid-column:1/-1;border-top:1px dashed var(--line);padding-top:12px;margin-top:4px}
 .memo-lbl{display:flex;justify-content:space-between;font-size:11px;color:var(--gd);margin-bottom:5px;letter-spacing:.05em}
@@ -199,12 +211,12 @@ body.hide-inline-srcs .srcs{display:none}
 .stampTop.ok,.stampTop.done{color:var(--g);border-color:var(--g)}
 .stampTop.no{color:var(--amber);border-color:var(--amber)}
 .stampTop.unapproved{color:var(--red);border-color:var(--red)}
-.stampTop.oily-done .stamp-label{display:inline-block;filter:url(#oilInk) contrast(1.18);text-shadow:0 0 6px color-mix(in srgb,var(--g) 42%,transparent)}
-.stamp-seal{position:absolute;inset:-4px -6px;display:flex;align-items:center;justify-content:center;background:var(--desk);color:var(--g);border:2px solid var(--g);font:400 18px var(--h);letter-spacing:.08em;pointer-events:none;transform:scale(2.3) rotate(-12deg);opacity:0}
-.stamp-seal.slam{animation:stampSlam .42s cubic-bezier(.16,1,.3,1) forwards}
-.stamp-ink-ring{position:absolute;inset:-10px -16px;border:2px solid var(--g);border-radius:4px;pointer-events:none;opacity:0;animation:inkBleed .92s cubic-bezier(.16,1,.3,1) forwards}
-@keyframes stampSlam{0%{transform:scale(2.3) rotate(-12deg);opacity:0;filter:blur(2px)}60%{transform:scale(.95) rotate(calc(var(--ang) + 1deg));opacity:1;filter:blur(.35px)}100%{transform:scale(1) rotate(var(--ang));opacity:1;filter:url(#oilInk) contrast(1.18)}}
-@keyframes inkBleed{0%{opacity:.85;transform:scale(.94)}100%{opacity:0;transform:scale(1.42);box-shadow:0 0 18px color-mix(in srgb,var(--g) 48%,transparent)}}
+.stampTop.oily-done .stamp-label{display:inline-block;text-shadow:0 0 6px color-mix(in srgb,var(--g) 48%,transparent)}
+.stamp-seal{position:absolute;inset:-4px -6px;display:flex;align-items:center;justify-content:center;background:var(--desk);color:var(--g);border:2px solid var(--g);font:400 18px var(--h);letter-spacing:.08em;pointer-events:none;transform:scale(2.1) rotate(-12deg);opacity:0}
+.stamp-seal.slam{animation:stampSlam .36s cubic-bezier(.16,1,.3,1) forwards}
+.stamp-ink-ring{position:absolute;inset:-10px -16px;border:2px solid var(--g);border-radius:4px;pointer-events:none;opacity:0;animation:inkBleed .75s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes stampSlam{0%{transform:scale(2.1) rotate(-12deg);opacity:0}65%{transform:scale(.96) rotate(calc(var(--ang) + 1deg));opacity:1}100%{transform:scale(1) rotate(var(--ang));opacity:1}}
+@keyframes inkBleed{0%{opacity:.85;transform:scale(.94)}100%{opacity:0;transform:scale(1.38)}}
 
 details.list{grid-column:1/-1;border-top:2px solid var(--line);padding-top:12px}
 details.list summary{cursor:pointer;list-style:none;font:400 19px var(--h);display:flex;align-items:center;gap:10px}
@@ -266,7 +278,7 @@ details.list li{margin-bottom:8px}
 .gear-hub.open .gear-node{opacity:1;pointer-events:auto;transform:translate(var(--tx,0px),var(--ty,0px)) scale(1)}
 .gear-node.sw-node[aria-pressed="true"]{box-shadow:0 0 0 2px #000,0 0 0 3px var(--hi)}
 .gear-node.sfx-node[aria-pressed="true"],.gear-node.radio-node[aria-pressed="true"]{border-color:var(--red);color:var(--red)}
-.gear-node svg{width:15px;height:15px;fill:currentColor}
+.gear-node svg{width:15px;height:15px}
 
 .report-pop{position:fixed;right:24px;bottom:146px;z-index:42;display:none;flex-direction:column;gap:4px;padding:6px;min-width:185px;background:rgba(4,8,5,.97);border:1px solid var(--g);box-shadow:0 8px 24px rgba(0,0,0,.85)}
 .report-pop.open{display:flex}
@@ -288,12 +300,12 @@ details.list li{margin-bottom:8px}
 
 @media (prefers-reduced-motion: reduce){
   .doc,.stamp-seal,.stamp-ink-ring,.prev-toast.run .prev-toast-bar,.radio-track.scroll{animation:none!important}
-  .gear-node,.gear-trigger,.radio-needle,.radio-box{transition:none!important}
+  .gear-node,.gear-trigger,.radio-needle,.radio-box,.vol-svg .vw,.vol-svg .vx{transition:none!important}
 }
 
 @media print{
   body{background:#fff!important;color:#000!important}
-  #wall,.gear-hub,.sfx-panel,.report-pop,.stamp-dock,.prev-toast,.hero,header,.doc-actions,.photo-sections,.site-footer,.drawer-bg,.radio-box{display:none!important}
+  #wall,#flagBg,.gear-hub,.sfx-panel,.report-pop,.stamp-dock,.prev-toast,.hero,header,.doc-actions,.photo-sections,.site-footer,.drawer-bg,.radio-box{display:none!important}
   .wrap{max-width:none;padding:0}
   .doc{border:2px solid #000;background:#fff!important;color:#000!important;box-shadow:none;margin:0;animation:none}
   .name,.tag,.para,.sec,.field,.fno,.q,summary{color:#000!important}
@@ -306,36 +318,58 @@ details.list li{margin-bottom:8px}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <filter id="oilInk">
-    <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="7" result="noise"/>
-    <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
-  </filter>
-</svg>
 
 <div id="wall" aria-hidden="true"></div>
+<div id="flagBg" aria-hidden="true">
+  <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+    <rect width="1200" height="800" fill="#7a0b10"/>
+    <circle cx="420" cy="400" r="210" fill="#f3e9dc"/>
+    <circle cx="468" cy="400" r="168" fill="#7a0b10"/>
+    <polygon fill="#f3e9dc" points="690,400 618,423 662,362 662,438 618,377"/>
+  </svg>
+</div>
 
-<!-- Fallout + Metro Exodus 3D Vintage Radyo -->
+<!-- POPE-FM Vintage Radyo -->
 <aside class="radio-box" id="radioBox" aria-label="Klasik müzik radyosu">
   <div class="radio-top">
-    <span class="radio-brand"><span class="radio-tube"></span>METRO-FM</span>
+    <span class="radio-brand"><span class="radio-tube"></span>POPE-FM</span>
     <span class="radio-freq" id="radioFreq">88.1 MHz</span>
   </div>
   <div class="radio-dial" aria-hidden="true">
     <div class="radio-ticks"></div>
     <div class="radio-needle" id="radioNeedle"></div>
   </div>
-  <div class="radio-track-wrap">
-    <span class="radio-track" id="radioTrackName">Parça seçilmedi</span>
+  <div class="radio-track-wrap" id="radioTrackWrap">
+    <span class="radio-track" id="radioTrackName">Parça listesi boş</span>
   </div>
   <div class="radio-ctrl">
     <button type="button" class="r-btn" id="radioPrev" title="Önceki parça" aria-label="Önceki parça">◄◄</button>
     <button type="button" class="r-btn play-btn" id="radioPlay" title="Oynat / Durdur" aria-label="Radyoyu oynat veya durdur">▶</button>
     <button type="button" class="r-btn" id="radioNext" title="Sonraki parça" aria-label="Sonraki parça">►►</button>
+    <button type="button" class="r-btn shuf-btn" id="radioShuffle" title="Karışık çal" aria-label="Karışık çal" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="16 3 21 3 21 8"></polyline>
+        <line x1="4" y1="20" x2="21" y2="3"></line>
+        <polyline points="21 16 21 21 16 21"></polyline>
+        <line x1="15" y1="15" x2="21" y2="21"></line>
+        <line x1="4" y1="4" x2="9" y2="9"></line>
+      </svg>
+    </button>
     <button type="button" class="r-btn close-btn" id="radioHideBtn" title="Radyoyu gizle" aria-label="Radyo görünümünü gizle">✕</button>
   </div>
   <div class="radio-vol-row">
-    <button type="button" class="r-mute-btn" id="radioToggle" title="Radyoyu sessize al" aria-label="Radyoyu sessize al">🔊</button>
+    <button type="button" class="r-mute-btn" id="radioToggle" title="Radyoyu sessize al" aria-label="Radyoyu sessize al" aria-pressed="false">
+      <svg class="vol-svg lvl-1" id="radioVolSvg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"></polygon>
+        <path class="vw vw1" d="M14.5 9.5a3.5 3.5 0 0 1 0 5"></path>
+        <path class="vw vw2" d="M17.5 6.8a7.2 7.2 0 0 1 0 10.4"></path>
+        <path class="vw vw3" d="M20.5 4.2a10.8 10.8 0 0 1 0 15.6"></path>
+        <g class="vx">
+          <line x1="15.5" y1="9" x2="21" y2="15"></line>
+          <line x1="21" y1="9" x2="15.5" y2="15"></line>
+        </g>
+      </svg>
+    </button>
     <input id="radioVol" type="range" min="0" max="100" step="1" aria-label="Radyo ses seviyesi">
     <span class="radio-vol-val" id="radioVal">25%</span>
   </div>
@@ -383,7 +417,19 @@ details.list li{margin-bottom:8px}
 
 <div class="sfx-panel" id="sfxPanel" aria-label="SFX ve Radyo görünüm ayarı">
   <div class="sfx-row">
-    <button type="button" class="doc-btn" id="sfxToggle">🔊 SFX</button>
+    <button type="button" class="doc-btn" id="sfxToggle">
+      <svg class="vol-svg lvl-1" id="sfxVolSvg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"></polygon>
+        <path class="vw vw1" d="M14.5 9.5a3.5 3.5 0 0 1 0 5"></path>
+        <path class="vw vw2" d="M17.5 6.8a7.2 7.2 0 0 1 0 10.4"></path>
+        <path class="vw vw3" d="M20.5 4.2a10.8 10.8 0 0 1 0 15.6"></path>
+        <g class="vx">
+          <line x1="15.5" y1="9" x2="21" y2="15"></line>
+          <line x1="21" y1="9" x2="15.5" y2="15"></line>
+        </g>
+      </svg>
+      <span id="sfxToggleLbl">SFX</span>
+    </button>
     <input id="sfxVol" type="range" min="0" max="100" step="1" aria-label="SFX ses seviyesi">
     <span class="sfx-val" id="sfxVal">12%</span>
   </div>
@@ -456,16 +502,31 @@ window.PEOPLE = [];
 var sel="Hepsi",verifyMode="all",recent=[],lastKey="",historyList=[],histPos=-1,currentPerson=null,currentAllVerified=false,hideInlineSrcs=false,drawerTab="saved";
 var $q=document.getElementById("search"),$o=document.getElementById("out"),$vf=document.getElementById("verifyFilter");
 var $hub=document.getElementById("gearHub"),$ring=document.getElementById("gearRing"),$gTrig=document.getElementById("gearTrigger");
-var $sfxPanel=document.getElementById("sfxPanel"),$sfxVol=document.getElementById("sfxVol"),$sfxVal=document.getElementById("sfxVal"),$sfxToggle=document.getElementById("sfxToggle");
-var $radioBox=document.getElementById("radioBox"),$radioFreq=document.getElementById("radioFreq"),$radioNeedle=document.getElementById("radioNeedle"),$radioTrackName=document.getElementById("radioTrackName");
-var $radioPrev=document.getElementById("radioPrev"),$radioPlay=document.getElementById("radioPlay"),$radioNext=document.getElementById("radioNext"),$radioHideBtn=document.getElementById("radioHideBtn");
-var $radioVol=document.getElementById("radioVol"),$radioVal=document.getElementById("radioVal"),$radioToggle=document.getElementById("radioToggle"),$radioVisToggle=document.getElementById("radioVisToggle");
+var $sfxPanel=document.getElementById("sfxPanel"),$sfxVol=document.getElementById("sfxVol"),$sfxVal=document.getElementById("sfxVal"),$sfxToggle=document.getElementById("sfxToggle"),$sfxToggleLbl=document.getElementById("sfxToggleLbl"),$sfxVolSvg=document.getElementById("sfxVolSvg");
+var $radioBox=document.getElementById("radioBox"),$radioFreq=document.getElementById("radioFreq"),$radioNeedle=document.getElementById("radioNeedle"),$radioTrackWrap=document.getElementById("radioTrackWrap"),$radioTrackName=document.getElementById("radioTrackName");
+var $radioPrev=document.getElementById("radioPrev"),$radioPlay=document.getElementById("radioPlay"),$radioNext=document.getElementById("radioNext"),$radioShuffle=document.getElementById("radioShuffle"),$radioHideBtn=document.getElementById("radioHideBtn");
+var $radioVol=document.getElementById("radioVol"),$radioVal=document.getElementById("radioVal"),$radioToggle=document.getElementById("radioToggle"),$radioVolSvg=document.getElementById("radioVolSvg"),$radioVisToggle=document.getElementById("radioVisToggle");
 var $reportPop=document.getElementById("reportPop");
 var $stampDock=document.getElementById("stampDock"),$deskStamp=document.getElementById("deskStamp"),$stampLbl=document.getElementById("stampDockLbl");
 var $drawerBg=document.getElementById("drawerBg"),$drawerList=document.getElementById("drawerList"),$savedCount=document.getElementById("savedCount");
 var savedKeys=Object.create(null),approvedKeys=Object.create(null),seenKeys=Object.create(null),notesMap=Object.create(null),stampAngles=Object.create(null);
 
-var REPORT_ICON_SVG='<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="17" cy="40" r="8"/><path d="M5 58c0-7.2 5.4-12 12-12s12 4.8 12 12v2H5v-2z"/><path d="M42 6C30.4 6 21 14 21 24c0 4.3 1.8 8.3 4.8 11.4L23 43l8.5-3.2c3.2 1.4 6.8 2.2 10.5 2.2 11.6 0 21-8 21-18S53.6 6 42 6zm2.5 23h-5v-5h5v5zm0-8h-5V11h5v10z"/></svg>';
+var REPORT_ICON_SVG='<svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><circle cx="17" cy="40" r="8"/><path d="M5 58c0-7.2 5.4-12 12-12s12 4.8 12 12v2H5v-2z"/><path d="M42 6C30.4 6 21 14 21 24c0 4.3 1.8 8.3 4.8 11.4L23 43l8.5-3.2c3.2 1.4 6.8 2.2 10.5 2.2 11.6 0 21-8 21-18S53.6 6 42 6zm2.5 23h-5v-5h5v5zm0-8h-5V11h5v10z"/></svg>';
+
+function volLevelClass(muted,vol){
+  if(muted||vol<=0)return "lvl-0";
+  if(vol<=0.35)return "lvl-1";
+  if(vol<=0.70)return "lvl-2";
+  return "lvl-3";
+}
+function applyVolSvg(svgEl,muted,vol){
+  if(!svgEl)return;
+  svgEl.setAttribute("class","vol-svg "+volLevelClass(muted,vol));
+}
+function volSvgHtml(muted,vol){
+  var cls=volLevelClass(muted,vol);
+  return '<svg class="vol-svg '+cls+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor"></polygon><path class="vw vw1" d="M14.5 9.5a3.5 3.5 0 0 1 0 5"></path><path class="vw vw2" d="M17.5 6.8a7.2 7.2 0 0 1 0 10.4"></path><path class="vw vw3" d="M20.5 4.2a10.8 10.8 0 0 1 0 15.6"></path><g class="vx"><line x1="15.5" y1="9" x2="21" y2="15"></line><line x1="21" y1="9" x2="15.5" y2="15"></line></g></svg>';
+}
 
 function safeGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function safeSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
@@ -520,15 +581,10 @@ function updateCounters(){
 }
 
 /* =========================================================
-   KLASİK MÜZİK RADYO LİSTESİ (music/ klasörüne 20-25 parça ekle)
+   POPE-FM RADYO LİSTESİ (music/ klasörüne 20-25 parça ekleyebilirsin)
+   Örnek: {title:"Sanatçı - Parça Adı",src:"music/dosya.mp3"}
    ========================================================= */
-var RADIO_TRACKS=[
-  {title:"Chopin - Nocturne Op. 9 No. 2",src:"music/chopin_nocturne.mp3"},
-  {title:"Satie - Gymnopédie No. 1",src:"music/satie_gymnopedie1.mp3"},
-  {title:"Debussy - Clair de Lune",src:"music/debussy_clair_de_lune.mp3"},
-  {title:"Bach - Cello Suite No. 1",src:"music/bach_cello_suite1.mp3"},
-  {title:"Beethoven - Moonlight Sonata",src:"music/beethoven_moonlight.mp3"}
-];
+var RADIO_TRACKS=[];
 
 var sfxMuted=safeGet("arsiv_sfx_muted")==="1";
 var sfxVolume=0.12;
@@ -538,12 +594,22 @@ var radioMuted=safeGet("arsiv_radio_muted")==="1";
 var radioVolume=0.25;
 var rv=parseFloat(safeGet("arsiv_radio_vol"));if(!isNaN(rv)&&rv>=0&&rv<=1)radioVolume=rv;
 var radioHidden=safeGet("arsiv_radio_hidden")==="1";
+var radioShuffle=safeGet("arsiv_radio_shuffle")==="1";
 var radioIdx=0;
 var ri=parseInt(safeGet("arsiv_radio_idx"),10);if(!isNaN(ri)&&ri>=0&&ri<RADIO_TRACKS.length)radioIdx=ri;
 var radioPlaying=false;
 
 var nextSfxAudio=null;
 try{nextSfxAudio=new Audio("sfx/artzozsaka.mp3");nextSfxAudio.preload="auto";}catch(e){}
+
+var sharedAudioCtx=null;
+function getAudioCtx(){
+  var Ctx=window.AudioContext||window.webkitAudioContext;
+  if(!Ctx)return null;
+  if(!sharedAudioCtx)sharedAudioCtx=new Ctx();
+  if(sharedAudioCtx.state==="suspended")sharedAudioCtx.resume().catch(function(){});
+  return sharedAudioCtx;
+}
 
 var radioAudio=null;
 try{
@@ -559,7 +625,25 @@ function freqForIndex(i){
   var mhz=(88.1+frac*(107.9-88.1)).toFixed(1);
   return {mhz:mhz+" MHz",pct:Math.round(6+frac*88)};
 }
+function updateTrackScroll(){
+  if(!$radioTrackName||!$radioTrackWrap)return;
+  $radioTrackName.classList.remove("scroll");
+  if($radioTrackName.scrollWidth>$radioTrackWrap.clientWidth-12){
+    $radioTrackName.classList.add("scroll");
+  }
+}
 function loadRadioTrack(autoPlay){
+  if(!RADIO_TRACKS.length){
+    if($radioFreq)$radioFreq.textContent="--.- MHz";
+    if($radioNeedle)$radioNeedle.style.left="50%";
+    if($radioTrackName){
+      $radioTrackName.textContent="Parça listesi boş";
+      $radioTrackName.classList.remove("scroll");
+    }
+    radioPlaying=false;
+    syncAudioUI();
+    return;
+  }
   var tr=RADIO_TRACKS[radioIdx];
   if(!tr)return;
   var f=freqForIndex(radioIdx);
@@ -567,7 +651,7 @@ function loadRadioTrack(autoPlay){
   if($radioNeedle)$radioNeedle.style.left=f.pct+"%";
   if($radioTrackName){
     $radioTrackName.textContent=tr.title;
-    $radioTrackName.classList.toggle("scroll",tr.title.length>24);
+    requestAnimationFrame(updateTrackScroll);
   }
   safeSet("arsiv_radio_idx",String(radioIdx));
   if(radioAudio){
@@ -589,11 +673,17 @@ function loadRadioTrack(autoPlay){
 }
 function stepRadio(dir,forcePlay){
   var len=RADIO_TRACKS.length;if(!len)return;
-  radioIdx=(radioIdx+dir+len)%len;
+  if(radioShuffle&&len>1){
+    var nextIdx=radioIdx;
+    while(nextIdx===radioIdx)nextIdx=Math.floor(Math.random()*len);
+    radioIdx=nextIdx;
+  }else{
+    radioIdx=(radioIdx+dir+len)%len;
+  }
   loadRadioTrack(forcePlay!==undefined?forcePlay:radioPlaying);
 }
 function toggleRadioPlay(){
-  if(!radioAudio)return;
+  if(!radioAudio||!RADIO_TRACKS.length)return;
   if(!radioAudio.src)loadRadioTrack(false);
   if(radioPlaying){
     try{radioAudio.pause()}catch(e){}
@@ -622,18 +712,26 @@ function syncAudioUI(){
   if(radioAudio)try{radioAudio.volume=radioMuted?0:radioVolume}catch(e){}
   if($sfxVol)$sfxVol.value=String(sPct);
   if($sfxVal)$sfxVal.textContent=(sfxMuted?0:sPct)+"%";
-  if($sfxToggle){$sfxToggle.textContent=sfxMuted?"🔇 Kapalı":"🔊 SFX";$sfxToggle.setAttribute("aria-pressed",String(sfxMuted))}
+  if($sfxToggleLbl)$sfxToggleLbl.textContent=sfxMuted?"Kapalı":"SFX";
+  if($sfxToggle)$sfxToggle.setAttribute("aria-pressed",String(sfxMuted));
+  applyVolSvg($sfxVolSvg,sfxMuted,sfxVolume);
+
   if($radioVol)$radioVol.value=String(rPct);
   if($radioVal)$radioVal.textContent=(radioMuted?0:rPct)+"%";
-  if($radioToggle){$radioToggle.textContent=radioMuted?"🔇":"🔊";$radioToggle.setAttribute("aria-pressed",String(radioMuted))}
+  if($radioToggle)$radioToggle.setAttribute("aria-pressed",String(radioMuted));
+  applyVolSvg($radioVolSvg,radioMuted,radioVolume);
+
+  if($radioShuffle)$radioShuffle.setAttribute("aria-pressed",String(radioShuffle));
   if($radioVisToggle)$radioVisToggle.textContent=radioHidden?"Radyo Görünümünü Göster":"Radyo Görünümünü Gizle";
   if($radioBox){
     $radioBox.classList.toggle("hidden",radioHidden);
     $radioBox.classList.toggle("playing",radioPlaying&&!radioMuted);
   }
   if($radioPlay)$radioPlay.textContent=radioPlaying?"❚❚":"▶";
-  var gSfx=document.getElementById("gearSfx");if(gSfx){gSfx.textContent=sfxMuted?"🔇":"🔊";gSfx.setAttribute("aria-pressed",String(sfxMuted))}
-  var gRad=document.getElementById("gearRadio");if(gRad){gRad.textContent=radioHidden?"🚫":"📻";gRad.setAttribute("aria-pressed",String(radioHidden))}
+  var gSfx=document.getElementById("gearSfx");
+  if(gSfx){gSfx.innerHTML=volSvgHtml(sfxMuted,sfxVolume);gSfx.setAttribute("aria-pressed",String(sfxMuted))}
+  var gRad=document.getElementById("gearRadio");
+  if(gRad){gRad.textContent=radioHidden?"🚫":"📻";gRad.setAttribute("aria-pressed",String(radioHidden))}
 }
 function playNextSfx(){
   if(nextSfxAudio&&!sfxMuted&&sfxVolume>0){
@@ -643,8 +741,8 @@ function playNextSfx(){
 function playStampThud(){
   if(sfxMuted||sfxVolume<=0)return;
   try{
-    var Ctx=window.AudioContext||window.webkitAudioContext;if(!Ctx)return;
-    var ctx=new Ctx(),now=ctx.currentTime;
+    var ctx=getAudioCtx();if(!ctx)return;
+    var now=ctx.currentTime;
     var scale=Math.max(0.12,Math.min(1,sfxVolume*2.4));
     var osc=ctx.createOscillator(),gain=ctx.createGain();
     osc.type="triangle";
@@ -662,7 +760,6 @@ function playStampThud(){
     noise.buffer=buf;flt.type="bandpass";flt.frequency.setValueAtTime(1150,now);flt.Q.setValueAtTime(1.4,now);
     ng.gain.setValueAtTime(0.14*scale,now);ng.gain.exponentialRampToValueAtTime(0.001,now+0.06);
     noise.connect(flt);flt.connect(ng);ng.connect(ctx.destination);noise.start(now);
-    setTimeout(function(){ctx.close().catch(function(){})},260);
   }catch(e){}
 }
 
@@ -670,6 +767,7 @@ if($sfxVol)$sfxVol.addEventListener("input",function(){sfxVolume=Number($sfxVol.
 if($sfxToggle)$sfxToggle.addEventListener("click",function(){sfxMuted=!sfxMuted;safeSet("arsiv_sfx_muted",sfxMuted?"1":"0");syncAudioUI()});
 if($radioVol)$radioVol.addEventListener("input",function(){radioVolume=Number($radioVol.value)/100;if(radioVolume>0)radioMuted=false;safeSet("arsiv_radio_vol",String(radioVolume));safeSet("arsiv_radio_muted",radioMuted?"1":"0");syncAudioUI()});
 if($radioToggle)$radioToggle.addEventListener("click",function(){radioMuted=!radioMuted;safeSet("arsiv_radio_muted",radioMuted?"1":"0");syncAudioUI()});
+if($radioShuffle)$radioShuffle.addEventListener("click",function(){radioShuffle=!radioShuffle;safeSet("arsiv_radio_shuffle",radioShuffle?"1":"0");syncAudioUI()});
 if($radioVisToggle)$radioVisToggle.addEventListener("click",function(){setRadioHidden(!radioHidden)});
 if($radioPrev)$radioPrev.addEventListener("click",function(){stepRadio(-1)});
 if($radioNext)$radioNext.addEventListener("click",function(){stepRadio(1)});
@@ -773,7 +871,7 @@ function applyStampApproval(stTarget,pk){
   stTarget.style.setProperty("--ang",randDeg);
   persistSets();playStampThud();
   var ring=document.createElement("span");ring.className="stamp-ink-ring";stTarget.appendChild(ring);
-  setTimeout(function(){if(ring.parentNode)ring.parentNode.removeChild(ring)},940);
+  setTimeout(function(){if(ring.parentNode)ring.parentNode.removeChild(ring)},780);
   var seal=document.createElement("span");seal.className="stamp-seal";seal.textContent="ONAYLANDI";stTarget.appendChild(seal);
   requestAnimationFrame(function(){
     seal.classList.add("slam");
@@ -786,6 +884,9 @@ function applyStampApproval(stTarget,pk){
 }
 function show(p,opts){
   document.body.classList.add("has");
+  var isAtaturk=/atat[üu]rk|mustafa kemal/i.test(String(p.name||""))||(p.tags||[]).some(function(t){return /atat[üu]rk/i.test(String(t))});
+  document.body.classList.toggle("flagmode",isAtaturk);
+
   var sources=p.sources||[],okc=sources.filter(function(s){return s.verified}).length,all=sources.length>=3&&okc===sources.length;
   var missingCount=sources.length-okc;
   var warnReason=sources.length<3
@@ -816,6 +917,7 @@ function show(p,opts){
     +'</div>'+bodyHtml+'</div>'
     +'<div class="memo-box"><div class="memo-lbl"><span>MEMUR NOTU (YEREL)</span><span id="memoSaved">Otomatik kaydedilir</span></div><textarea class="memo-input" id="memoInput" rows="1" placeholder="Bu dosya hakkında kısa notun...">'+esc(memoVal)+'</textarea></div>'
     +'<details class="list" id="kaynaklarBox"><summary><span class="arr">▸</span>KAYNAKLAR<em>'+sources.length+' kaynak · '+okc+' onaylı</em></summary><ol>'+list+'</ol></details>'
+    +(isAtaturk?'<div class="father-note">Father of the Turks.</div>':'')
     +(tags?'<div class="tags" aria-label="Etiketler">'+tags+'</div>':'')+'</article>';
 
   if(!opts||!opts.fromHistory){
@@ -916,7 +1018,7 @@ function renderGearRing(){
     html+='<button type="button" class="gear-node sw-node" data-t="'+t[0]+'" aria-pressed="'+(t[0]===activeTheme)+'" style="background:'+t[1]+';border-color:'+t[1]+';--tx:'+Math.round(Math.cos(r)*OUTER_RADIUS)+'px;--ty:'+Math.round(Math.sin(r)*OUTER_RADIUS)+'px"></button>';
   });
   var inner=[
-    {id:"gearSfx",cls:"sfx-node",deg:-165,label:"SFX aç/kapat",html:sfxMuted?"🔇":"🔊"},
+    {id:"gearSfx",cls:"sfx-node",deg:-165,label:"SFX aç/kapat",html:volSvgHtml(sfxMuted,sfxVolume)},
     {id:"gearRadio",cls:"radio-node",deg:-126,label:"Radyo görünümünü aç/kapat",html:radioHidden?"🚫":"📻"},
     {id:"gearReport",cls:"",deg:-88,label:"Sorun Bildir",html:REPORT_ICON_SVG}
   ];
@@ -975,6 +1077,7 @@ updateCounters();
 
 function wall(){
   var w=document.getElementById("wall");if(!w)return;
+  if(document.body.classList.contains("has")&&!document.body.classList.contains("flagmode"))return;
   var fotos=["Ada.jpg","Akira.jpg","Alexsander.jpg","AlpArslan.jpg","Atatürk.jpg","Barbaros.jpg","Bergman.jpg","Buffett.jpg","Caesar.jpg","Cahit.jpg","Carl.jpg","Carnegie.jpg","Cengiz.jpg","Ceylan.jpg","Chanel.jpg","Chaplin.jpg","Christie.jpg","Darwin.jpg","Demirag.jpg","Disney.jpg","Dostoyevski.jpg","Einstein.jpg","Fellini.jpg","Franklin.jpg","Galileo.jpg","Hawking.jpg","Hitchcock.jpg","IbniSina.jpg","Kafka.jpg","Kanuni.jpg","Katherine.jpg","Kubrick.jpg","Marie.jpg","Morgan.jpg","Napoleon.jpg","Nazim.jpg","Nelson.jpg","Newton.jpg","Pamuk.jpg","Pasteur.jpg","PiriReis.jpg","Ray.jpg","Rockefeller.jpg","Sabanci.jpg","Selahaddini.jpg","Steve.jpg","Steven.jpg","Tata.jpg","Timur.jpg","Turing.jpg","Uluğ.jpg","Vehbi.jpg","Welles.jpg","Yavuz.jpg","YilmazGuney.jpg","fatih.jpg","hannibal.jpg","harezmi.jpg","henry.jpg","sancar.jpg","tesla.jpg"];
   var cols=Math.ceil(innerWidth/106)+1,rows=Math.ceil(innerHeight/132)+1,idx=0,frag=document.createDocumentFragment();
   for(var j=0;j<rows;j++)for(var i=0;i<cols;i++){
@@ -988,7 +1091,7 @@ function wall(){
   }
   w.replaceChildren(frag);
 }
-wall();var rt;addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(wall,200)});
+wall();var rt;addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(function(){wall();updateTrackScroll()},200)});
 })();
 </script>
 </body>
