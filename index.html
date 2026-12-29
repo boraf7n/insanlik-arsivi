@@ -581,10 +581,21 @@ function updateCounters(){
 }
 
 /* =========================================================
-   POPE-FM RADYO LİSTESİ (music/ klasörüne 20-25 parça ekleyebilirsin)
-   Örnek: {title:"Sanatçı - Parça Adı",src:"music/dosya.mp3"}
+   POPE-FM RADYO LİSTESİ (muzik/ klasöründeki gerçek dosyalar)
    ========================================================= */
-var RADIO_TRACKS=[];
+var RADIO_TRACKS=[
+  {title:"Penguin Piano - Beanie (Piano Version)",src:"muzik/Beanie Piano Version.mp3"},
+  {title:"Gemma Violin - Chopin: Nocturne",src:"muzik/F.Chopin Nocturne in c sharp minor for violin and piano YuEun Kim Violin 쇼팽 녹턴 바이올리니스트 김유은.mp3"},
+  {title:"ghibliggy - Howl's Moving Castle (OST)",src:"muzik/Howl s Moving Castle OST Theme Song.mp3"},
+  {title:"Jacob's Piano - Mia and Sebastian's Theme (La La Land)",src:"muzik/LA LA LAND Mia and Seb s Theme Epilogue Jacob s Piano.mp3"},
+  {title:"Dark Soul - Neon Genesis Evangelion (Theme)",src:"muzik/Neon Genesis Evangelion Fly me to the moon.mp3"},
+  {title:"HALIDONMUSIC - Schubert: Ave Maria",src:"muzik/Schubert Ave Maria Metamorphose String Orchestra.mp3"},
+  {title:"AlexandRe Tabidze - Schubert: Serenade",src:"muzik/Schubert Serenade.mp3"},
+  {title:"Musica Clásica - Tchaikovsky: Pas de Deux",src:"muzik/Tchaikovsky pas de deux.mp3"},
+  {title:"Metamorphose Strings - Thaïs: Méditation",src:"muzik/Thaïs DO 24 Act II Méditation Arr.for Cello and Orchestra Live.mp3"},
+  {title:"DR Koncerthuset - The Godfather (Orchestral)",src:"muzik/The Godfather – Orchestral Suite The Danish National Symphony Orchestra Live.mp3"},
+  {title:"Yo-Yo Ma & Kathryn Stott - Cello Suite / Duet",src:"muzik/Yo Yo Ma Kathryn Stott The Swan Saint Saëns.mp3"}
+];
 
 var sfxMuted=safeGet("arsiv_sfx_muted")==="1";
 var sfxVolume=0.12;
@@ -616,6 +627,14 @@ try{
   radioAudio=new Audio();
   radioAudio.preload="metadata";
   radioAudio.addEventListener("ended",function(){stepRadio(1,true)});
+  radioAudio.addEventListener("error",function(){
+    radioPlaying=false;
+    if($radioTrackName){
+      $radioTrackName.textContent="Dosya bulunamadı: muzik/";
+      $radioTrackName.classList.remove("scroll");
+    }
+    syncAudioUI();
+  });
 }catch(e){}
 
 function freqForIndex(i){
@@ -656,7 +675,7 @@ function loadRadioTrack(autoPlay){
   safeSet("arsiv_radio_idx",String(radioIdx));
   if(radioAudio){
     try{
-      radioAudio.src=tr.src;
+      radioAudio.src=encodeURI(tr.src);
       radioAudio.volume=radioMuted?0:radioVolume;
       if(autoPlay){
         var pr=radioAudio.play();
