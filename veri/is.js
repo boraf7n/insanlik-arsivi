@@ -569,7 +569,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "1889'da yazdığı \"Zenginliğin Evangelyumu\" (The Gospel of Wealth) makalesinde, zenginlerin servetlerini ölmeden önce topluma yararlı biçimde dağıtmaya \"ahlaki bir yükümlülük\"leri olduğunu savundu. Bu görüş tartışmalıydı: bazıları Carnegie'nin yoksulluğa yol açan daha geniş toplumsal sorunları görmezden geldiğini söyledi.",
+        "text": "1889'da yazdığı \"Zenginliğin İncili\" (The Gospel of Wealth) makalesinde, zenginlerin servetlerini ölmeden önce topluma yararlı biçimde dağıtmaya \"ahlaki bir yükümlülük\"leri olduğunu savundu. Bu görüş tartışmalıydı: bazıları Carnegie'nin yoksulluğa yol açan daha geniş toplumsal sorunları görmezden geldiğini söyledi.",
         "src": [
           1,
           2,
