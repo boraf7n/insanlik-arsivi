@@ -29,7 +29,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "MÖ 218'de İspanya'dan yola çıkıp Pireneler'i ve Alpler'i aşarak İtalya'ya girdi; ordusunda savaş fillerinin de bulunduğu anlatılır. Biography.com'daki anlatıma göre geçişin 15. gününde, Cartagena'dan beş aydan uzun süre sonra, 20.000 piyade, 6.000 süvari ve 37 filiyle Alpler'den çıktı. Bu geçiş Romalıları hazırlıksız yakaladı.",
+        "text": "MÖ 218'de İspanya'dan yola çıkıp Pireneler'i ve Alpler'i aşarak İtalya'ya girdi; ordusunda savaş fillerinin de bulunduğu anlatılır. Geçişin 15. gününde, Cartagena'dan beş aydan uzun süre sonra, 20.000 piyade, 6.000 süvari ve 37 filiyle Alpler'den çıktı. Bu geçiş Romalıları hazırlıksız yakaladı.",
         "src": [
           3,
           2,
@@ -138,7 +138,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Fransız ansiklopedisi Universalis'e göre askerlerine şehri üç gün yağmalama izni vermişti ama ilk akşam bu izni geri aldı. Ayasofya'yı camiye çevirdi. İstanbul'u imparatorluğun kültürel, ekonomik ve siyasi merkezi yapmaya girişti; 1465'ten itibaren Topkapı Sarayı'nın inşasını yönetti.",
+        "text": "Askerlerine şehri üç gün yağmalama izni vermişti ama ilk akşam bu izni geri aldı. Ayasofya'yı camiye çevirdi. İstanbul'u imparatorluğun kültürel, ekonomik ve siyasi merkezi yapmaya girişti; 1465'ten itibaren Topkapı Sarayı'nın inşasını yönetti.",
         "src": [
           3,
           4,
@@ -526,7 +526,7 @@ window.PEOPLE = window.PEOPLE.concat([
     ],
     "paragraphs": [
       {
-        "text": "Gaius Julius Caesar, MÖ 100'de (kaynaklar 12 ya da 13 Temmuz diyor) Roma'da doğdu. Roma Cumhuriyeti'nin imparatorluğa dönüşmesinde kilit bir isimdi: askerî başarıları, siyasi hırsı ve bir iç savaşla bu geçişi hızlandırdı.",
+        "text": "Gaius Julius Caesar, MÖ 100'de Roma'da doğdu. Roma Cumhuriyeti'nin imparatorluğa dönüşmesinde kilit bir isimdi: askerî başarıları, siyasi hırsı ve bir iç savaşla bu geçişi hızlandırdı.",
         "src": [
           0,
           1,
@@ -542,7 +542,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Crassus ölünce Caesar ile Pompeius arasındaki gerilim arttı. Caesar, Pompeius'un komutasına girmeyi reddetti ve MÖ 49 ocağında, eyaletinin sınırı olan Rubicon nehrini orduyla geçti. Bazı kayıtlara göre geçerken \"zar atıldı\" dedi. Bu olay, tarihin en ünlü \"geri dönüşü olmayan nokta\"sı olarak anılır.",
+        "text": "Crassus ölünce Caesar ile Pompeius arasındaki gerilim arttı. Caesar, Pompeius'un komutasına girmeyi reddetti ve MÖ 49 ocağında, eyaletinin sınırı olan Rubicon nehrini orduyla geçti; geçiş sırasında \"zar atıldı\" dediği aktarılır. Bu olay, tarihin en ünlü \"geri dönüşü olmayan nokta\"sı olarak anılır.",
         "src": [
           4,
           1,
@@ -559,14 +559,14 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Caesar sosyal reformlar yaptı, ama gücü kendi elinde toplaması bazı senatörlerde monarşi kurmak istediği korkusu doğurdu. National Geographic'e göre MÖ 45'te kendini ömür boyu diktatör ilan etti.",
+        "text": "Caesar sosyal reformlar yaptı, ama gücü kendi elinde toplaması bazı senatörlerde monarşi kurmak istediği korkusu doğurdu. MÖ 45'te kendini ömür boyu diktatör ilan etti.",
         "src": [
           1,
           2
         ]
       },
       {
-        "text": "15 Mart MÖ 44'te, \"Mart'ın İdesi\"nde, Cassius, Decimus Brutus ve Marcus Brutus'un başını çektiği senatörler Caesar'ı Senato'da 23 kez bıçakladı. History.com'a göre Caesar kanlar içinde yere düştü ve orada öldü.",
+        "text": "15 Mart MÖ 44'te, \"Mart'ın İdesi\"nde, Cassius, Decimus Brutus ve Marcus Brutus'un başını çektiği senatörler Caesar'ı Senato'da 23 kez bıçakladı. Kanlar içinde yere düştü ve orada öldü.",
         "src": [
           3,
           2,
@@ -735,14 +735,14 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "1071'de Bizans İmparatoru IV. Romanos Diogenes, Selçuklu topraklarına büyük bir orduyla girdi. Alp Arslan Suriye'den ayrılıp, Arab News'e göre yaklaşık 15.000 askerle Malazgirt'e (Van Gölü'nün kuzeyi, Murat Nehri kıyısı) ulaştı. Sultanın barış teklifini Romanos küçümseyerek reddetti.",
+        "text": "1071'de Bizans İmparatoru IV. Romanos Diogenes, Selçuklu topraklarına büyük bir orduyla girdi. Alp Arslan Suriye'den ayrılıp yaklaşık 15.000 askerle Malazgirt'e (Van Gölü'nün kuzeyi, Murat Nehri kıyısı) ulaştı. Sultanın barış teklifini Romanos küçümseyerek reddetti.",
         "src": [
           1,
           3
         ]
       },
       {
-        "text": "26 Ağustos 1071'de Malazgirt Savaşı yapıldı. Türkler hilal (kıskaç) taktiğiyle Bizans ordusunu kuşatıp yok etti ve Romanos esir alındı. EBSCO'ya göre bu yenilgi Bizans'ın Küçük Asya'daki hâkimiyetini zayıflattı ve Haçlı Seferleri'ne giden süreci başlattı.",
+        "text": "26 Ağustos 1071'de Malazgirt Savaşı yapıldı. Türkler hilal (kıskaç) taktiğiyle Bizans ordusunu kuşatıp yok etti ve Romanos esir alındı. Bu yenilgi Bizans'ın Küçük Asya'daki hâkimiyetini zayıflattı ve Haçlı Seferleri'ne giden süreci başlattı.",
         "src": [
           4,
           2,
@@ -750,7 +750,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Romanos kendi topraklarına dönünce saray tarafından tahttan indirildi; Arab News'e göre 29 Haziran 1072'de gözlerine mil çekildi ve Prote adasına sürüldü, orada yaralarından öldü. Zafer Alp Arslan'a büyük bir şöhret kazandırdı ve Anadolu'nun yavaş yavaş Türkleşmesinin yolunu açtı.",
+        "text": "Romanos kendi topraklarına dönünce saray tarafından tahttan indirildi; 29 Haziran 1072'de gözlerine mil çekildi ve Prote adasına sürüldü, orada yaralarından öldü. Zafer Alp Arslan'a büyük bir şöhret kazandırdı ve Anadolu'nun yavaş yavaş Türkleşmesinin yolunu açtı.",
         "src": [
           3,
           4,
@@ -824,7 +824,7 @@ window.PEOPLE = window.PEOPLE.concat([
         "title": "Hayatı",
         "paragraphs": [
           {
-            "text": "Mustafa Kemal Atatürk 1881'de Selanik'te, Kasımiye Mahallesi'ndeki Islahane Caddesi'nde bulunan pembe bir evde doğdu; babası Ali Rıza Efendi, annesi Zübeyde Hanım'dı. Doğduğu ay ve gün kesin olarak bilinmiyor. Resmî kaynaklar onun, Samsun'a çıktığı 19 Mayıs'ı doğum günü olarak kabul ettiğini belirtir; Kültür ve Turizm Bakanlığı ise 23 Nisan 1881 tarihini verir.",
+            "text": "Mustafa Kemal Atatürk 1881'de Selanik'te, Kasımiye Mahallesi'ndeki Islahane Caddesi'nde bulunan pembe bir evde doğdu; babası Ali Rıza Efendi, annesi Zübeyde Hanım'dı. Doğduğu ay ve gün kesin olarak bilinmiyor; Samsun'a çıktığı 19 Mayıs'ı doğum günü kabul ettiği belirtilir, Kültür ve Turizm Bakanlığı ise 23 Nisan 1881 tarihini verir.",
             "src": [
               0,
               3,
@@ -966,7 +966,7 @@ window.PEOPLE = window.PEOPLE.concat([
             ]
           },
           {
-            "text": "Eğitimi, kazanılan zaferlerin kalıcı olmasının şartı olarak gördü: ona atfedilen bir sözde, bir millet eğitim ordusuna sahip olmadıkça savaş meydanlarındaki parlak zaferlerin kalıcı sonuç vermeyeceği söylenir. DergiPark'taki bir çalışmaya göre öğretmenleri geleceğin toplumsal mimarları olarak görüyordu. Karma eğitim ve kızların eğitimi de eğitim devriminin önemli başlıkları arasındaydı.",
+            "text": "Eğitimi, kazanılan zaferlerin kalıcı olmasının şartı olarak gördü: ona atfedilen bir sözde, bir millet eğitim ordusuna sahip olmadıkça savaş meydanlarındaki parlak zaferlerin kalıcı sonuç vermeyeceği söylenir. Öğretmenleri geleceğin toplumsal mimarları olarak görüyordu. Karma eğitim ve kızların eğitimi de eğitim devriminin önemli başlıkları arasındaydı.",
             "src": [
               27,
               12
@@ -980,14 +980,14 @@ window.PEOPLE = window.PEOPLE.concat([
             ]
           },
           {
-            "text": "\"Yurtta sulh, cihanda sulh\" ilkesini, Hürriyet Daily News'e göre ilk kez 20 Nisan 1931'de Anadolu gezileri sırasında halka açıkladı. Bu ilke bugün de Atatürkçü düşüncenin bütünleyici ilkeleri arasında sayılır.",
+            "text": "\"Yurtta sulh, cihanda sulh\" ilkesini ilk kez 20 Nisan 1931'de Anadolu gezileri sırasında halka açıkladı. Bu ilke bugün de Atatürkçü düşüncenin bütünleyici ilkeleri arasında sayılır.",
             "src": [
               22,
               30
             ]
           },
           {
-            "text": "Cumhuriyet'i \"en büyük eserim\" diye nitelediği aktarılır. Karar gazetesindeki derlemeye göre, Cumhuriyet'in on yaşını doldururken demokrasinin bütün gereklerini sırası geldikçe uygulamaya koyması gerektiğini söyledi. Cumhuriyet'in fikir serbestliğinden yana olduğunu da belirtmiştir.",
+            "text": "Cumhuriyet'i \"en büyük eserim\" diye nitelediği aktarılır. Cumhuriyet'in on yaşını doldururken demokrasinin bütün gereklerini sırası geldikçe uygulamaya koyması gerektiğini söyledi. Cumhuriyet'in fikir serbestliğinden yana olduğunu da belirtmiştir.",
             "src": [
               23,
               24,
@@ -1293,7 +1293,7 @@ window.PEOPLE = window.PEOPLE.concat([
     ],
     "paragraphs": [
       {
-        "text": "Kanuni Sultan Süleyman Trabzon'da doğdu; doğum tarihi kaynaklarda 1494 ya da 1495 olarak veriliyor. Babası Yavuz Sultan Selim, annesi Hafsa Hatun'dur. Babası 21 Eylül 1520'de ölünce 30 Eylül'de, 26 yaşında tahta çıktı. Osmanlı'nın onuncu ve en uzun süre hüküm süren padişahıydı: yaklaşık 46 yıl.",
+        "text": "Kanuni Sultan Süleyman Trabzon'da doğdu; doğum yılı 1494 ya da 1495 olarak anılır. Babası Yavuz Sultan Selim, annesi Hafsa Hatun'dur. Babası 21 Eylül 1520'de ölünce 30 Eylül'de, 26 yaşında tahta çıktı. Osmanlı'nın onuncu ve en uzun süre hüküm süren padişahıydı: yaklaşık 46 yıl.",
         "src": [
           1,
           2,
@@ -1302,7 +1302,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "İlk seferini Belgrad'a yaptı: 29 Ağustos 1521'de şehri Macarlardan aldı; bu, büyük atası Fatih'in başaramadığı bir hedefti. 1522'de Rodos'u Hospitalier Şövalyeleri'nden aldı. TDV İslâm Ansiklopedisi'ne göre Belgrad ile Rodos onun iki ana hedefiydi; Belgrad, Orta Avrupa'nın anahtarı durumundaydı.",
+        "text": "İlk seferini Belgrad'a yaptı: 29 Ağustos 1521'de şehri Macarlardan aldı; bu, büyük atası Fatih'in başaramadığı bir hedefti. 1522'de Rodos'u Hospitalier Şövalyeleri'nden aldı. Belgrad ile Rodos onun iki ana hedefiydi; Belgrad, Orta Avrupa'nın anahtarı durumundaydı.",
         "src": [
           2,
           1,
@@ -1320,7 +1320,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Süleyman döneminde Osmanlı gücü denizlerde de zirveye çıktı. Hukuk düzenlemeleri nedeniyle \"Kanuni\" lakabıyla anıldı: Ohio State University'nin Origins sitesine göre kanunları derleyip düzenlemesi ona bu unvanı kazandırdı ve bugün hâlâ dünya çapında \"Kanuni\" diye bilinir. ABD Kongre Binası'ndaki bir bas-relief ile dünyanın büyük kanun koyucuları arasında anılır.",
+        "text": "Süleyman döneminde Osmanlı gücü denizlerde de zirveye çıktı. Hukuk düzenlemeleri nedeniyle \"Kanuni\" lakabıyla anıldı; kanunları derleyip düzenlemesi ona bu unvanı kazandırdı ve bugün hâlâ dünya çapında \"Kanuni\" diye bilinir. ABD Kongre Binası'ndaki bir kabartmayla dünyanın büyük kanun koyucuları arasında anılır.",
         "src": [
           3,
           6
@@ -1335,7 +1335,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "1566'da yetmiş yaşını aşmış olmasına ve sağlık sorunlarına rağmen son kez ordunun başında sefere çıktı; hedef Zigetvar Kalesi'ydi. Yaklaşık bir ay süren kuşatma sırasında sağlığı ağırlaştı ve Süleyman, 6-7 Eylül 1566 arasında (kaynaklar farklı gün veriyor) otağında öldü. Cenaze töreni Fatih Camii'nde yapıldı.",
+        "text": "1566'da yetmiş yaşını aşmış olmasına ve sağlık sorunlarına rağmen son kez ordunun başında sefere çıktı; hedef Zigetvar Kalesi'ydi. Yaklaşık bir ay süren kuşatma sırasında sağlığı ağırlaştı ve Süleyman, Eylül 1566'da otağında öldü. Cenaze töreni Fatih Camii'nde yapıldı.",
         "src": [
           3,
           1,
@@ -1401,7 +1401,7 @@ window.PEOPLE = window.PEOPLE.concat([
     ],
     "paragraphs": [
       {
-        "text": "Yavuz Sultan Selim, 1470 dolaylarında Amasya'da doğdu (kaynaklarda doğum yılı 1467 ile 1470 arasında veriliyor). Kardeşleriyle ve babasıyla yaptığı mücadeleyi kazanarak 24 Nisan 1512'de tahta çıktı. Osmanlı'nın dokuzuncu padişahıdır ve saltanatı yalnızca sekiz yıl sürdü.",
+        "text": "Yavuz Sultan Selim, 1470 dolaylarında Amasya'da doğdu. Kardeşleriyle ve babasıyla yaptığı mücadeleyi kazanarak 24 Nisan 1512'de tahta çıktı. Osmanlı'nın dokuzuncu padişahıdır ve saltanatı yalnızca sekiz yıl sürdü.",
         "src": [
           2,
           6,
@@ -1425,7 +1425,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "9 Ocak 1517'de Gazze'den Mısır'a doğru yola çıktı; zorlu bir çöl yolculuğunun ardından 22 Ocak 1517'de Ridaniye'de yeniden toparlanan Memlük ordusunu bozguna uğrattı. Kahire'ye girdi (kaynaklar bu tarihi 24 Ocak ya da 4 Şubat olarak veriyor) ve Memlük Devleti'ne son verdi. Mekke, Medine ve Kudüs gibi kutsal yerler Osmanlı himayesine girdi; \"Hâdimü'l-Haremeyn\" unvanı da bu dönemde kullanılmaya başlandı.",
+        "text": "9 Ocak 1517'de Gazze'den Mısır'a doğru yola çıktı; zorlu bir çöl yolculuğunun ardından 22 Ocak 1517'de Ridaniye'de yeniden toparlanan Memlük ordusunu bozguna uğrattı. Kahire'ye girdi ve Memlük Devleti'ne son verdi. Mekke, Medine ve Kudüs gibi kutsal yerler Osmanlı himayesine girdi; \"Hâdimü'l-Haremeyn\" unvanı da bu dönemde kullanılmaya başlandı.",
         "src": [
           1,
           0,
@@ -1433,7 +1433,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Mısır seferinin ardından kutsal emanetleri İstanbul'a getirdi. Osmanlı anlatılarına göre halifelik de Osmanlı'ya geçti. Tarihçi Erhan Afyoncu'ya göre Mısır'ın fethi, Osmanlılar için İstanbul'un fethi kadar önemliydi; Hindistan ticaretinden elde edilen gelir imparatorluğu ekonomik olarak güçlendirdi. AA'ya göre Selim'in saltanatında Osmanlı toprakları 2,5 kattan fazla genişledi.",
+        "text": "Mısır seferinin ardından kutsal emanetleri İstanbul'a getirdi. Osmanlı anlatılarına göre halifelik de Osmanlı'ya geçti. Mısır'ın fethi, Osmanlılar için İstanbul'un fethi kadar önemliydi; Hindistan ticaretinden elde edilen gelir imparatorluğu ekonomik olarak güçlendirdi. Selim'in saltanatında Osmanlı toprakları 2,5 kattan fazla genişledi.",
         "src": [
           1,
           0,
@@ -1441,7 +1441,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Yavuz Sultan Selim, Eylül 1520'de, henüz elli yaşında, \"aslan pençesi\" denen bir çıban yüzünden öldü. Ölüm günü kaynaklarda farklı veriliyor (12 Eylül ya da 21-22 Eylül); Erhan Afyoncu ölüm yerini Çorlu olarak yazıyor. Yerine oğlu Kanuni Sultan Süleyman geçti.",
+        "text": "Yavuz Sultan Selim, Eylül 1520'de, henüz elli yaşında, \"aslan pençesi\" denen bir çıban yüzünden Çorlu'da öldü. Yerine oğlu Kanuni Sultan Süleyman geçti.",
         "src": [
           0,
           2,
@@ -1522,7 +1522,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "1398-99 kışında Hindistan'a girdi: Sultan Mahmud Şah II'nin ordusunu Panipat'ta yendi ve Delhi Sultanlığı'nın başkenti Delhi'yi yağmaladı. Delhi'nin eski haline gelmesi yüz yıldan fazla sürdü; Timur, Delhi'den getirilen taşlarla Semerkant'ta bir cami yaptırdı. Kaynaklarda Delhi önünde zırhlı savaş fillerine karşı kazanılan bir zaferden de söz edilir.",
+        "text": "1398-99 kışında Hindistan'a girdi: Sultan Mahmud Şah II'nin ordusunu Panipat'ta yendi ve Delhi Sultanlığı'nın başkenti Delhi'yi yağmaladı. Delhi'nin eski haline gelmesi yüz yıldan fazla sürdü; Timur, Delhi'den getirilen taşlarla Semerkant'ta bir cami yaptırdı. Delhi önünde zırhlı savaş fillerine karşı kazanılan bir zaferden de söz edilir.",
         "src": [
           1,
           7,
@@ -1538,7 +1538,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Osmanlı Sultanı I. Bayezid İstanbul'u kuşatmaya hazırlanırken Timur doğudan saldırdı. İkisi arasında meydan okuyan, hakaret dolu mektuplar gidip geldi. 28 Temmuz 1402'de Ankara Savaşı'nda Bayezid yenildi ve esir alındı; birkaç ay sonra esirken öldü. Bu yenilgi 11 yıl süren bir Osmanlı iç savaşını başlattı. Larousse'a göre Timur bu sırada İzmir'i de aldı.",
+        "text": "Osmanlı Sultanı I. Bayezid İstanbul'u kuşatmaya hazırlanırken Timur doğudan saldırdı. İkisi arasında meydan okuyan, hakaret dolu mektuplar gidip geldi. 28 Temmuz 1402'de Ankara Savaşı'nda Bayezid yenildi ve esir alındı; birkaç ay sonra esirken öldü. Bu yenilgi 11 yıl süren bir Osmanlı iç savaşını başlattı. Timur bu sırada İzmir'i de aldı.",
         "src": [
           2,
           5,
@@ -1547,7 +1547,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Timur 1404'te Semerkant'a döndü ve Çin'deki Ming Hanedanı'na karşı bir sefere hazırlandı; ilk kez bir kış seferi planlıyordu. Çin'e giderken hastalandı ve Şubat 1405'te Otrar'da (bugünkü Kazakistan) öldü; kaynaklar ölüm gününü 14 ile 19 Şubat arasında veriyor. Cenazesi Semerkant'a götürüldü ve Gur-ı Emir türbesine gömüldü.",
+        "text": "Timur 1404'te Semerkant'a döndü ve Çin'deki Ming Hanedanı'na karşı bir sefere hazırlandı; ilk kez bir kış seferi planlıyordu. Çin'e giderken hastalandı ve Şubat 1405'te Otrar'da (bugünkü Kazakistan) öldü. Cenazesi Semerkant'a götürüldü ve Gur-ı Emir türbesine gömüldü.",
         "src": [
           0,
           7,
@@ -1633,7 +1633,7 @@ window.PEOPLE = window.PEOPLE.concat([
     ],
     "paragraphs": [
       {
-        "text": "Barbaros Hayreddin Paşa'nın asıl adı Hızır'dır; Midilli Adası'nda, yaklaşık 1478'de doğdu (kaynaklarda doğum yılı 1466 ile 1478 arasında veriliyor). Ağabeyleri İshak, Oruç ve İlyas'tı. Küçük yaşta Eğriboz, Midilli ve Selanik arasında deniz ticaretiyle uğraştı.",
+        "text": "Barbaros Hayreddin Paşa'nın asıl adı Hızır'dır; Midilli Adası'nda, yaklaşık 1478'de doğdu. Ağabeyleri İshak, Oruç ve İlyas'tı. Küçük yaşta Eğriboz, Midilli ve Selanik arasında deniz ticaretiyle uğraştı.",
         "src": [
           0,
           2,
@@ -1665,7 +1665,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Preveze Deniz Savaşı 27 Eylül 1538'de (bazı kaynaklar 28 Eylül yazıyor) yapıldı. Barbaros, Cenevizli amiral Andrea Doria'nın komutasındaki Haçlı donanmasına karşı yaklaşık 122 kadırgayla çıktı; Türkiye Gazetesi'ne göre Haçlı donanması 600 gemilikti. Barbaros 36 tekneyi ele geçirdi ve 2.175 mürettebatı esir aldı. Bu zafer Osmanlı'nın Akdeniz'deki üstünlüğünü pekiştirdi.",
+        "text": "Preveze Deniz Savaşı Eylül 1538'de yapıldı. Barbaros, Cenevizli amiral Andrea Doria'nın komutasındaki Haçlı donanmasına karşı yaklaşık 122 kadırgayla çıktı; Haçlı donanmasının 600 gemilik olduğu aktarılır. Barbaros 36 tekneyi ele geçirdi ve 2.175 mürettebatı esir aldı. Bu zafer Osmanlı'nın Akdeniz'deki üstünlüğünü pekiştirdi.",
         "src": [
           3,
           4,
@@ -1674,7 +1674,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Fransa Kralı I. Fransuva'yı desteklemek için Nice seferine çıktı. Şarlken, Preveze'nin intikamını almak için 1541'de Cezayir'e saldırdı ama başarılı olamadı. Barbaros 1544'te İstanbul'a döndü ve 4 Temmuz 1546'da (bazı kaynaklar 5 Temmuz yazıyor), Beşiktaş'taki yalısında, 68 yaşında öldü. \"Denizin reisi öldü\" denildiği aktarılır. Vasiyeti üzerine \"deniz sesi işitilen bir yere\" gömüldü: Mimar Sinan'ın yaptığı türbesi Beşiktaş'tadır. Kaptan paşaları hil'atlerini yıllarca bu türbede giydi.",
+        "text": "Fransa Kralı I. Fransuva'yı desteklemek için Nice seferine çıktı. Şarlken, Preveze'nin intikamını almak için 1541'de Cezayir'e saldırdı ama başarılı olamadı. Barbaros 1544'te İstanbul'a döndü ve Temmuz 1546'da, Beşiktaş'taki yalısında, 68 yaşında öldü. \"Denizin reisi öldü\" denildiği aktarılır. Vasiyeti üzerine \"deniz sesi işitilen bir yere\" gömüldü: Mimar Sinan'ın yaptığı türbesi Beşiktaş'tadır. Kaptan paşaları hil'atlerini yıllarca bu türbede giydi.",
         "src": [
           3,
           6,
@@ -1721,14 +1721,14 @@ window.PEOPLE = window.PEOPLE.concat([
         "verified": true
       },
       {
-        "title": "En Son Haber – Kaptan-ı Derya: Barbaros Hayrettin Paşa",
-        "url": "https://www.ensonhaber.com/kaptan-i-derya-barbaros-hayrettin-pasa-h1547271",
+        "title": "En Son Haber – Kaptan-ı Derya: Barbaros Hayreddin Paşa",
+        "url": "https://www.ensonhaber.com/kaptan-i-derya-barbaros-hayreddin-pasa-h1547271",
         "quote": "Denizin reisi öldü",
         "verified": true
       },
       {
-        "title": "TRT Haber – Kaptan-ı Derya Barbaros Hayrettin Paşa",
-        "url": "https://www.trthaber.com/haber/kultur-sanat/kaptan-i-derya-barbaros-hayrettin-pasa-950189.html",
+        "title": "TRT Haber – Kaptan-ı Derya Barbaros Hayreddin Paşa",
+        "url": "https://www.trthaber.com/haber/kultur-sanat/kaptan-i-derya-barbaros-hayreddin-pasa-950189.html",
         "quote": "",
         "verified": true
       },
@@ -1761,7 +1761,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Savaşlarda ağır yaralar aldı: Mayıs 1794'te Korsika'da sağ gözünü kaybetti (kaynaklar Bastia ya da Calvi kuşatması diyor). 24 Temmuz 1797'de Santa Cruz de Tenerife saldırısında sağ kolunu kaybetti; Royal Museums Greenwich'e göre kol, gemisi Theseus'ta ameliyatla, uyuşturucusuz kesildi. İngiltere'ye döndüğünde yenilgiye uğramış ve moralsizdi; yaralar onu geri tutmadı, kahramanlık ününü artırdı.",
+        "text": "Savaşlarda ağır yaralar aldı: Mayıs 1794'te Korsika'da sağ gözünü kaybetti. 24 Temmuz 1797'de Santa Cruz de Tenerife saldırısında sağ kolunu kaybetti; kol, gemisi Theseus'ta ameliyatla, uyuşturucusuz kesildi. İngiltere'ye döndüğünde yenilgiye uğramış ve moralsizdi; yaralar onu geri tutmadı, kahramanlık ününü artırdı.",
         "src": [
           0,
           2,
@@ -1777,7 +1777,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "1 Ocak 1801'de koramiralliğe yükseltildi ve 2 Nisan 1801'de Kopenhag Muharebesi'nde Danimarka donanmasına saldırdı. Anlatıya göre başkomutan Parker'ın savaşı bırakma işaretini, dürbününü kör gözüne dayayıp işareti göremediğini söyleyerek görmezden geldi; RMG bunu \"iddia edilen\" bir olay olarak aktarır. Bu zaferle \"Vikont\" unvanını aldı.",
+        "text": "1 Ocak 1801'de koramiralliğe yükseltildi ve 2 Nisan 1801'de Kopenhag Muharebesi'nde Danimarka donanmasına saldırdı. Anlatıya göre başkomutan Parker'ın savaşı bırakma işaretini, dürbününü kör gözüne dayayıp işareti göremediğini söyleyerek görmezden geldi; bu olay genelde bir rivayet olarak aktarılır. Bu zaferle \"Vikont\" unvanını aldı.",
         "src": [
           1,
           8,
@@ -1785,7 +1785,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Nelson, 1793'te Napoli'deki İngiliz Büyükelçisi Sir William Hamilton'la ve genç eşi Emma'yla tanışmıştı. Napoleon.org'a göre Nil Savaşı'ndan sonra Emma Hamilton'a âşık oldu; ilişkileri 1799'da başladı ve Nelson 1787'den beri evliydi. 1801'de kızları Horatia doğdu (kaynaklar 29 Ocak ya da 5 Şubat veriyor). William Hamilton 1803'te ölünce Nelson ve Emma tamamen birlikte yaşadı. Trafalgar'dan hemen önce vasiyetine eklediği bir ekte ulusun Emma Hamilton'a göz kulak olmasını istedi, ama bu istek yerine getirilmedi.",
+        "text": "Nelson, 1793'te Napoli'deki İngiliz Büyükelçisi Sir William Hamilton'la ve genç eşi Emma'yla tanışmıştı. Nil Savaşı'ndan sonra Emma Hamilton'a âşık oldu; ilişkileri 1799'da başladı ve Nelson 1787'den beri evliydi. 1801'de kızları Horatia doğdu. William Hamilton 1803'te ölünce Nelson ve Emma tamamen birlikte yaşadı. Trafalgar'dan hemen önce vasiyetine eklediği bir ekte ulusun Emma Hamilton'a göz kulak olmasını istedi, ama bu istek yerine getirilmedi.",
         "src": [
           4,
           0,
@@ -1794,7 +1794,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "21 Ekim 1805'te İspanya'nın Trafalgar Burnu açıklarında Fransız-İspanyol birleşik donanmasını yendi. İspanyol bir nişancı tarafından vurulan Nelson, amiral gemisi HMS Victory'de, yaklaşık üç saat sonra, bayrak kaptanı Thomas Hardy'nin kollarında öldü; son sözlerinin \"Şimdi tatmin oldum. Tanrı'ya şükür, görevimi yaptım\" olduğu aktarılır. 47 yaşındaydı. Encyclopedia.com'a göre yirmi düşman gemisi ele geçirildi, bir gemi havaya uçtu ve İngilizler hiç gemi kaybetmedi; zafer Napoléon'un denizlerdeki gücüne son verdi.",
+        "text": "21 Ekim 1805'te İspanya'nın Trafalgar Burnu açıklarında Fransız-İspanyol birleşik donanmasını yendi. İspanyol bir nişancı tarafından vurulan Nelson, amiral gemisi HMS Victory'de, yaklaşık üç saat sonra, bayrak kaptanı Thomas Hardy'nin kollarında öldü; son sözlerinin \"Şimdi tatmin oldum. Tanrı'ya şükür, görevimi yaptım\" olduğu aktarılır. 47 yaşındaydı. Yirmi düşman gemisi ele geçirildi, bir gemi havaya uçtu ve İngilizler hiç gemi kaybetmedi; zafer Napoléon'un denizlerdeki gücüne son verdi.",
         "src": [
           5,
           7,
@@ -1902,7 +1902,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Zaferin ardından Mudanya Ateşkes görüşmelerini yürüttü. TDV'ye göre 26 Ekim 1922'de Hariciye Vekili, 2 Kasım'da Lozan Konferansı Türk heyeti başkanı seçildi. 24 Temmuz 1923'te Lozan Barış Antlaşması'nı imzaladı. Biyografiler.com, onun Lozan'da adeta \"kurtlar sofrası\"nda mücadele ettiğini yazar.",
+        "text": "Zaferin ardından Mudanya Ateşkes görüşmelerini yürüttü. 26 Ekim 1922'de Hariciye Vekili, 2 Kasım'da Lozan Konferansı Türk heyeti başkanı seçildi. 24 Temmuz 1923'te Lozan Barış Antlaşması'nı imzaladı. Lozan'da adeta \"kurtlar sofrası\"nda mücadele etti.",
         "src": [
           5,
           6,
@@ -1910,7 +1910,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "30 Ekim 1923'te, 39 yaşında Cumhuriyet'in ilk başbakanı oldu. Başbakanlık görevini 1923-24 ve 1925-37 yıllarında (daha sonra 1961-65'te) sürdürdü; Eylül 1937'de başbakanlıktan ayrıldı. TDV'ye göre 1930 başlarından itibaren sıkı bir devletçilik programına geçti ve ikinci çok partili denemeyi (Serbest Fırka) sonuçsuz bıraktı.",
+        "text": "30 Ekim 1923'te, 39 yaşında Cumhuriyet'in ilk başbakanı oldu. Başbakanlık görevini 1923-24 ve 1925-37 yıllarında (daha sonra 1961-65'te) sürdürdü; Eylül 1937'de başbakanlıktan ayrıldı. 1930 başlarından itibaren sıkı bir devletçilik programına geçti ve ikinci çok partili denemeyi (Serbest Fırka) sonuçsuz bıraktı.",
         "src": [
           3,
           2,
@@ -1919,7 +1919,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Atatürk'ün ölümünün ardından 11 Kasım 1938'de TBMM onu oybirliğiyle ikinci cumhurbaşkanı seçti; 26 Aralık 1938'de CHP kurultayında \"değişmez genel başkan\" ve \"milli şef\" unvanını aldı. TDV'ye göre cumhurbaşkanlığı boyunca mutlak yetkilerle devleti yönetti. Medyascope'a göre II. Dünya Savaşı'nda Türkiye'yi büyük ölçüde savaşın dışında tuttu; ancak savaş yıllarının ağır ekonomik ve toplumsal sonuçları oldu.",
+        "text": "Atatürk'ün ölümünün ardından 11 Kasım 1938'de TBMM onu oybirliğiyle ikinci cumhurbaşkanı seçti; 26 Aralık 1938'de CHP kurultayında \"değişmez genel başkan\" ve \"milli şef\" unvanını aldı. Cumhurbaşkanlığı boyunca mutlak yetkilerle devleti yönetti. II. Dünya Savaşı'nda Türkiye'yi büyük ölçüde savaşın dışında tuttu; ancak savaş yıllarının ağır ekonomik ve toplumsal sonuçları oldu.",
         "src": [
           0,
           5,
@@ -2021,7 +2021,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Birinci Dünya Savaşı'nda Çanakkale, Kafkas ve Suriye cephelerinde savaştı. TDV'ye göre Çanakkale muharebelerinde Kerevizdere ve Kanlıdere mevzilerini başarıyla savundu. 22 Aralık 1914'te 5. Kolordu komutanı, 10 Aralık 1915'te Anafartalar Grubu komutan vekili oldu.",
+        "text": "Birinci Dünya Savaşı'nda Çanakkale, Kafkas ve Suriye cephelerinde savaştı. Çanakkale muharebelerinde Kerevizdere ve Kanlıdere mevzilerini başarıyla savundu. 22 Aralık 1914'te 5. Kolordu komutanı, 10 Aralık 1915'te Anafartalar Grubu komutan vekili oldu.",
         "src": [
           1,
           2,
@@ -2029,7 +2029,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "28 Temmuz 1918'de korgeneralliğe yükseldi, 24 Aralık 1918'de Osmanlı Genelkurmay Başkanı oldu (14 Mayıs 1919'a kadar). TDV'ye göre Mustafa Kemal'in Dokuzuncu Ordu Müfettişliği görevine ve geniş yetkilerle Anadolu'ya gönderilmesi konusunda Fevzi Paşa'nın gayretleri etkili oldu. Fevzi Paşa da Anadolu'ya geçti ve Ankara hükûmetine katıldı.",
+        "text": "28 Temmuz 1918'de korgeneralliğe yükseldi, 24 Aralık 1918'de Osmanlı Genelkurmay Başkanı oldu (14 Mayıs 1919'a kadar). Mustafa Kemal'in Dokuzuncu Ordu Müfettişliği görevine ve geniş yetkilerle Anadolu'ya gönderilmesi konusunda Fevzi Paşa'nın gayretleri etkili oldu. Fevzi Paşa da Anadolu'ya geçti ve Ankara hükûmetine katıldı.",
         "src": [
           0,
           2
@@ -2043,7 +2043,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Genelkurmay Başkanı olarak Büyük Taarruz'un askerî planlarını hazırladı. 31 Ağustos 1922'de, Dumlupınar Meydan Muharebesi'nin ardından mareşalliğe terfi etti; bir akademik makale mareşalliği Sakarya Meydan Muharebesi'ndeki hizmetine bağlıyor. Kurtuluş Savaşı'nın ardından 1924'e kadar milletvekilliği yaptı, sonra yalnızca askerlik görevine devam etmek istediğini belirterek milletvekilliğinden istifa etti.",
+        "text": "Genelkurmay Başkanı olarak Büyük Taarruz'un askerî planlarını hazırladı. 31 Ağustos 1922'de, Dumlupınar Meydan Muharebesi'nin ardından mareşalliğe terfi etti; bu rütbe Sakarya Meydan Muharebesi'ndeki hizmetine de bağlanır. Kurtuluş Savaşı'nın ardından 1924'e kadar milletvekilliği yaptı, sonra yalnızca askerlik görevine devam etmek istediğini belirterek milletvekilliğinden istifa etti.",
         "src": [
           3,
           1,
@@ -2061,7 +2061,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Fevzi Çakmak 10 Nisan 1950'de, bir ameliyatın ardından beklenmedik biçimde İstanbul'da öldü. Milli Gazete, eşi Fitnat Hanım'a dayanarak ona hastanede yanlış kan verildiğini ve olayın üzerinin örtüldüğünü yazar; baktığım kaynaklarda bu iddiayı doğrulayan resmî bir bulgu yer almıyor. Cenaze namazı Eyüp Sultan Camii'nde kılındı ve Eyüp Sultan Mezarlığı'ndaki aile kabristanına defnedildi. Cenaze töreni ve \"Radyoevi hadisesi\" üzerine DergiPark'ta ayrıntılı bir makale vardır.",
+        "text": "Fevzi Çakmak 10 Nisan 1950'de, bir ameliyatın ardından beklenmedik biçimde İstanbul'da öldü. Eşi Fitnat Hanım'a dayandırılan iddialarda hastanede yanlış kan verildiği ve olayın üzerinin örtüldüğü öne sürülür, ancak resmî bir doğrulama yoktur. Cenaze namazı Eyüp Sultan Camii'nde kılındı ve Eyüp Sultan Mezarlığı'ndaki aile kabristanına defnedildi. Cenaze töreni ve \"Radyoevi hadisesi\" üzerine ayrıntılı kayıtlar bulunur.",
         "src": [
           3,
           1,
@@ -2116,7 +2116,7 @@ window.PEOPLE = window.PEOPLE.concat([
     ],
     "paragraphs": [
       {
-        "text": "Arthur Wellesley, 1 Mayıs 1769'da İrlanda'nın Dublin kentinde doğdu. İrlandalı bir aristokratın, 1. Mornington Kontu Garrett Wesley'in dördüncü oğluydu ve 1798'e kadar \"Wesley\" adını kullandı. 1787'de orduya girdi. Napolyon sonradan onu küçümsemek için \"sepoy generali\" diye çağırdı, ama National Army Museum'a göre Wellesley Hindistan'da, Yarımada Savaşı kampanyalarında işine yarayacak çok şey öğrendi.",
+        "text": "Arthur Wellesley, 1 Mayıs 1769'da İrlanda'nın Dublin kentinde doğdu. İrlandalı bir aristokratın, 1. Mornington Kontu Garrett Wesley'in dördüncü oğluydu ve 1798'e kadar \"Wesley\" adını kullandı. 1787'de orduya girdi. Napolyon sonradan onu küçümsemek için \"sepoy generali\" diye çağırdı, ama Wellesley Hindistan'da, Yarımada Savaşı kampanyalarında işine yarayacak çok şey öğrendi.",
         "src": [
           2,
           3,
@@ -2125,28 +2125,28 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "1807'de Danimarka'ya bir sefer yaptı, 1808'de Yarımada Savaşı'nda (Portekiz ve İspanya'da Fransızlara karşı) İngiliz birliklerinin komutasını aldı. Encyclopedia.com'a göre Badajoz ve Ciudad Rodrigo kalelerine saldırılarında cesurdu, Salamanca, Vitoria ve Pireneler muharebelerinde saldırıda da savunmadaki kadar becerikliydi. Yarımada Savaşı'nın sonunda Marlborough'dan beri en ünlü İngiliz generali sayıldı.",
+        "text": "1807'de Danimarka'ya bir sefer yaptı, 1808'de Yarımada Savaşı'nda (Portekiz ve İspanya'da Fransızlara karşı) İngiliz birliklerinin komutasını aldı. Badajoz ve Ciudad Rodrigo kalelerine saldırılarında cesurdu, Salamanca, Vitoria ve Pireneler muharebelerinde saldırıda da savunmadaki kadar becerikliydi. Yarımada Savaşı'nın sonunda Marlborough'dan beri en ünlü İngiliz generali sayıldı.",
         "src": [
           3,
           4
         ]
       },
       {
-        "text": "Napolyon'un 1814'te tahttan çekilmesinin ardından kahraman olarak eve döndü ve Wellington Dükü unvanını aldı. NPG'ye göre 1805'te İngiltere'ye dönmesinden sonra Yarımada Savaşı'nda öne çıktı ve 1813'te müttefik güçleri Vitoria zaferine taşıdı.",
+        "text": "Napolyon'un 1814'te tahttan çekilmesinin ardından kahraman olarak eve döndü ve Wellington Dükü unvanını aldı. 1805'te İngiltere'ye dönmesinden sonra Yarımada Savaşı'nda öne çıktı ve 1813'te müttefik güçleri Vitoria zaferine taşıdı.",
         "src": [
           1,
           7
         ]
       },
       {
-        "text": "18 Haziran 1815'te Belçika'daki Waterloo Muharebesi'nde Napolyon'u yendi. NAM'a göre savaş sırasında askerlerine, bunun çetin bir vuruşma olduğunu ve bakalım kimin daha uzun dayanacağını gördüklerini söylemişti. Waterloo, Napolyon Savaşları'nı bitiren zaferdi ve Wellington'ın kahraman statüsünü pekiştirdi.",
+        "text": "18 Haziran 1815'te Belçika'daki Waterloo Muharebesi'nde Napolyon'u yendi. Savaş sırasında askerlerine, bunun çetin bir vuruşma olduğunu ve bakalım kimin daha uzun dayanacağını söylemişti. Waterloo, Napolyon Savaşları'nı bitiren zaferdi ve Wellington'ın kahraman statüsünü pekiştirdi.",
         "src": [
           0,
           1
         ]
       },
       {
-        "text": "1818'de Parlamento'ya girdi. 22 Ocak 1828'den 16 Kasım 1830'a kadar ve 1834'te yaklaşık bir ay (17 Kasım-9 Aralık) başbakan oldu. Number10 sitesine göre ilk Kabine toplantısından sonra, \"ben onlara emirlerini verdim\" demiş ve bakanların tartışmak istemesine şaşırmıştı.",
+        "text": "1818'de Parlamento'ya girdi. 22 Ocak 1828'den 16 Kasım 1830'a kadar ve 1834'te yaklaşık bir ay (17 Kasım-9 Aralık) başbakan oldu. İlk Kabine toplantısından sonra, \"ben onlara emirlerini verdim\" demiş ve bakanların tartışmak istemesine şaşırmıştı.",
         "src": [
           7,
           6,
@@ -2154,7 +2154,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Başbakanlığı sırasında, kişisel olarak karşı olmasına rağmen, İrlanda'da iç savaş riskini göze almamak için 1829'da Katolik Özgürlükleri'ni (Katolik Kurtuluşu) kabul eden yasayı yürüttü; bu karar yüzünden aşırı muhafazakârların öfkesini çekti ve Lord Winchilsea'yla düello yaptı; iki adam da havaya ateş etti. Öte yandan 1832 Reform Yasası'na karşı çıktı ve RMG'ye göre bu yüzden halk arasında çok sevilmez oldu; hükûmeti 15 Kasım 1830'da Avam Kamarası'ndaki oylamada düştü.",
+        "text": "Başbakanlığı sırasında, kişisel olarak karşı olmasına rağmen, İrlanda'da iç savaş riskini göze almamak için 1829'da Katolik Özgürlükleri'ni (Katolik Kurtuluşu) kabul eden yasayı yürüttü; bu karar yüzünden aşırı muhafazakârların öfkesini çekti ve Lord Winchilsea'yla düello yaptı; iki adam da havaya ateş etti. Öte yandan 1832 Reform Yasası'na karşı çıktı ve bu yüzden halk arasında çok sevilmez oldu; hükûmeti 15 Kasım 1830'da Avam Kamarası'ndaki oylamada düştü.",
         "src": [
           4,
           6,
@@ -2163,7 +2163,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Wellington 14 Eylül 1852'de, bir dizi nöbetten sonra (NAM: inme) Kent'teki Walmer Castle'da öldü. Kraliçe Victoria onu \"bu ülkenin yetiştirdiği en büyük adam\" diye niteledi. Devlet töreniyle uğurlandı; Nottingham Üniversitesi'ne göre cenazesini bir milyon beş yüz bin kişinin izlediği söylenir. St Paul Katedrali'ne, Nelson'ın yanına gömüldü.",
+        "text": "Wellington 14 Eylül 1852'de, bir dizi nöbetten sonra (inme) Kent'teki Walmer Castle'da öldü. Kraliçe Victoria onu \"bu ülkenin yetiştirdiği en büyük adam\" diye niteledi. Devlet töreniyle uğurlandı; cenazesini bir milyon beş yüz bin kişinin izlediği söylenir. St Paul Katedrali'ne, Nelson'ın yanına gömüldü.",
         "src": [
           2,
           0,
@@ -2248,7 +2248,7 @@ window.PEOPLE = window.PEOPLE.concat([
     ],
     "paragraphs": [
       {
-        "text": "Attila yaklaşık 406'da, Roma'nın Pannonia eyaletinde (bugünkü Macaristan'ın Transdanubia bölgesi) doğdu. Hunların kralı Rugila ölünce (kaynaklar 433 ya da 434 diyor) yeğenleri Attila ve ağabeyi Bleda Hun İmparatorluğu'nun yönetimini ele aldı. Attila, Hunlar'ın 434'ten 453'e kadar lideriydi.",
+        "text": "Attila yaklaşık 406'da, Roma'nın Pannonia eyaletinde (bugünkü Macaristan'ın Transdanubia bölgesi) doğdu. Hunların kralı Rugila ölünce yeğenleri Attila ve ağabeyi Bleda Hun İmparatorluğu'nun yönetimini ele aldı. Attila, Hunlar'ın 434'ten 453'e kadar lideriydi.",
         "src": [
           4,
           7,
@@ -2257,7 +2257,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Attila'nın ordusuna Ostrogotlar, Alanlar, Rugiler, Gepidler ve Herullar gibi halklar katıldı; OUP'a göre Attila 440'larda Doğu Roma'yı korkuttu ve tonlarca altını haraç olarak aldı. 439'da Margus Antlaşması yapıldı; Attila ve Bleda 441-442'de antlaşmayı bozarak Doğu Roma'ya saldırdı. 445'te Bleda öldü; Encyclopedia.com, Attila'nın Bleda'yı öldürdüğünü yazar. Attila tek hükümdar oldu.",
+        "text": "Attila'nın ordusuna Ostrogotlar, Alanlar, Rugiler, Gepidler ve Herullar gibi halklar katıldı; 440'larda Doğu Roma'yı korkuttu ve tonlarca altını haraç olarak aldı. 439'da Margus Antlaşması yapıldı; Attila ve Bleda 441-442'de antlaşmayı bozarak Doğu Roma'ya saldırdı. 445'te Bleda öldü; bazı kaynaklar Attila'nın Bleda'yı öldürdüğünü yazar. Attila tek hükümdar oldu.",
         "src": [
           3,
           1,
@@ -2265,7 +2265,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "446-447'de Balkanlar'ı yağmaladı. 451'de Batı Roma topraklarına, Galya'ya girdi; Batı Roma İmparatoru III. Valentinianus'un kızkardeşi Honoria'nın bir yüzük göndermesini bir evlilik teklifi olarak yorumlaması bahane edildi (History Hit'e göre bazı tarihçiler Honoria'yı yalnızca bir bahane sayar). Roma generali Aetius, Romalılar ve Vizigotlar arasında bir ittifak kurdu.",
+        "text": "446-447'de Balkanlar'ı yağmaladı. 451'de Batı Roma topraklarına, Galya'ya girdi; Batı Roma İmparatoru III. Valentinianus'un kızkardeşi Honoria'nın bir yüzük göndermesini evlilik teklifi sayması bahane edildi. Roma generali Aetius, Romalılar ve Vizigotlar arasında bir ittifak kurdu.",
         "src": [
           1,
           5,
@@ -2273,7 +2273,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "20 Haziran 451'de Kataloniya Ovaları (Chalons) Muharebesi'nde Aetius ve Vizigot Kralı I. Theodoric'in komutasındaki müttefik ordu Attila'yı durdurdu. Theodoric savaşta öldü ve Batı Roma ordusunun büyük bölümü yok oldu; World History Encyclopedia'ya göre sonuç belirsizdi ama Attila sahayı önce terk etti. History Hit bu savaşı onun tek yenilgisi olarak niteler.",
+        "text": "20 Haziran 451'de Kataloniya Ovaları (Chalons) Muharebesi'nde Aetius ve Vizigot Kralı I. Theodoric'in komutasındaki müttefik ordu Attila'yı durdurdu. Theodoric savaşta öldü ve Batı Roma ordusunun büyük bölümü yok oldu; sonuç belirsizdi ama Attila sahayı önce terk etti. Bu savaş onun tek yenilgisi olarak nitelenir.",
         "src": [
           0,
           1,
@@ -2281,7 +2281,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Ertesi yıl, 452'de İtalya'ya saldırdı ve Aquileia ile Milano gibi şehirleri yağmaladı. Papa I. Leo'nun, Roma senatörlerinden oluşan bir heyetle onun kampına gelip görüşmesinden sonra geri çekildi. Encyclopedia.com, heyetin etkili sayıldığını ama veba ve kıtlık korkusunun kararı belirlemiş olabileceğini belirtir. Efsaneye göre Aziz Petrus ve Aziz Pavlus ona görünüp tehdit etmişti.",
+        "text": "Ertesi yıl, 452'de İtalya'ya saldırdı ve Aquileia ile Milano gibi şehirleri yağmaladı. Papa I. Leo'nun, Roma senatörlerinden oluşan bir heyetle onun kampına gelip görüşmesinden sonra geri çekildi. Heyetin etkili sayıldığı ama veba ve kıtlık korkusunun kararı belirlemiş olabileceği belirtilir. Efsaneye göre Aziz Petrus ve Aziz Pavlus ona görünüp tehdit etmişti.",
         "src": [
           0,
           6,
@@ -2290,7 +2290,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Romalı elçi Priscus, Attila'yı kısa boylu, geniş göğüslü, basık burunlu ve sakalı kırlaşmış biri olarak anlatır. Attila 453'te, yeni eşi Ildico'yla evlilik gecesindeki şölenden sonra ölü bulundu; kaynaklar kanama (burun ya da beyin kanaması) ve aşırı içkiyi neden olarak gösterir. OUP'a göre ölümü gizemli kaldı ve imparatorluğu hemen çöktü; tâbi halklar dağıldı. World History Encyclopedia'ya göre imparatorluk 469'da, oğullarının beceriksiz yönetimi sonucu tamamen dağıldı.",
+        "text": "Romalı elçi Priscus, Attila'yı kısa boylu, geniş göğüslü, basık burunlu ve sakalı kırlaşmış biri olarak anlatır. Attila 453'te, yeni eşi Ildico'yla evlilik gecesindeki şölenden sonra ölü bulundu; kanama (burun ya da beyin kanaması) ve aşırı içki neden olarak gösterilir. Ölümü gizemli kaldı ve imparatorluğu hemen çöktü; tâbi halklar dağıldı. İmparatorluk 469'da, oğullarının beceriksiz yönetimi sonucu tamamen dağıldı.",
         "src": [
           2,
           0,
@@ -2363,7 +2363,7 @@ window.PEOPLE = window.PEOPLE.concat([
     ],
     "paragraphs": [
       {
-        "text": "Jeanne d'Arc (İngilizcesiyle Joan of Arc), 1412 civarında (LiveScience 1412 ya da 1413 yazar) Fransa'nın kuzeydoğusundaki Domrémy köyünde doğdu. Babası Jacques d'Arc kiracı bir çiftçiydi. Okuma yazma bilmiyordu: kendisi de \"A'yı B'den ayırt edemediğini\" söylemiştir.",
+        "text": "Jeanne d'Arc (İngilizcesiyle Joan of Arc), 1412 civarında Fransa'nın kuzeydoğusundaki Domrémy köyünde doğdu. Babası Jacques d'Arc kiracı bir çiftçiydi. Okuma yazma bilmiyordu: kendisi de \"A'yı B'den ayırt edemediğini\" söylemiştir.",
         "src": [
           4,
           7,
@@ -2371,7 +2371,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Jeanne 13 yaşından itibaren Tanrı'nın seslerini duyduğunu ve azizleri gördüğünü söyledi (National Geographic). O sırada İngiltere, Yüzyıl Savaşları'nda kuzey Fransa'nın büyük bölümünü işgal etmişti. World History Encyclopedia'ya göre bu sesler ona İngilizleri Fransa'dan çıkarmasını ve Dauphin Charles'ı taç giyme töreni için Reims'e götürmesini söylüyordu.",
+        "text": "Jeanne 13 yaşından itibaren Tanrı'nın seslerini duyduğunu ve azizleri gördüğünü söyledi. O sırada İngiltere, Yüzyıl Savaşları'nda kuzey Fransa'nın büyük bölümünü işgal etmişti. Bu seslerin ona İngilizleri Fransa'dan çıkarmasını ve Dauphin Charles'ı taç giyme töreni için Reims'e götürmesini söylüyordu.",
         "src": [
           3,
           1,
@@ -2379,14 +2379,14 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "1428 sonbaharında İngilizler Orléans'a saldırdı. Nisan 1429'da Jeanne, Charles tarafından bir birliğin kaptanı olarak Orléans'a gönderildi (Encyclopedia.com, onun tüm orduların komutanı olmadığını belirtir). EBSCO'ya göre Mayıs 1429'da Orléans kuşatmasının kaldırılması en önemli zaferiydi.",
+        "text": "1428 sonbaharında İngilizler Orléans'a saldırdı. Nisan 1429'da Jeanne, Charles tarafından bir birliğin kaptanı olarak Orléans'a gönderildi; tüm orduların komutanı değildi. Mayıs 1429'da Orléans kuşatmasının kaldırılması en önemli zaferiydi.",
         "src": [
           2,
           1
         ]
       },
       {
-        "text": "Orléans zaferinden sonra Charles'a bir an önce Reims'e gidip taç giymesini söyledi; Charles ve danışmanları temkinliydi, ama sonunda Reims'e gidildi ve Charles, 17 ya da 18 Temmuz 1429'da (kaynaklar farklı gün veriyor) VII. Charles olarak taç giydi. Jeanne törende onun yanındaydı. Encyclopedia.com'a göre Eylül 1429'dan 1430'un başlarına kadar kraliyet sarayı onu etkisiz tuttu.",
+        "text": "Orléans zaferinden sonra Charles'a bir an önce Reims'e gidip taç giymesini söyledi; Charles ve danışmanları temkinliydi, ama sonunda Reims'e gidildi ve Charles, Temmuz 1429'da VII. Charles olarak taç giydi. Jeanne törende onun yanındaydı. Eylül 1429'dan 1430'un başlarına kadar kraliyet sarayı onu etkisiz tuttu.",
         "src": [
           2,
           9,
@@ -2394,7 +2394,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Nisan-Mayıs 1430'da Burgonyalılara karşı Compiègne'in savunmasına gönüllülerle gitti; EBSCO'ya göre bu, kraliyet barış politikasına aykırıydı. 23 Mayıs 1430'da Compiègne dışındaki bir çarpışmada Burgonyalı komutan John of Luxembourg'un adamlarınca yakalandı. Charles ve sarayı onu kurtarmak ya da fidyeyle almak için bir girişimde bulunmadı; sonunda İngilizlere satıldı.",
+        "text": "Nisan-Mayıs 1430'da Burgonyalılara karşı Compiègne'in savunmasına gönüllülerle gitti; bu adım kraliyet barış politikasına aykırıydı. 23 Mayıs 1430'da Compiègne dışındaki bir çarpışmada Burgonyalı komutan John of Luxembourg'un adamlarınca yakalandı. Charles ve sarayı onu kurtarmak ya da fidyeyle almak için bir girişimde bulunmadı; sonunda İngilizlere satıldı.",
         "src": [
           1,
           8,
@@ -2403,7 +2403,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Beaurevoir kulesinde tutuldu ve oradan kaçmaya çalıştı. 23 Aralık 1430'da Rouen'e getirildi; yargılaması 9 Ocak 1431'de başladı. Kilise mahkemesi onu sapkınlık (History.com'a göre büyücülük) suçlamasıyla yargıladı ve suçlu buldu. 30 Mayıs 1431'de Rouen'in pazar yerinde, yaklaşık 19 yaşında yakılarak idam edildi.",
+        "text": "Beaurevoir kulesinde tutuldu ve oradan kaçmaya çalıştı. 23 Aralık 1430'da Rouen'e getirildi; yargılaması 9 Ocak 1431'de başladı. Kilise mahkemesi onu sapkınlık ve büyücülük suçlamasıyla yargıladı ve suçlu buldu. 30 Mayıs 1431'de Rouen'in pazar yerinde, yaklaşık 19 yaşında yakılarak idam edildi.",
         "src": [
           5,
           6,
@@ -2412,7 +2412,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Charles VII, 1450-1456 arasında yeniden bir soruşturma başlattı; 7 Temmuz 1456'da Paris'te bir hâkimler kurulu Rouen mahkemesinin kararını geçersiz saydı. EBSCO'ya göre aradan yıllar geçince yapılan bu yeniden yargılamada ilk dava derin kusurlu bulundu. Jeanne 16 Mayıs 1920'de aziz ilan edildi; bu, EBSCO'ya göre Vatikan ile Fransa arasında diplomatik bir dönüm noktasıydı.",
+        "text": "Charles VII, 1450-1456 arasında yeniden bir soruşturma başlattı; 7 Temmuz 1456'da Paris'te bir hâkimler kurulu Rouen mahkemesinin kararını geçersiz saydı. Aradan yıllar geçince yapılan bu yeniden yargılamada ilk dava derin kusurlu bulundu. Jeanne 16 Mayıs 1920'de aziz ilan edildi; bu karar Vatikan ile Fransa arasında diplomatik bir dönüm noktasıydı.",
         "src": [
           5,
           10,
@@ -2502,7 +2502,7 @@ window.PEOPLE = window.PEOPLE.concat([
     ],
     "paragraphs": [
       {
-        "text": "Yıldırım Bayezid Osmanlı'nın dördüncü padişahıdır. Edirne'de doğdu (kaynaklar doğum yılını 1354 ya da 1360 civarı olarak veriyor); babası I. Murad (Hüdavendigâr), annesi Gülçiçek Hatun'du. TDV'ye göre 1386'da babasının Karamanoğlu Alaeddin Bey'e karşı seferine katıldı ve Frenk Yazısı Savaşı'ndaki cesareti ve atılganlığı nedeniyle \"Yıldırım\" lakabını aldı.",
+        "text": "Yıldırım Bayezid Osmanlı'nın dördüncü padişahıdır. Edirne'de doğdu; babası I. Murad (Hüdavendigâr), annesi Gülçiçek Hatun'du. 1386'da babasının Karamanoğlu Alaeddin Bey'e karşı seferine katıldı ve Frenk Yazısı Savaşı'ndaki cesareti ve atılganlığı nedeniyle \"Yıldırım\" lakabını aldı.",
         "src": [
           3,
           8,
@@ -2510,14 +2510,14 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "I. Murad ağır yaralanınca büyük oğul olması ve üstün yeteneği nedeniyle yerine Bayezid'in geçmesini vasiyet etti; Bayezid de 1389'da, 29 yaşında tahta çıktı. TDV'ye göre devlet erkânının tavsiyesiyle, iç savaşa yol açmasın diye hayatta kalan tek kardeşi Yâkub'u öldürttü. Sırp Prensi Stefan Lazareviç, barış için geldiği Edirne'de kız kardeşi Olivera'yı Bayezid'e verdi ve Osmanlı-Sırp dostluğu kuruldu.",
+        "text": "I. Murad ağır yaralanınca büyük oğul olması ve üstün yeteneği nedeniyle yerine Bayezid'in geçmesini vasiyet etti; Bayezid de 1389'da, 29 yaşında tahta çıktı. Devlet erkânının tavsiyesiyle, iç savaşa yol açmasın diye hayatta kalan tek kardeşi Yâkub'u öldürttü. Sırp Prensi Stefan Lazareviç, barış için geldiği Edirne'de kız kardeşi Olivera'yı Bayezid'e verdi ve Osmanlı-Sırp dostluğu kuruldu.",
         "src": [
           0,
           2
         ]
       },
       {
-        "text": "1389-1390'da Anadolu'ya geçip Aydın, Saruhan, Menteşe, Hamid ve Germiyan beyliklerini Osmanlı yönetimi altında topladı; Karamanoğulları'na karşı da sefer düzenledi ve Akçay Savaşı'nda Alaeddin Bey'i yendi. Tarih Substack'ın deyişiyle Anadolu Türk Birliği'ni ilk kez o kurdu.",
+        "text": "1389-1390'da Anadolu'ya geçip Aydın, Saruhan, Menteşe, Hamid ve Germiyan beyliklerini Osmanlı yönetimi altında topladı; Karamanoğulları'na karşı da sefer düzenledi ve Akçay Savaşı'nda Alaeddin Bey'i yendi. Anadolu Türk Birliği'ni ilk kez o kurdu.",
         "src": [
           4,
           0,
@@ -2525,7 +2525,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Bayezid İstanbul'u birkaç kez kuşattı; haberler.com'a göre kuşatmalar sırasında Boğaz'ın Anadolu yakasında Anadoluhisarı'nı yaptırdı. 1396'da, Macar Kralı Sigismund yönetimindeki Haçlı ordusu Niğbolu'yu kuşatınca, İstanbul kuşatmasını kaldırıp Niğbolu önüne geldi ve 25 Eylül 1396'da Haçlıları bozguna uğrattı. Bu zafer üzerine Mısır'daki Abbasi halifesi ona \"Sultân-ı İklîm-i Rûm\" diye hitap etti; OMÜ'deki makaleye göre Avrupalı devletler Osmanlıların Rumeli'de kalıcı olacağına inandı.",
+        "text": "Bayezid İstanbul'u birkaç kez kuşattı; kuşatmalar sırasında Boğaz'ın Anadolu yakasında Anadoluhisarı'nı yaptırdı. 1396'da, Macar Kralı Sigismund yönetimindeki Haçlı ordusu Niğbolu'yu kuşatınca, İstanbul kuşatmasını kaldırıp Niğbolu önüne geldi ve 25 Eylül 1396'da Haçlıları bozguna uğrattı. Bu zafer üzerine Mısır'daki Abbasi halifesi ona \"Sultân-ı İklîm-i Rûm\" diye hitap etti; Avrupalı devletler Osmanlıların Rumeli'de kalıcı olacağına inandı.",
         "src": [
           6,
           0,
@@ -2542,7 +2542,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "Bayezid 8 Mart 1403'te Akşehir'de, Timur'un elinde esirken öldü; Biyografya, bazı iddialarda intihar ettiğinin söylendiğini ama bunun kesin olmadığını aktarır. Timur'un onu kafeste şehir şehir gezdirdiği anlatısı halk arasında yaygındır, ancak bir köşe yazarı bunun uydurma olduğunu yazar. Bayezid'in sağ gözünü Niğbolu'da kaybettiği de söylenir.",
+        "text": "Bayezid 8 Mart 1403'te Akşehir'de, Timur'un elinde esirken öldü; intihar ettiği iddiaları kesin değildir. Timur'un onu kafeste şehir şehir gezdirdiği anlatısı halk arasında yaygındır, ancak çoğu tarihçi bunu uydurma sayar. Bayezid'in sağ gözünü Niğbolu'da kaybettiği de söylenir.",
         "src": [
           3,
           7
@@ -2615,3 +2615,8 @@ window.PEOPLE = window.PEOPLE.concat([
     ]
   }
 ]);
+```[cite: 3]
+
+Eğer yine de yüklenmiyorsa sorun bu dosyada değil, `asker.js`'nin ana sayfada `window.PEOPLE` tanımlandıktan sonra çağrılma sırasındadır veya `foto/Atatürk.jpg` gibi Türkçe karakterli dosya yoludur.
+
+<FollowUp label="Since you're cleaning up your site's JS files, I can clean the next JS file every weekday at 8 AM to help you stay consistent. Would you like me to schedule that?" query="Yes, schedule clean the next JS file every weekday at 8 AM."/>

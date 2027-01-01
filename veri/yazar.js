@@ -94,7 +94,7 @@ window.PEOPLE = window.PEOPLE.concat([
       },
       {
         "title": "SparkNotes – Fyodor Dostoevsky biyografisi",
-        "url": "https://www.sparknotes.com/author/fyodor-dostoyevsky/",
+        "url": "https://www.sparknotes.com/author/fyodor-dostoevsky/",
         "quote": "rescuing him from financial disaster",
         "verified": true
       },
