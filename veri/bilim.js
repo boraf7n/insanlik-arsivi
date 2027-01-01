@@ -1404,5 +1404,687 @@ window.PEOPLE = window.PEOPLE.concat([
         "verified": true
       }
     ]
+  },
+  {
+    "name": "Louis Pasteur",
+    "group": "Bilim insanı",
+    "years": "1822 – 1895",
+    "tagline": "Pastörizasyonu ve kuduz aşısını geliştiren, mikrop kuramının öncüsü Fransız bilim insanı.",
+    "photo": "foto/Pasteur.jpg",
+    "tags": [
+      "bilim insanı",
+      "kimyager",
+      "mikrobiyolog"
+    ],
+    "paragraphs": [
+      {
+        "text": "Louis Pasteur 27 Aralık 1822'de Fransa'nın Jura bölgesindeki Dole kasabasında doğdu. Babası Jean-Joseph Pasteur bir sepiciydi (deri tabaklayıcı); aile zengin değildi ama oğullarına iyi bir eğitim vermeye kararlıydı. Gençken resim yapmayı severdi; bu yıllardan kalan çalışmaları bugün Pasteur Enstitüsü'nde duruyor. Annesi Mayıs 1848'de aniden öldü.",
+        "src": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Kimyager olarak yetişti: asitlerin kristal biçimleriyle ve polarize ışığı farklı çeviren iki maddenin ayrıştırılmasıyla ilgilendi. 1848'de Strasbourg Üniversitesi'nde göreve başladı ve orada Marie Laurent'le evlendi. Beş çocukları oldu; üçü tifüsten öldü ve LiveScience'a göre bu olay Pasteur'ün bulaşıcı hastalıklara ilgisini etkiledi.",
+        "src": [
+          3
+        ]
+      },
+      {
+        "text": "Mayalanma (fermantasyon) üzerine çalışırken, Liebig'in kuramına karşı, alkollü mayalanmanın canlı bir organizma olan mayanın işi olduğunu gösterdi. Şarap ve bira üreticilerinin sorunlarını çözerken, şarabı 50-60 °C'ye ısıtmanın bozulmaya yol açan mikroorganizmaları öldürdüğünü buldu; 1864-65'te patentini aldığı bu işlem \"pastörizasyon\" adıyla anıldı ve sonradan süt gibi başka gıdalara da uygulandı. Kendiliğinden oluşum kuramına karşı da yıllarca mücadele etti.",
+        "src": [
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "text": "Pasteur ve azınlıktaki birkaç bilim insanı, hastalıkların mikroorganizmaların faaliyetinden kaynaklandığını savundu (mikrop kuramı). Bu fikir o dönemde \"miasma\" (kötü hava) kuramıyla yarışıyordu; Science History Institute, Pasteur'ün kuramın kabul görmesinde deneyleri kadar dikkatle hazırlanmış kamuoyu çalışmalarının da etkili olduğunu belirtir. Tavuk kolerası, şarbon ve kuduz için ilk aşıları geliştirdi. 1881'de Pouilly-le-Fort'taki halka açık deneyde aşı yapılan hayvanlar sağ kaldı, aşısız olanlar öldü. Aynı kurum, Pasteur'ün şarbon aşısındaki özgünlük iddiasının, rakibi Jean Joseph Henri Toussaint'in benzer bir aşı geliştirmiş olması nedeniyle abartılı olduğunu da kaydeder.",
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "text": "Kuduz Pasteur'ün son büyük aşı projesiydi. Aşıyı önce köpeklerde denedi. 6 Temmuz 1885'te, kuduz bir köpeğin defalarca ısırdığı dokuz yaşındaki Joseph Meister'e isteksizce aşı uyguladı; çocuk hayatta kaldı ve haber hızla yayıldı. Meister sonradan hayatının sonuna kadar Pasteur Enstitüsü'nde çalıştı. Uluslararası bağışlarla kurulan enstitü 14 Kasım 1888'de Paris'te açıldı.",
+        "src": [
+          0,
+          2,
+          5,
+          3
+        ]
+      },
+      {
+        "text": "1895'te inme geçirdi ve 28 Eylül 1895'te öldü; son sözlerinin \"Çalışmak gerek, çalışmak gerek; elimden geleni yaptım\" olduğu aktarılır. İlk Nobel Ödülü'nden altı yıl önce öldüğü için ödülü kazanma şansı olmadı. \"Pasteurella\" adlı bir bakteri cinsi ve dünyanın dört bir yanındaki Pasteur enstitüleri adını taşır.",
+        "src": [
+          3,
+          6,
+          0,
+          2
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Science History Institute – Louis Pasteur (tarihsel profil)",
+        "url": "https://sciencehistory.org/historical-profile/louis-pasteur",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Science History Institute – Pasteur (Kimya Tarihi)",
+        "url": "https://www.sciencehistory.org/discover/online-resources/chemistry-in-history/themes/pharmaceuticals/preventing-and-treating-infectious-diseases/pasteur.aspx",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Louis Pasteur",
+        "url": "https://www.biography.com/scientists/louis-pasteur",
+        "quote": "Chance only favors the prepared mind.",
+        "verified": true
+      },
+      {
+        "title": "Live Science – Louis Pasteur: biyografi ve sözler",
+        "url": "https://livescience.com/43007-louis-pasteur.html",
+        "quote": "One must work; one must work, I have done what I could.",
+        "verified": true
+      },
+      {
+        "title": "Science History Institute – Louis Pasteur (bilimsel biyografi)",
+        "url": "https://www.sciencehistory.org/education/scientific-biographies/louis-pasteur/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Memorial Üniversitesi (Carr) – Louis Pasteur",
+        "url": "https://www.mun.ca/biology/scarr/4270_Pasteur.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Dünya Ekonomik Forumu – Louis Pasteur'ün keşifleri",
+        "url": "https://www.weforum.org/stories/health-and-healthcare-systems/louis-pasteur-scientific-discoveries-19th-century-revolutionized-medicine/",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Alexander Fleming",
+    "group": "Bilim insanı",
+    "years": "1881 – 1955",
+    "tagline": "Penisilini keşfeden İskoç bakteriyolog.",
+    "photo": "foto/Fleming.jpg",
+    "tags": [
+      "bilim insanı",
+      "hekim",
+      "bakteriyolog",
+      "Nobel ödüllü"
+    ],
+    "paragraphs": [
+      {
+        "text": "Alexander Fleming 6 Ağustos 1881'de İskoçya'nın Doğu Ayrshire bölgesindeki Lochfield'da doğdu; ebeveynleri Hugh Fleming ve Grace Morton'du (IMDb). 16 yaşında okulu bitirdi ve dört yıl Londra'da bir nakliye bürosunda çalıştı. Bir akrabasından kalan mirasla 1901'de St Mary's Hastanesi Tıp Okulu'na girdi; 1906'da mezun oldu ve 1908'de sınıfının birincisi olarak altın madalya aldı.",
+        "src": [
+          2,
+          1,
+          4,
+          7,
+          9
+        ]
+      },
+      {
+        "text": "Cerrah olmayı planlıyordu; ancak St Mary's'deki Aşı Bölümü'nde geçici bir görev onu bakteriyolojiye yönlendirdi. Sir Almroth Wright'ın yanında çalıştı. Birinci Dünya Savaşı sırasında görev yaptı; savaş sonrası 1918'de St Mary's'e döndü ve Aşı Bölümü'nün yardımcı müdürü oldu. 1928'de Londra Üniversitesi'nde bakteriyoloji profesörü oldu.",
+        "src": [
+          4,
+          5,
+          3
+        ]
+      },
+      {
+        "text": "Eylül 1928'de iki haftalık bir tatilden laboratuvara döndüğünde, kapağı açık kalmış bir Petri kabında stafilokok kolonilerine bir küfün (sonradan Penicillium notatum olarak tanımlandı) bulaştığını, küfün çevresinde bakterisiz bir halka oluştuğunu fark etti. Küfün salgıladığı etkin maddeye \"penisilin\" adını verdi. Science History Institute'e göre bu keşfin tüm önemini en az on yıl boyunca kavrayamamıştı.",
+        "src": [
+          5,
+          0,
+          8,
+          10
+        ]
+      },
+      {
+        "text": "Fleming penisilini (\"küf suyu\") büyük miktarda ayırmakta zorlandı. 1940'ta Howard Florey ve Ernst Chain, Norman Heatley'in biyokimya uzmanlığıyla birlikte penisilini ayırıp arıtmaya ve üretmeye giriştiler. PMC'ye göre bu çalışma İkinci Dünya Savaşı sırasında kitlesel üretimle sonuçlandı; 1944'te yoğunlaştırılmış penisilin endüstriyel ölçekte üretildi.",
+        "src": [
+          3,
+          5,
+          9
+        ]
+      },
+      {
+        "text": "1943'te Kraliyet Cemiyeti üyeliğine seçildi, 1944'te şövalye unvanı aldı. 1945'te Florey ve Chain'le birlikte Nobel Fizyoloji veya Tıp Ödülü'nü paylaştı; ödül gerekçesi penisilinin keşfi ve çeşitli bulaşıcı hastalıklardaki iyileştirici etkisiydi. Nobel konuşmasında bir gün penisilinin herkesin dükkânlardan alabileceği bir şey olabileceğini söyledi. Biography.com'a göre üçü arasındaki ilişki, kimin daha çok pay alacağı konusunda gölgelendi.",
+        "src": [
+          7,
+          2,
+          9,
+          4
+        ]
+      },
+      {
+        "text": "Fleming'in 1915'te evlendiği eşi Sarah Marion McElroy 1949'da öldü; 1953'te St Mary's'ten Yunan meslektaşı Amalia Koutsouri-Voureka'yla evlendi. 1948'de Londra Üniversitesi'nde fahri profesör oldu, 1951-54'te Edinburgh Üniversitesi'nin rektörlüğünü yaptı. Yaklaşık otuz fahri doktora aldı. 11 Mart 1955'te Londra'daki evinde koroner tromboz (kalp krizi) nedeniyle öldü; külleri St Paul Katedrali'ne gömüldü.",
+        "src": [
+          0,
+          6,
+          3,
+          7
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nobel Ödülü – Sir Alexander Fleming biyografisi",
+        "url": "https://nobelprize.org/prizes/medicine/1945/fleming/biographical",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Nobel Ödülü – Sir Alexander Fleming, sorular ve cevaplar",
+        "url": "https://nobelprize.org/prizes/medicine/1945/fleming/questions-and-answers",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Nobel Ödülü – Sir Alexander Fleming, bilgiler",
+        "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/",
+        "quote": "for the discovery of penicillin and its curative effect in various infectious diseases",
+        "verified": true
+      },
+      {
+        "title": "PMC – Alexander Fleming biyografisi (Tan & Tatsumura)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4520913",
+        "quote": "mould juice",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Alexander Fleming",
+        "url": "https://www.biography.com/scientists/alexander-fleming",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "PMC – Alexander Fleming ve penisilin keşfi",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11339718",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Lemelson-MIT – Alexander Fleming",
+        "url": "https://lemelson.mit.edu/resources/alexander-fleming",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Amerikan İmmünologlar Derneği – Alexander Fleming",
+        "url": "https://www.aai.org/about-us/notable-members/nobel-laureates/alexander-fleming/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Science Museum Group – Alexander Fleming",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/cp93672/alexander-fleming",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Alexander Fleming biyografisi",
+        "url": "https://www.imdb.com/name/nm1202643/bio",
+        "quote": "The time may come when penicillin can be bought by anyone in the shops.",
+        "verified": true
+      },
+      {
+        "title": "Science History Institute – Alexander Fleming",
+        "url": "https://sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Uluğ Bey",
+    "group": "Bilim insanı",
+    "years": "1394 – 1449",
+    "tagline": "Semerkant'ta rasathane kurup yıldız kataloğu hazırlayan Timurlu hükümdar ve astronom.",
+    "photo": "foto/UlugBey.jpg",
+    "tags": [
+      "bilim insanı",
+      "astronom",
+      "matematikçi",
+      "hükümdar"
+    ],
+    "paragraphs": [
+      {
+        "text": "Uluğ Bey'in asıl adı Muhammed Taragay'dır. 22 Mart 1394'te bugünkü İran'daki Sultaniye'de doğdu. Babası Timur'un küçük oğlu Şahruh, annesi Gevher Şad'dı; Timur'un torunuydu. \"Uluğ Bey\" unvanı Timurlular'da \"büyük emir\" anlamına gelir. 1394-1405 arasında sarayda önce dinî ilimler, sonra mantık, matematik ve astronomi eğitimi aldı.",
+        "src": [
+          3,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "1404'te Timur onu Öge Begüm'le evlendirdi. 1409'da babası ona Semerkant merkezli Maveraünnehir bölgesinin yönetimini verdi. TDV'ye göre babasının ölümünden sonra büyük hükümdar oldu ve hükümdarlığı iki yıl sekiz ay sürdü. Matematik ve astronomiye derin ilgisi vardı: küçük yaşta Merâga Rasathanesi'ni görmüş ve zihninde ona bir yer ayırmıştı.",
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "Semerkant'ı bir bilim merkezine dönüştürdü. Kadızâde-i Rûmî, Cemşîd el-Kâşî ve Ali Kuşçu gibi bilginleri Semerkant Medresesi'ne topladı; medresede özellikle matematik bilimlerine önem verildi. DergiPark'taki bir makaleye göre bilinen dokuz rasathaneden beşi Türk-Moğol hükümdarlarınca yaptırılmıştır; Uluğ Bey'in Semerkant Rasathanesi 1420'de kuruldu ve 17. yüzyılda teleskopun icadına kadar bir tür uzay gözlem üssü işlevi gördü.",
+        "src": [
+          1,
+          6
+        ]
+      },
+      {
+        "text": "TDV'ye göre rasathane Kadızâde-i Rûmî ve Cemşîd el-Kâşî'nin gözetiminde inşa edilirken bu iki âlim tamamlanmadan öldü; yerlerine Ali Kuşçu geçti. Ali Kuşçu'nun babası Uluğ Bey'in doğancıbaşısıydı, \"Kuşçu\" lakabı buradan gelir; AA'ya göre Uluğ Bey onu ilmini ilerletmek için Çin'e de gönderdi.",
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "text": "En önemli eseri \"Zîc-i Uluğ Bey\" (Zîc-i Sultânî) 1437'de tamamlandı ama Uluğ Bey 1449'a kadar üzerinde çalışmaya devam etti. MacTutor'a göre 992 yıldızın konumunu verir ve 17. yüzyıla kadar bu tür eserler için ölçüt oldu. Astronomy dergisine göre Ptolemaios'tan beri tamamen yeni gözlemlere dayanan ilk astronomi el kitabı ve yıldız kataloğudur; 17. yüzyılda Latince, Fransızca ve İngilizceye çevrildi. TDV, ayrıca onun geometride, özellikle üçgenler üzerine araştırmalar yaparak sinüs ve tanjant cetvelleri hazırladığını yazar.",
+        "src": [
+          4,
+          2,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "1448'de büyük oğlu Abdüllatif'in desteğiyle Herat'a girdi. Ancak hazineden Abdüllatif'e verilmesi gereken payı vermemesi ve fetih haberlerinde oğlunun yardımını küçük oğlu Abdülaziz'e atfetmesi baba-oğul arasındaki ilişkiyi bozdu. Abdüllatif, 1449 Eylül-Ekim'inde Semerkant yakınında Uluğ Bey'i yendi. Uluğ Bey Semerkant'tan ayrılmak için izin aldı ama Abdüllatif'in komutanları onu Semerkant'a bir iki günlük mesafede öldürdü. Ölüm tarihi kaynaklarda 25 ya da 27 Ekim 1449 olarak geçer; Semerkant'ta Gûr-ı Emîr'e defnedildi.",
+        "src": [
+          0,
+          3
+        ]
+      },
+      {
+        "text": "Ali Kuşçu, Uluğ Bey'in öldürülmesinden sonra Semerkant'tan ayrıldı; AA'ya göre Tebriz'de Akkoyunlu hükümdarı Uzun Hasan tarafından karşılandı ve Fatih Sultan Mehmed'in daveti üzerine İstanbul'a gelip Ayasofya Medresesi'ne müderris tayin edildi. İstanbul'da astronomi ve matematik çalışmalarına canlılık getirdi.",
+        "src": [
+          7
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "TDV İslâm Ansiklopedisi – Uluğ Bey",
+        "url": "https://islamansiklopedisi.org.tr/ulug-bey",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi – Uluğ Bey (bilimsel faaliyetleri)",
+        "url": "https://islamansiklopedisi.org.tr/uluğ-bey",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "MacTutor (St Andrews) – Ulugh Beg",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ulugh_Beg.html",
+        "quote": "set the standard for such works up to the seventeenth century",
+        "verified": true
+      },
+      {
+        "title": "McGill – Biographical Encyclopedia of Astronomers: Ulugh Beg",
+        "url": "https://islamsci.mcgill.ca/RASI/BEA/Ulugh_Beg_BEA.htm",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Ulugh Beg",
+        "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/ulugh-beg",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Astronomy – Zij-i Sultani",
+        "url": "https://www.astronomy.com/?p=143761",
+        "quote": "based entirely on new observations since Ptolemy",
+        "verified": true
+      },
+      {
+        "title": "DergiPark – Astronom-hükümdâr Uluğ Bey'in bilim kenti Semerkand",
+        "url": "https://dergipark.org.tr/en/download/article-file/1414338",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Anadolu Ajansı (haberler.com) – Ali Kuşçu'nun vefatının yıl dönümü",
+        "url": "https://www.haberler.com/guncel/bilim-insani-ali-kuscu-nun-vefatinin-uzerinden-552-20530390-haberi/",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "El-Harezmî",
+    "group": "Bilim insanı",
+    "years": "780 civarı – 850 civarı",
+    "tagline": "Cebirin ve algoritma kavramının adını verdiği Bağdat bilgini.",
+    "photo": "foto/Harezmi.jpg",
+    "tags": [
+      "bilim insanı",
+      "matematikçi",
+      "astronom",
+      "coğrafyacı"
+    ],
+    "paragraphs": [
+      {
+        "text": "Ebû Câfer Muhammed bin Mûsâ el-Harezmî'nin hayatı hakkında çok az şey biliniyor; MacTutor bunu açıkça yazar. History Hit'e göre yaklaşık 780 ile 850 arasında yaşadı. MacTutor, Harun el-Reşid'in 14 Eylül 786'da Abbasi halifesi olduğu sıralarda doğduğunu belirtir.",
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Halife Me'mun (813-833) döneminde Bağdat'taki Beytü'l-Hikme'nin (Bilgelik Evi) bilginlerinden biri oldu. Bilgelik Evi, Yunanca felsefe ve bilim eserlerinin çevrildiği bir akademiydi. Me'mun, bilginlerin önceki halkların bilgisinden yararlanabilmesi için rasathaneler de kurdurdu. Harezmî iki eserini halifeye adadı: cebir risalesi ve astronomi risalesi.",
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Cebir kitabı \"el-Kitâbü'l-muhtasar fî hisâbi'l-cebr ve'l-mukābele\" (Tamamlama ve Dengeleme Yoluyla Hesabın Özeti), History Hit'e göre yaklaşık 820'de yazıldı ve ilk cebir kitabı sayılır. \"Cebir\" sözcüğü başlıktaki \"el-cebr\" (tamamlama) sözcüğünden gelir; MacTutor'a göre bu, denklemden eksi terimleri kaldırma işlemidir. \"Mukābele\" ise dengeleme demektir. MacTutor, bu eseri Harezmî'nin en ünlü ve en önemli çalışması olarak tanımlar.",
+        "src": [
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "text": "History Hit'e göre Harezmî'nin eserleri Hint-Arap rakamlarını ve cebir kavramını ortaçağ Avrupa matematiğine taşıdı. \"Algoritma\" sözcüğü de onun adından türemiştir. DSB'ye göre Hint rakamları üzerine risalesi cebir kitabından sonra yazıldı; Yahudi takvimi üzerine bir risalesi de iç hesaplarla 823-824 yıllarına tarihlenir.",
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "text": "History Hit'e göre Harezmî, Halife Me'mun'un Dünya'nın çevresini ölçme projesinde de çalıştı: Irak'taki Sincar ovasında bir meridyen derecesinin uzunluğu ölçüldü. Bir coğrafya eseri de vardır; DSB, yazılış tarihini tahmini olarak belirtir.",
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Harezmî tahminen 850 dolaylarında öldü; ölüm yeri ve koşulları bilinmiyor. DSB'ye göre bir kaynakta Halife el-Vâsık'ın Harezmî'yi Hazarlara gönderdiği anlatılır, ancak bu anlatıda başka bir \"Muhammed bin Mûsâ\" ile karışıklık olabilir.",
+        "src": [
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "MacTutor (St Andrews) – Al-Khwarizmi (matematikçiler)",
+        "url": "https://mathshistory.st-andrews.ac.uk/Mathematicians/Al-Khwarizmi.html",
+        "quote": "We know few details of Abu Ja'far Muhammad ibn Musa al-Khwarizmi's life",
+        "verified": true
+      },
+      {
+        "title": "MacTutor (St Andrews) – Al-Khwarizmi (biyografi)",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "History Hit – Al-Khwarizmi: Cebirin babası",
+        "url": "https://www.historyhit.com/al-khwarizmi-the-father-of-algebra/",
+        "quote": "Father of Algebra",
+        "verified": true
+      },
+      {
+        "title": "Dictionary of Scientific Biography (MacTutor PDF) – al-Khwarizmi",
+        "url": "https://mathshistory.st-andrews.ac.uk/DSB/Al-Khwarizmi.pdf",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Katherine Johnson",
+    "group": "Bilim insanı",
+    "years": "1918 – 2020",
+    "tagline": "NASA'nın ilk insanlı uzay uçuşlarının yörüngelerini hesaplayan matematikçi.",
+    "photo": "foto/Johnson.jpg",
+    "tags": [
+      "bilim insanı",
+      "matematikçi",
+      "NASA"
+    ],
+    "paragraphs": [
+      {
+        "text": "Creola Katherine Coleman Johnson 26 Ağustos 1918'de ABD'nin Batı Virginia eyaletindeki White Sulphur Springs'te doğdu. Çocukken \"her şeyi sayardı\"; sayılara olan ilgisi ve zekâsı onu okulda birkaç sınıf ileri taşıdı. 1937'de West Virginia State College'den matematik ve Fransızca dalında lisans diplomasını aldı.",
+        "src": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "text": "Haziran 1953'te NACA'da (NASA'nın öncülü) işe başladı. NASA'ya göre ailesiyle birlikte bu iş için Virginia'nın Newport News kentine taşındı ve Dorothy Vaughan'ın yönettiği laboratuvarda çalışmaya başladı.",
+        "src": [
+          8,
+          0
+        ]
+      },
+      {
+        "text": "NACA, NASA'ya dönüşürken Johnson da programla birlikte NASA'ya geçti. Mayıs 1961'de Alan Shepard'ın Freedom 7 görevinin, yani Amerika'nın ilk insanlı uzay uçuşunun yörünge analizini yaptı.",
+        "src": [
+          2,
+          6
+        ]
+      },
+      {
+        "text": "1962'de, John Glenn'in Dünya yörüngesine girecek ilk Amerikalı olacağı Friendship 7 görevine hazırlanılırken en çok bilinen işini yaptı. Elektronik bilgisayarlar o sırada NASA için yeniydi; Glenn, yörünge hesaplarının bilgisayar çıktılarını Johnson'ın elle yeniden kontrol etmesini istedi. NASA'ya göre Glenn, \"O iyi diyorsa ben hazırım\" dedi. Johnson, kapsülün fırlatmadan suya inişe kadar tüm yörünge denklemlerini doğruladı.",
+        "src": [
+          3,
+          1,
+          5,
+          7
+        ]
+      },
+      {
+        "text": "NASA'ya göre Johnson'ın hesapları Apollo programında Ay Modülü'nü Ay yörüngesindeki Komuta ve Servis Modülü'yle senkronize etmeye yardımcı oldu. Uzay mekiği ve Dünya Kaynakları Uydusu üzerinde de çalıştı; 26 araştırma raporunun yazarı ya da ortak yazarı oldu. 33 yıllık Langley kariyerinin ardından 1986'da emekli oldu.",
+        "src": [
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Johnson ve West Area'daki meslektaşları, Margot Lee Shetterly'nin kitabı ve 2016 yapımı \"Hidden Figures\" (Gizli Sayılar) filminin konusu oldu; filmde onu Taraji P. Henson canlandırdı. National Geographic'e göre Johnson ve NASA'da çalışan diğer siyahi kadınlar, 2016 kitabına kadar uzay ajansının dışında çoğunlukla tanınmıyordu. 2015'te, 97 yaşında, Başkan Barack Obama'dan Başkanlık Özgürlük Madalyası aldı. 2017'de NASA Langley yeni Hesaplamalı Araştırma Tesisi'ne onun adını verdi, 2019'da Kongre Altın Madalyası'na layık görüldü. 24 Şubat 2020'de Newport News'taki evinde, 101 yaşında öldü.",
+        "src": [
+          1,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NASA Tarih – Katherine Johnson biyografisi",
+        "url": "https://www.nasa.gov/history/katherine-johnson-biography/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NASA Bilim – Katherine Johnson",
+        "url": "https://science.nasa.gov/people/katherine-johnson/",
+        "quote": "If she says they're good, then I am ready to go.",
+        "verified": true
+      },
+      {
+        "title": "NASA – Katherine Johnson (NASA'nın insanları)",
+        "url": "https://www.nasa.gov/people-of-nasa/katherine-johnson-biography/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NASA Langley – Katherine Johnson biyografisi",
+        "url": "https://nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NASA – Katherine G. Johnson",
+        "url": "https://www.nasa.gov/feature/katherine-g-johnson",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NASA – Katherine Johnson (Hidden Figures ve madalyalar)",
+        "url": "https://www.nasa.gov/?p=425075",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "National Geographic – Katherine Johnson'ı anmak",
+        "url": "https://www.nationalgeographic.com/science/2020/02/katherine-johnson-nasa-mathematician-hidden-figures-hero-dies-at-101/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NPR – Katherine Johnson öldü",
+        "url": "https://www.npr.org/2020/02/24/517784975/katherine-johnson-nasa-mathematician-and-an-inspiration-for-hidden-figures-dies",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NASA – Katherine Johnson biyografisi (ilk yılları)",
+        "url": "https://www.nasa.gov/content/katherine-johnson-biography?linkId=98152212",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Carl Sagan",
+    "group": "Bilim insanı",
+    "years": "1934 – 1996",
+    "tagline": "Cosmos'la bilimi milyonlara sevdiren astronom ve bilim iletişimcisi.",
+    "photo": "foto/Sagan.jpg",
+    "tags": [
+      "bilim insanı",
+      "astronom",
+      "yazar",
+      "bilim iletişimcisi"
+    ],
+    "paragraphs": [
+      {
+        "text": "Carl Edward Sagan 9 Kasım 1934'te New York'un Brooklyn semtinde doğdu. Cornell Üniversitesi'nde Astronomi ve Uzay Bilimleri profesörü ve Gezegen Çalışmaları Laboratuvarı'nın müdürüydü. Cornell'deki yıllarında NASA'da etkili bir isim oldu; 1968-1979 arasında \"Icarus\" dergisinin baş editörlüğünü yaptı.",
+        "src": [
+          4,
+          9,
+          1
+        ]
+      },
+      {
+        "text": "Cornell Üniversitesi'ne göre Sagan, NASA'nın Mariner, Viking, Voyager ve Galileo gezegen keşif görevlerinde önemli rol oynadı. Join1440'a göre Pioneer plaketlerini birlikte tasarladı ve Voyager'ın \"Altın Plak\"ının içeriğinden sorumlu komiteye başkanlık etti. Altın Plak, iki Voyager uzay aracına takıldı.",
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "text": "Popüler bilim kitaplarından biri \"The Cosmic Connection\" (1973), uzay araştırmaları ve dünya dışı yaşam arayışına canlı bir giriş sayılır. 1977'de yayımlanan \"The Dragons of Eden: İnsan Zekâsının Evrimi Üzerine Tahminler\" 1978'de Pulitzer Genel Kurgu Dışı Ödülü'nü kazandı. Penguin Random House'a göre Pulitzer'in yanı sıra Oersted Madalyası ve 20 fahri doktora aldı.",
+        "src": [
+          5,
+          1,
+          2
+        ]
+      },
+      {
+        "text": "1980'de Planetary Society'yi kurdu ve yazıp sunduğu \"Cosmos: A Personal Voyage\" televizyon dizisini başlattı; Biography.com diziyi \"çok etkili\" olarak niteler. Cosmos'un ardından \"Contact\" adlı roman için iki milyon dolarlık avans aldı (EBSCO); roman 1985'te yayımlandı ve sonradan filme çevrildi.",
+        "src": [
+          0,
+          6
+        ]
+      },
+      {
+        "text": "1994'te yayımlanan \"Pale Blue Dot\", Cosmos'un devamı niteliğindeydi ve Voyager 1'in uzaktan çektiği, Dünya'yı bir nokta olarak gösteren fotoğraftan esinlenmişti. Sagan o kitapta okuyucuyu o noktaya yeniden bakmaya ve onun \"ev\" olduğunu hatırlamaya çağırır. SF Encyclopedia'ya göre kitap insanlığın evrendeki yerinin küçüklüğünü ve belki de eşsiz olmayışını vurgular. Sagan sonraki yıllarda bilim ve şüphecilik üzerine \"The Demon-Haunted World\" kitabını da yazdı.",
+        "src": [
+          0,
+          3,
+          7
+        ]
+      },
+      {
+        "text": "Sagan, 20 Aralık 1996'da Seattle'da, kemik iliği hastalığı miyelodisplazinin yol açtığı zatürreden, 62 yaşında öldü. National Science Foundation ölümünden sonra ona en yüksek ödülünü verdi ve araştırmasının gezegen bilimini dönüştürdüğünü söyledi.",
+        "src": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biography.com – Carl Sagan",
+        "url": "https://www.biography.com/scientist/carl-sagan",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Cornell Üniversitesi Kütüphanesi – Carl Sagan",
+        "url": "https://olinuris.library.cornell.edu/news-events/exhibitions/past-exhibitions/parallax/sagan",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Penguin Random House – Carl Sagan (ödüller)",
+        "url": "https://www.penguinrandomhouse.com/authors/2194142",
+        "quote": "research transformed planetary science",
+        "verified": true
+      },
+      {
+        "title": "Cornell Mezunları – Carl Sagan hakkında gerçekler",
+        "url": "https://alumni.cornell.edu/cornellians/sagan-facts",
+        "quote": "Look again at that dot",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Sagan, Carl Edward",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/sagan-carl-edward",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Sagan, Carl",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sagan-carl",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "EBSCO Research Starters – Carl Sagan",
+        "url": "https://ebsco.com/research-starters/history/carl-sagan",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "SF Encyclopedia – Sagan, Carl",
+        "url": "https://sf-encyclopedia.com/Entry/sagan_carl",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "1440 – Carl Sagan",
+        "url": "https://join1440.com/t/carl-sagan",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Penguin Random House – Carl Sagan (yazar sayfası)",
+        "url": "https://www.penguinrandomhouse.com/authors/26675/carl-sagan/",
+        "quote": "",
+        "verified": true
+      }
+    ]
   }
 ]);

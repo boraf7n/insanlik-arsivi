@@ -569,7 +569,7 @@ window.PEOPLE = window.PEOPLE.concat([
         ]
       },
       {
-        "text": "1889'da yazdığı \"Zenginliğin İncili\" (The Gospel of Wealth) makalesinde, zenginlerin servetlerini ölmeden önce topluma yararlı biçimde dağıtmaya \"ahlaki bir yükümlülük\"leri olduğunu savundu. Bu görüş tartışmalıydı: bazıları Carnegie'nin yoksulluğa yol açan daha geniş toplumsal sorunları görmezden geldiğini söyledi.",
+        "text": "1889'da yazdığı \"Zenginliğin Evangelyumu\" (The Gospel of Wealth) makalesinde, zenginlerin servetlerini ölmeden önce topluma yararlı biçimde dağıtmaya \"ahlaki bir yükümlülük\"leri olduğunu savundu. Bu görüş tartışmalıydı: bazıları Carnegie'nin yoksulluğa yol açan daha geniş toplumsal sorunları görmezden geldiğini söyledi.",
         "src": [
           1,
           2,
@@ -1251,6 +1251,784 @@ window.PEOPLE = window.PEOPLE.concat([
       {
         "title": "web.de – Coco Chanel",
         "url": "https://web.de/magazine/wirtschaft/thema/coco-chanel",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Bill Gates",
+    "group": "İş insanı",
+    "years": "1955 –",
+    "tagline": "Microsoft'u kuran ve sonra servetini hayır işlerine yönelten yazılım girişimcisi.",
+    "photo": "foto/Gates.jpg",
+    "tags": [
+      "iş insanı",
+      "yazılım girişimcisi",
+      "hayırsever"
+    ],
+    "paragraphs": [
+      {
+        "text": "William Henry Gates III, 1955'te Seattle'da doğdu. Gates Notes'a göre 1967'de Lakeside Okulu'na girdi ve orada bilgisayarla tanıştı; Biography.com'a göre okulda kendisinden iki yaş büyük Paul Allen'la arkadaş oldu ve ikisi birlikte programlamaya başladı.",
+        "src": [
+          8,
+          3
+        ]
+      },
+      {
+        "text": "1973'te Harvard'a girdi; Interesting Engineering'e göre yurt odası, sonradan Microsoft'un CEO'su olacak Steve Ballmer'ın odasının birkaç kapı ötesindeydi. 1975'te Albuquerque'deki MITS firmasının Altair bilgisayarı için BASIC yazılımını Allen'la birlikte Harvard'ın bilgisayar laboratuvarında yazdı; Gates Harvard'ı bırakıp bu işe yöneldi.",
+        "src": [
+          9,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Temmuz 1975'te Gates ve Allen \"Micro-soft\" adıyla ortaklık kurdu (\"microcomputer\" ve \"software\" sözcüklerinin birleşimi); tireyi bir yıl içinde bıraktılar. İlk ofisleri New Mexico'nun Albuquerque kentindeydi; sonra şirket Seattle bölgesine taşındı.",
+        "src": [
+          2,
+          8,
+          1
+        ]
+      },
+      {
+        "text": "Biography.com'a göre Gates, IBM için bir işletim sistemi sağlama fırsatını kaçırmak istemedi: başka bir şirketin geliştirdiği sistemin lisansını alıp IBM PC için yeniden paketledi. CNN'e göre MS-DOS 1980'de geliştirildi. 1985'te Windows'u tanıttı; Gates Notes'a göre 1995'teki Windows 95 büyük bir başarı oldu ve vizyonu \"her masaüstünde ve her evde bir bilgisayar\"dı. 1987'de, 31 yaşında, ABD'nin en genç milyarderi oldu (CNN'e göre 1,25 milyar dolar).",
+        "src": [
+          4,
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "text": "CNN'e göre Gates 1995'ten 2007'ye kadar art arda 12 yıl Forbes'un dünyanın en zengin insanı listesinde birinciydi. 1977-1982 arasında Microsoft'un başkanıydı; 1981'den 2014'e kadar yönetim kurulu başkanlığını yaptı. Ocak 2000'de CEO'luğu Steve Ballmer'a bıraktı ve baş yazılım mimarı oldu.",
+        "src": [
+          6,
+          5,
+          1
+        ]
+      },
+      {
+        "text": "Haziran 2008'de Microsoft'taki günlük görevinden ayrılıp tam zamanlı olarak, 2000'de eşi Melinda ile kurduğu hayır kuruluşu Bill & Melinda Gates Vakfı'nda çalışmaya başladı. 2014'te Microsoft başkanlığından ayrıldı ve CEO Satya Nadella'nın teknoloji danışmanı oldu; 2020'de yönetim kurulundan da çekildi. 2010'da Warren Buffett'la birlikte milyarderleri servetlerinin en az yarısını bağışlamaya çağıran Giving Pledge'i başlattı. Temmuz 2022'de 20 milyar dolarını vakıf bağış fonuna aktardığını duyurdu.",
+        "src": [
+          0,
+          1,
+          5,
+          7
+        ]
+      },
+      {
+        "text": "Melinda French'i Microsoft'ta çalışırken tanımıştı. 3 Mayıs 2021'de çift, 27 yıllık evliliklerini sona erdirdiklerini açıkladı; KRDO'nun CNN kaynaklı özetine göre boşanma 2 Ağustos 2021'de kesinleşti.",
+        "src": [
+          4,
+          6
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Apple TV – Bill Gates (Avustralya)",
+        "url": "https://tv.apple.com/au/person/bill-gates/umc.cpc.4yyn673yf33h06i1aj5sfpfpp",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Apple TV – Bill Gates (Norveç)",
+        "url": "https://tv.apple.com/no/person/bill-gates/umc.cpc.4yyn673yf33h06i1aj5sfpfpp",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Bill Gates",
+        "url": "https://www.biography.com/business-leaders/bill-gates",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Bill Gates (hayatı)",
+        "url": "https://www.biography.com/people/bill-gates-9307520",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Bill Gates hakkında gerçekler",
+        "url": "https://www.biography.com/business-leaders/bill-gates-facts",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "CNN – Bill Gates hızlı bilgiler",
+        "url": "https://edition.cnn.com/us/bill-gates-fast-facts",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "KRDO (CNN) – Bill Gates hızlı bilgiler 3",
+        "url": "https://krdo.com/news/2023/10/13/bill-gates-fast-facts-3/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "KTVZ (CNN) – Bill Gates hızlı bilgiler 4",
+        "url": "https://ktvz.com/news/national-world/cnn-national/2024/10/09/bill-gates-fast-facts-4/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Gates Notes (arşiv) – Bill Gates biyografisi",
+        "url": "https://webarchive.library.unt.edu/dentonfracking/20141107140829/http://www.gatesnotes.com/GlobalPages/bio",
+        "quote": "a computer on every desktop and in every home",
+        "verified": true
+      },
+      {
+        "title": "Interesting Engineering – Bill Gates: Harvard terkinden dünyanın en zengin insanlarından birine",
+        "url": "https://interestingengineering.com/bill-gates-from-harvard-dropout-to-worlds-second-richest-man",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Jeff Bezos",
+    "group": "İş insanı",
+    "years": "1964 –",
+    "tagline": "Amazon'u bir garaj kitapçısından küresel bir şirkete dönüştüren girişimci.",
+    "photo": "foto/Bezos.jpg",
+    "tags": [
+      "iş insanı",
+      "girişimci",
+      "yatırımcı"
+    ],
+    "paragraphs": [
+      {
+        "text": "Jeff Bezos Amazon'un kurucusu ve eski CEO'su, The Washington Post'un sahibi ve uzay şirketi Blue Origin'in kurucusudur. Biography.com'a göre Amazon'u kurmadan önce Wall Street'te çalışıyordu.",
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "1994'te, o dönem eşi MacKenzie Scott'la birlikte, D. E. Shaw'daki işinden ayrılıp Seattle'a taşındı ve Amazon'u kurdu (Built In). CNBC'ye göre şirket, Seattle banliyösündeki kiralık evlerinin garajında çevrimiçi bir kitapçı olarak başladı. BayNews9'a göre Amazon 16 Temmuz 1995'te müşterilere açıldı.",
+        "src": [
+          3,
+          4,
+          8
+        ]
+      },
+      {
+        "text": "Amazon bir kitapçıdan \"her şeyi satan\" dev bir şirkete dönüştü: AWS (bulut), Kindle, Alexa, Prime gibi ürünlere uzandı. Biography.com'a göre Prime abone sayısı 2018'de 100 milyonu aştı. YourStory'ye göre AWS, Amazon'un gelirinin yaklaşık yüzde 52'sini oluşturuyordu. CNBC'ye göre Bezos 2017'de dünyanın en zengin insanı oldu. AP'ye göre Amazon, ABD'nin Walmart'tan sonra ikinci büyük özel işverenidir.",
+        "src": [
+          10,
+          1,
+          7,
+          4,
+          5
+        ]
+      },
+      {
+        "text": "2013'te The Washington Post'u ve bağlı yayınları 250 milyon dolara satın aldı. Blue Origin'i 2000'de kurdu; Bezos 2017'de, bu şirkete kaynak sağlamak için her yıl yaklaşık 1 milyar dolarlık Amazon hissesi satacağını söyledi.",
+        "src": [
+          9,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "Şubat 2021'de, yaklaşık 27 yıldır sürdürdüğü CEO görevini bırakacağını açıkladı. 5 Temmuz 2021'de görevi AWS'nin başındaki Andy Jassy'ye devretti ve yönetim kurulu yönetici başkanı oldu. Bezos ek zamanını Day 1 Fund, Bezos Earth Fund, Blue Origin ve The Washington Post'a ayıracağını söyledi.",
+        "src": [
+          2,
+          5,
+          7,
+          8
+        ]
+      },
+      {
+        "text": "Kasım 2023'te Seattle'dan Miami'ye taşınacağını duyurdu. Built In'e göre CEO'luktan ayrıldıktan sonra Blue Origin'e ve ortak kurucusu olduğu bir yapay zekâ girişimi olan \"Project Prometheus\"a yöneldi; aynı yazıya göre (Ağustos 2026) serveti yaklaşık 281 milyar dolar.",
+        "src": [
+          6,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biography.com – Jeff Bezos",
+        "url": "https://www.biography.com/business-leaders/jeff-bezos",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Jeff Bezos (kişilik)",
+        "url": "https://www.biography.com/personality/jeff-bezos",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Washington Times (AP) – Bezos Amazon CEO'luğunu bırakıyor",
+        "url": "https://www.washingtontimes.com/news/2021/feb/2/jeff-bezos-amazon-ceo-step-down/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Built In – Jeff Bezos kimdir?",
+        "url": "https://builtin.com/articles/jeff-bezos",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "CNBC – Jeff Bezos sıfırdan 1,6 trilyon dolarlık şirket kurdu",
+        "url": "https://www.cnbc.com/2021/02/03/jeff-bezos-built-a-1point6-trillion-company-from-nothing-heres-the-legacy-he-leaves-behind.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "The Boston Globe – Bezos CEO görevini devrediyor",
+        "url": "https://www.bostonglobe.com/2021/07/05/business/amazon-begins-new-chapter-bezos-hands-over-ceo-role",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "CNBC – Bezos Seattle'dan Miami'ye taşınıyor",
+        "url": "https://www.cnbc.com/2023/11/03/amazon-founder-jeff-bezos-is-leaving-seattle-for-miami.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "YourStory – Bezos'un Amazon'daki son günü",
+        "url": "https://yourstory.com/2021/07/jeff-bezos-last-day-amazon-ceo-andy-jassy-aws",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "BayNews9 – Jeff Bezos Amazon CEO'luğunu bırakıyor",
+        "url": "https://www.baynews9.com/fl/tampa/news/2021/02/02/jeff-bezos-amazon-step-down-ceo",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NJEA (Biography.com yansıması) – Jeff Bezos kimdir?",
+        "url": "https://chat.njea.org/jeff-bezos-space-wife-amazon/19740233",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "1440 – Jeff Bezos",
+        "url": "https://join1440.com/t/jeff-bezos",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Thomas Edison",
+    "group": "İş insanı",
+    "years": "1847 – 1931",
+    "tagline": "Elektrik ampulünü, fonografı ve endüstriyel araştırma laboratuvarını bir araya getiren mucit ve girişimci.",
+    "photo": "foto/Edison.jpg",
+    "tags": [
+      "iş insanı",
+      "mucit",
+      "girişimci"
+    ],
+    "paragraphs": [
+      {
+        "text": "Thomas Alva Edison 11 Şubat 1847'de Ohio'nun Milan kasabasında, ailenin yedinci ve son çocuğu olarak doğdu. Yedi yaşında ailesi Michigan'ın Port Huron kentine taşındı (NPS). Çok genç yaşta tren hatlarında çalıştı: ASME'ye göre bir yük vagonunda kendine kimya laboratuvarı kurdu, bir kaza yangın çıkarana kadar. 1869'da tam zamanlı mucit olmaya karar verdi ve evrensel borsa göstergesini (stock ticker) geliştirdi.",
+        "src": [
+          0,
+          2,
+          10,
+          6
+        ]
+      },
+      {
+        "text": "1876'da New Jersey'nin Menlo Park kasabasında bir laboratuvar ve atölye kurdu. Telefon konuşmalarını kaydetmenin yolunu ararken 1877'de fonografı, yani sesi kaydedip tekrar çalan ilk makineyi buldu; halka açık gösterimleri onu dünyaca ünlü yaptı ve ona \"Menlo Park Büyücüsü\" lakabını kazandırdı. Lemelson-MIT'ye göre fonografı ancak on yıl sonra pazara sundu.",
+        "src": [
+          6,
+          2,
+          3
+        ]
+      },
+      {
+        "text": "Fikri yalnızca bir ampul icat etmek değil, elektrik üretimi ve dağıtımını içeren eksiksiz bir sistem kurmaktı: Rutgers'in Edison Belgeleri projesine göre 1878 sonbaharından itibaren otuz ay boyunca eksiksiz bir akkor ışık sistemi geliştirmeye adadı. History.com'a göre Ekim 1879'da platin filamanlı, 1880 yazında karbonlaştırılmış bambu filamanlı bir ampulle atılım yaptı.",
+        "src": [
+          7,
+          1
+        ]
+      },
+      {
+        "text": "Menlo Park'ı 31 Aralık 1879'da elektrikle aydınlatarak ilk halka açık gösteriyi yaptı. Eylül 1882'de New York'un Pearl Street'indeki ilk ticari elektrik santrali devreye girdi; Biography.com'a göre 110 voltluk doğru akımla 59 müşteriye elektrik sağladı (Encyclopedia.com 85 müşteri ve 400 lamba yazar; kaynaklar farklı). NPS'ye göre elektrik çağı böyle başladı.",
+        "src": [
+          8,
+          5,
+          4,
+          0
+        ]
+      },
+      {
+        "text": "1887'de West Orange'da büyük bir laboratuvar kompleksi kurdu. Encyclopedia.com, Edison'ın belki de en büyük icadının \"örgütlü araştırma\" olduğunu yazar; Rutgers'e göre bu, modern endüstriyel araştırmaya model oldu. Lemelson-MIT'ye göre başarısızlığı \"bir yol daha çalışmadığını öğrendik, çözüme yaklaştık\" diye yorumlardı.",
+        "src": [
+          4,
+          9,
+          7,
+          3
+        ]
+      },
+      {
+        "text": "Fonografla birlikte sinema da ilgi alanıydı: NPS'ye göre gözün için, fonografın kulak için yaptığını yapan bir cihaz geliştirmek istedi. Encyclopedia.com'a göre 1903'te \"The Great Train Robbery\" filminin yapımcılığını üstlendi ve 1913'te ilk sesli filmi çıkardı. 1892'de Edison'ın şirketi Thomson-Houston'la birleşince şirket \"General Electric\" adını aldı.",
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "text": "NPS'ye göre Edison'ın kariyerindeki en büyük başarısızlık, finansmanı için General Electric'teki bütün hissesini satmak zorunda kaldığı bir girişimdi; fonograf ve sinemadaki başarıları mali yıkımı önledi. 1928'de Kongre Altın Madalyası aldı. History.com'a göre 1,093 ABD patenti vardı. 18 Ekim 1931'de 84 yaşında, New Jersey'deki evinde öldü.",
+        "src": [
+          0,
+          4,
+          1,
+          6
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ulusal Park Servisi (NPS) – Edison biyografisi",
+        "url": "https://www.nps.gov/edis/learn/historyculture/edison-biography.htm",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "History.com – Thomas Edison",
+        "url": "https://www.history.com/articles/thomas-edison",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NPS – Thomas Edison: doğumdan Pearl Street'e (1847-1882)",
+        "url": "https://nps.gov/people/thomas-edison-biography-1847-1882-birth-to-pearl-street.htm",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Lemelson-MIT – Thomas Edison",
+        "url": "https://lemelson.mit.edu/resources/thomas-edison",
+        "quote": "that's one more way it won't work, so we're closer to a solution",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Edison, Thomas (ekonomi)",
+        "url": "https://www.encyclopedia.com/education/economics-magazines/edison-thomas",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Thomas Edison",
+        "url": "https://www.biography.com/scientist/thomas-edison",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "History.com – Edison öldü",
+        "url": "https://www.history.com/this-day-in-history/edison-dies",
+        "quote": "Wizard of Menlo Park",
+        "verified": true
+      },
+      {
+        "title": "Rutgers Edison Belgeleri – Edison'ın hayatı",
+        "url": "https://edison.rutgers.edu/life-of-edison/biography",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Edison, Thomas",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edison-thomas-0",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Edison, Thomas (örgütlü araştırma)",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edison-thomas",
+        "quote": "organized research",
+        "verified": true
+      },
+      {
+        "title": "ASME – Thomas Edison",
+        "url": "https://www.asme.org/Topics-Resources/Content/Thomas-Edison",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Soichiro Honda",
+    "group": "İş insanı",
+    "years": "1906 – 1991",
+    "tagline": "Küçük bir bisiklet atölyesinden Honda'yı kuran mühendis ve girişimci.",
+    "photo": "foto/Honda.jpg",
+    "tags": [
+      "iş insanı",
+      "mühendis",
+      "sanayici"
+    ],
+    "paragraphs": [
+      {
+        "text": "Soichiro Honda 17 Kasım 1906'da Japonya'nın Shizuoka bölgesinde, Hamamatsu yakınlarındaki Kōmyō köyünde doğdu. Babası bisiklet tamircisi ve demirciydi; Honda çocukken onunla birlikte bisiklet onarırdı. 22 yaşında Tokyo'daki Art Shokai garajında çıraklıktan sonra Shizuoka'ya dönüp kendi otomobil tamir atölyesini açtı.",
+        "src": [
+          8,
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "text": "Gençliğinde yarış otomobilleriyle de ilgilendi; 1936'da ciddi bir kazadan sonra yarışmayı bıraktı. 1937'de (kaynaklar 1936 ya da 1937 diyor) piston segmanları üreten Tokai Seiki'yi kurdu. İlk Toyota siparişi reddedilince üretim sürecini geliştirdi; Speedweek'e göre silisyum ve metal karışımından bir \"süper piston segmanı\" geliştirdi ve Toyota'nın ana tedarikçisi oldu. AMA'ya göre döküm bilgisinin yetersiz olduğunu da fark etti. Sonunda şirketi Toyota'ya sattı.",
+        "src": [
+          10,
+          0,
+          9,
+          4
+        ]
+      },
+      {
+        "text": "24 Eylül 1948'de Honda Motor Company'yi kurdu; Speedweek ona \"son ve en büyük imparatorluğu\" der. Şirket bisiklete takılan küçük motorlarla başlamış, sonra motosiklet üretimine yönelmişti; ilk Honda motosikleti A Tipi'ydi. Ticari yönetimi arkadaşı Takeo Fujisawa'ya bırakıp kendisi teknik işlere odaklandı. Nippon.com'a göre şirket dört tekerlekli araçlara 15 yıl sonra, 1963'te geçti.",
+        "src": [
+          9,
+          6,
+          5,
+          2
+        ]
+      },
+      {
+        "text": "1954'te Honda, çalışanlarına Man Adası Turist Kupası (TT) yarışına katılacaklarını ve kazanmayı amaçladıklarını açıkladı; bu, dünyanın en prestijli motosiklet yarışıydı. Beş yıl sonra, 1959'da, bir Honda takımı 125 cc kategorisinde 6., 7., 8. ve 11. oldu ve Takımlar Ödülü'nü kazandı. 1958'de piyasaya sürdüğü Super Cub (C100) dünya çapında bir çoksatan oldu ve The Engineer'a göre çeşitli biçimleriyle bugüne dek sürekli üretiliyor.",
+        "src": [
+          2,
+          0,
+          4,
+          8
+        ]
+      },
+      {
+        "text": "Honda otomobil yarışlarına da girdi: 1964'te Formula 1'e girdi, oysa o dönem model yelpazesi yalnızca mini kamyonetlerden oluşuyordu. Richie Ginther 1965'te Meksika'da Honda'nın ilk Formula 1 zaferini kazandı. 1988'de McLaren-Honda MP4/4, sezonun 16 yarışının 15'ini kazandı (Nippon.com).",
+        "src": [
+          3,
+          8
+        ]
+      },
+      {
+        "text": "1973'te, şirketin kuruluşunun 25. yıldönümünde, 66-67 yaşında başkanlıktan çekildi (kaynaklar yaşı 66 ya da 67 olarak veriyor); Honda'nın \"genç bir şirket\" kalması gerektiğine inandığını söylemişti. Yerine Kihachiro Kawashima geçti. ASME'ye göre yaklaşık 100 patent sahibiydi. 5 Ağustos 1991'de Tokyo'da, Macaristan Grand Prix'sinden birkaç gün önce 84 yaşında öldü (The Engineer).",
+        "src": [
+          4,
+          2,
+          1,
+          0,
+          8
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "ASME – Soichiro Honda",
+        "url": "https://www.asme.org/topics-resources/content/soichiro-honda",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "ASME – Soichiro Honda (makale)",
+        "url": "https://www.asme.org/engineering-topics/articles/automotive/soichiro-honda",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Nippon.com – Honda Sōichirō: tamircilikten vizyoner otomobil patronluğuna",
+        "url": "https://www.nippon.com/en/japan-topics/g00635/honda-soichiro-from-mechanic-to-visionary-auto-magnate.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Nippon.com – Honda'nın Formula 1 macerası",
+        "url": "https://www.nippon.com/en/articles/-/15833",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "AMA Motosiklet Şöhret Salonu – Soichiro Honda",
+        "url": "https://hub.catalogit.app/ama-motorcycle-hall-of-fame/folder/entry/honda-soichiro",
+        "quote": "remain a youthful company",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Soichiro Honda",
+        "url": "https://m.imdb.com/name/nm3338102/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "PistonHeads – Honda'nın yüzüncü doğum günü",
+        "url": "https://www.pistonheads.com/news/general-pistonheads/its-hondas-hundredth-birthday/15460",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Interesting Engineering – Soichiro Honda",
+        "url": "https://interestingengineering.com/engineers-directory/soichiro-honda",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "The Engineer – Büyük mühendisler: Soichiro Honda",
+        "url": "https://www.theengineer.co.uk/content/in-depth/late-great-engineers-soichiro-honda",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Speedweek – Soichiro Honda'nın 120. doğum günü",
+        "url": "https://www.speedweek.com/en/a/formula-1/soichiro-honda-120th-birthday-motorsport-legend",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "BikeSales – Soichiro Honda'nın 100 yılı",
+        "url": "https://www.bikesales.com.au/editorial/details/100-years-of-soichiro-11797/",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Estée Lauder",
+    "group": "İş insanı",
+    "years": "1908 civarı – 2004",
+    "tagline": "Kozmetik sektöründe \"hediye ile alışveriş\" ve Youth Dew'la ün yapan girişimci.",
+    "photo": "foto/Lauder.jpg",
+    "tags": [
+      "iş insanı",
+      "girişimci",
+      "kozmetik"
+    ],
+    "paragraphs": [
+      {
+        "text": "Josephine Esther Mentzer (Estée Lauder) New York'un Queens bölgesinde doğdu; doğum yılı kaynaklarda 1906 ya da 1908 (1 Temmuz) olarak veriliyor. Biography.com'a göre kimyager amcasının geliştirdiği bir cilt kremiyle güzellik sektörüne girdi ve yıllarca ürünlerini kendi başına sattı.",
+        "src": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Joseph Lauter'la (sonradan Lauder) 1930'da evlendi; 1939'da boşandılar, 1942'de yeniden evlendiler ve 1944'te ikinci oğulları Ronald doğdu. Muhasebecisi bir kozmetik şirketi kurmanın çılgınlık olacağını söyledi ama çift 1946'da, eşit ortak olarak, \"Estée Lauder\" şirketini kurdu; \"Estée\", Josephine adının \"Fransızlaştırılmış\" biçimidir. Şirket başlangıçta dört ürünle yola çıktı; çiftin tek çalışanları kendileriydi.",
+        "src": [
+          2,
+          3,
+          7,
+          6
+        ]
+      },
+      {
+        "text": "Ürünlerini önce Saks Fifth Avenue'ya soktu: Biography.com'a göre mağaza 800 dolarlık ürün sipariş etti ve ürünler iki günde tükendi. Ardından Dallas'taki Neiman Marcus'a ve ülkenin başka mağazalarına yayıldı. Jewish Virtual Library'ye göre her mağazayı kendisi açtı ve ürünleri gösteren satış görevlilerini eğitti. \"Hediye ile alışveriş\" (gift with purchase) uygulamasını da o dönemde başlattı.",
+        "src": [
+          0,
+          1,
+          5,
+          7
+        ]
+      },
+      {
+        "text": "1953'te ilk parfümünü, banyo yağı olarak da parfüm olarak da kullanılan \"Youth Dew\"u çıkardı. Kadınlar parfümü her kulağın arkasına birkaç damla sürmek yerine şişeyle banyo suyuna koydu. Irish Times'a göre yıllık satışlar 1953'ten 1958'e kadar 20.000 dolardan 800.000 dolara çıktı; Entrepreneur'a göre 1950'lerin ortasında şirket satışlarının yüzde 80'i Youth Dew'dan geliyordu.",
+        "src": [
+          3,
+          4,
+          2
+        ]
+      },
+      {
+        "text": "Sonraki yıllarda Aramis (1964, erkek ürünleri), Clinique (1968, ilk alerji testli ve parfümsüz kozmetik markası) ve Prescriptives (1979) markalarını ekledi (Encyclopedia.com). Entrepreneur'a göre 1980'ler ve 90'larda şirket ABD'nin üçüncü büyük kozmetik şirketi olmuştu: 10.000 çalışan ve 2 milyar doları aşan satış.",
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "Lauder, Fransa'nın Legion of Honor nişanını (1978) ve 2004'te Başkanlık Özgürlük Madalyası'nı aldı. Estée Lauder Companies'e göre Amerikan Parfümcüler Derneği ona ilk \"Yaşayan Efsane\" ödülünü verdi. 1985'te \"Estée: A Success Story\" adlı anı kitabını yazdı; orada potansiyelin sınırsız olduğuna ve başarının hayallere göre davranma cesaretine bağlı olduğuna inandığını yazar. Time onu ilk kadın sanayi patronu olarak anar.",
+        "src": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "text": "Eşi Joseph Lauder 1983'te öldü; Irish Times'a göre Joseph, eşinin mezar taşına \"Burada Estée Lauder yatıyor / Kazandı ve harcadı\" yazılmasını isterdi. Estée Lauder 24 Nisan 2004'te New York'ta öldü (bazı kaynaklar 26 Nisan yazıyor); yaşı kaynaklarda 95 ya da 97 olarak veriliyor. Time'a göre şirketi torunu William Lauder yönetiyordu.",
+        "src": [
+          3,
+          0,
+          8,
+          7
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biography.com – Estée Lauder",
+        "url": "https://www.biography.com/business-figure/estee-lauder",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Lauder, Estée",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/lauder-estee",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Lauder, Estee (ekonomi)",
+        "url": "https://encyclopedia.com/education/economics-magazines/lauder-estee",
+        "quote": "launching a cosmetics company was foolhardy",
+        "verified": true
+      },
+      {
+        "title": "The Irish Times – Estée Lauder: kozmetik imparatorluğunun kurucusu",
+        "url": "https://www.irishtimes.com/news/estee-lauder-founder-of-cosmetics-empire-and-epitome-of-gracious-living-1.1138733",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Entrepreneur – Estée Lauder biyografisi",
+        "url": "https://www.entrepreneur.com/growing-a-business/estee-lauder/197658",
+        "quote": "I got here by doing it",
+        "verified": true
+      },
+      {
+        "title": "Jewish Virtual Library – Estée Lauder",
+        "url": "https://jewishvirtuallibrary.org/biographies-wing/jewish-biographies-by-category/women/est-eacute-e-lauder",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Estée Lauder Companies – Lauder ailesi",
+        "url": "https://www.elcompanies.com/who-we-are/the-lauder-family",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Time – Estée Lauder",
+        "url": "https://content.time.com/time/specials/packages/article/0,28804,2029774_2029776_2031810,00.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Estée Lauder biyografisi",
+        "url": "https://www.imdb.com/name/nm1723013/bio",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Nejat Eczacıbaşı",
+    "group": "İş insanı",
+    "years": "1913 – 1993",
+    "tagline": "Türkiye'de ilaç sanayisinin kurucularından, İKSV'yi ve İstanbul Festivali'ni başlatan sanayici.",
+    "photo": "foto/Eczacibasi.jpg",
+    "tags": [
+      "iş insanı",
+      "sanayici",
+      "hayırsever",
+      "kimyager"
+    ],
+    "paragraphs": [
+      {
+        "text": "Mehmet Nejat Ferit Eczacıbaşı 5 Ocak 1913'te İzmir'de doğdu; Selanik kökenli bir aileden geliyordu. Babası Şifa Ezcanesi'nin sahibi, kimya doktoru Süleyman Ferit Bey'di. Heidelberg Üniversitesi'nde kimya okudu ve kimya doktoru oldu.",
+        "src": [
+          4,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Türkiye'de ilaç sanayisinin kurucuları arasında yer aldı: İstanbul'da kurulan Eczacıbaşı İlaç Fabrikası'nın yönetimini üstlendi. Biyografya'ya göre Eczacıbaşı Holding, Levent'teki ilaç fabrikasını, Kartal'daki seramik ve İpek Kâğıt fabrikalarını içeren bir yapıyla 180 milyon liralık sermayeyle kuruldu; Biyografiler.com holdingin 1969'da kurulduğunu yazar. Eczacıbaşı'nın kendi sitesine göre grup VitrA seramik sağlık gereçleri için Bozüyük'te modern bir tesis açtı.",
+        "src": [
+          4,
+          0,
+          6
+        ]
+      },
+      {
+        "text": "1974'te, 80 milyon liralık sermayeyle Eczacıbaşı Yatırım Holding'i kurdu; Biyografiler.com bunu Türkiye'nin ilk halka açık yatırım ortaklığı olarak anar. Aynı kaynağa göre Türk Eğitim Vakfı'nın kurucuları arasında yer aldı ve 1972'de TÜSİAD'ın kuruluşuna katıldı.",
+        "src": [
+          1,
+          4
+        ]
+      },
+      {
+        "text": "Kültür ve sanat alanındaki en büyük katkısı İKSV'dir: Kültür Bakanlığı'nın 1971'de kurulmasının ve 1972'deki kararlı bir toplantının ardından İKSV, 1973'te Nejat Eczacıbaşı'nın liderliğinde on yedi iş insanı ve sanatsever tarafından kuruldu. İlk İstanbul Festivali de 1973'te, ağırlıklı olarak Batı klasik müziğinden oluşan bir programla yapıldı. İKSV daha sonra film, müzik, caz ve tiyatro festivalleri ile Bienal'i de düzenleyen bir kuruma dönüştü (Marmara Üniversitesi).",
+        "src": [
+          2,
+          6,
+          7
+        ]
+      },
+      {
+        "text": "Nejat Eczacıbaşı, İstanbul Festivali'nin başarıları nedeniyle 1974'te Avrupa Konseyi'nden madalya aldı (Biyografiler.com). Türk Caz'a göre festivale caz konserleri 1984'te girdi ve 1994'te ayrı bir İstanbul Caz Festivali'ne dönüştü. Eczacıbaşı İzmir'de 1985'te İKSEV'i de kurdu. İKSV'nin Şişhane'deki genel merkezi onun adını taşır.",
+        "src": [
+          4,
+          2
+        ]
+      },
+      {
+        "text": "Eczacıbaşı, özel girişimin gerçek ölçüsünün toplumun refahını yükseltmedeki başarısı olduğunu söylerdi (Eczacıbaşı Grubu). Kataraktı için ameliyat olmaya gittiği ABD'de, Pennsylvania'da 6 Ekim 1993'te, 80 yaşında öldü.",
+        "src": [
+          5,
+          4,
+          0
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biyografya – Nejat Eczacıbaşı",
+        "url": "https://www.biyografya.com/biyografi/11734?lang=en",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biyografya – Nejat Eczacıbaşı (eğitimi ve holding)",
+        "url": "https://www.biyografya.com/en/biographies/nejat-eczacibasi-75866a65",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Turkish Jazz – Nejat Eczacıbaşı",
+        "url": "https://turkishjazz.org/en/encyclopedia/nejat-eczacibasi",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "İKSV – Dr. Nejat Eczacıbaşı",
+        "url": "https://iksv.org/en/history/dr-nejat-eczacibasi",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biyografiler.com – Nejat Eczacıbaşı",
+        "url": "https://www.biyografiler.com/kimdir/nejat-eczacibasi",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Eczacıbaşı Grubu – Kurucumuz",
+        "url": "https://www.eczacibasi.com.tr/en/eczacibasi-gruop/the-founder",
+        "quote": "raising the prosperity of society",
+        "verified": true
+      },
+      {
+        "title": "Eczacıbaşı – Hikâyemiz",
+        "url": "https://eczacibasi.com.tr/en/eczacibasi-at-a-glance/our-story",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Marmara Üniversitesi – İKSV'nin kültür sanat faaliyetleri (1971-2021)",
+        "url": "https://openaccess.marmara.edu.tr/entities/publication/a0669e9f-7dca-49a1-a852-c728a0c3cc95",
         "quote": "",
         "verified": true
       }

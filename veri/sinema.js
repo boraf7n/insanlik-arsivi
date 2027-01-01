@@ -1496,5 +1496,764 @@ window.PEOPLE = window.PEOPLE.concat([
         "verified": true
       }
     ]
+  },
+  {
+    "name": "Martin Scorsese",
+    "group": "Sinemacı",
+    "years": "1942 –",
+    "tagline": "Taxi Driver ve Goodfellas'ın yönetmeni; sinema mirasının koruyucusu.",
+    "photo": "foto/Scorsese.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "yapımcı",
+      "senarist"
+    ],
+    "paragraphs": [
+      {
+        "text": "Martin Charles Scorsese 17 Kasım 1942'de New York'un Queens bölgesinde Flushing'de doğdu ve Manhattan'ın Little Italy semtinde büyüdü; semt sonradan birçok filmine ilham verdi. Rolling Stone'a göre çocukken astımlı ve sinemaya takıntılı biriydi. Biography.com'a göre ailesi sinema merakını pek anlamıyordu; 10 dakikalık bir komedi kısa filmi ona New York Üniversitesi'nde 500 dolarlık bir burs kazandırdı.",
+        "src": [
+          0,
+          9,
+          5
+        ]
+      },
+      {
+        "text": "Hollywood'da yönetmenliğe, yapımcı Roger Corman'ın 1972'de ona \"Boxcar Bertha\"yı yönettirmesiyle başladı (CNN). Kendi tarzı \"Mean Streets\" (1973) ile belirdi; CNN'e göre film 14 Ekim 1973'te gösterime girdi. Kennedy Center'a göre etkili eleştirmen Pauline Kael filmi destekledi. Encyclopedia.com'a göre Scorsese'nin Robert De Niro'yla ilk işbirliği bu filmle başladı ve ikisi Little Italy'de birlikte büyümüştü. Biography.com'a göre Ellen Burstyn bu filmden etkilenip Scorsese'nin \"Alice Doesn't Live Here Anymore\" (1974) filmini yönetmesi için ısrar etti.",
+        "src": [
+          7,
+          3,
+          8,
+          5
+        ]
+      },
+      {
+        "text": "\"Taxi Driver\" (1976), Encyclopedia.com'a göre Cannes'da Uluslararası Büyük Ödül'ü (Altın Palmiye), Kennedy Center'a göre Altın Palmiye'yi kazandı. Ardından \"New York, New York\" (1977), \"The Last Waltz\" (1978) ve sekiz Oscar adaylığı alan \"Raging Bull\" (1980) geldi; De Niro filmle En İyi Erkek Oyuncu Oscar'ını kazandı. \"Goodfellas\" (1990) da bu dönemin başlıca filmlerindendir.",
+        "src": [
+          8,
+          3,
+          1,
+          5,
+          4
+        ]
+      },
+      {
+        "text": "2002'de \"Gangs of New York\" ile Altın Küre En İyi Yönetmen ödülünü aldı. \"The Departed\" (2006) ona Yönetmenler Birliği ve diğer birçok ödülün yanı sıra 2007'de ilk En İyi Yönetmen Oscar'ını getirdi; film aynı zamanda En İyi Film Oscar'ını da kazandı. CNN'e göre Scorsese ödülü alırken \"Zarfı bir daha kontrol eder misiniz?\" diye şaka yaptı. Biography.com'a göre toplam 16 Oscar adaylığı aldı ve bir kez kazandı.",
+        "src": [
+          1,
+          2,
+          6,
+          7
+        ]
+      },
+      {
+        "text": "Scorsese sinema mirasını korumaya da emek verdi: CNN'e göre 1990'da The Film Foundation'ı kurdu. 2003'te PBS'te yedi filmlik belgesel dizisi \"Martin Scorsese Presents: The Blues\" yayımlandı (UCLA).",
+        "src": [
+          7,
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "TCM – Martin Scorsese profili",
+        "url": "https://tcm.com/articles/featured-directors/243637/martin-scorsese-profile",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "UCLA Film ve Televizyon Okulu – Martin Scorsese",
+        "url": "https://www.tft.ucla.edu/executive-board/martin-scorsese/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "UCLA Film ve Televizyon Okulu – The Departed ve ödüller",
+        "url": "https://www.tft.ucla.edu/?p=18993",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Kennedy Center – Martin Scorsese",
+        "url": "https://www.kennedy-center.org/artists/s/sa-sn/martin-scorsese/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Martin Scorsese",
+        "url": "https://m.imdb.com/name/nm0000217",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Martin Scorsese",
+        "url": "https://www.biography.com/director/martin-scorsese",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Martin Scorsese (Oscar adaylıkları)",
+        "url": "https://www.biography.com/movies-tv/martin-scorsese",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "CNN (KRDO) – Martin Scorsese hızlı bilgiler",
+        "url": "https://krdo.com/?p=1424246",
+        "quote": "Could you double-check the envelope?",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Scorsese, Martin",
+        "url": "https://www.encyclopedia.com/index%2Ephp/history/encyclopedias-almanacs-transcripts-and-maps/scorsese-martin",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Rolling Stone – Martin Scorsese",
+        "url": "https://www.rollingstone.com/t/martin-scorsese/",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Francis Ford Coppola",
+    "group": "Sinemacı",
+    "years": "1939 –",
+    "tagline": "Baba üçlemesi ve Apocalypse Now'ın yönetmeni; Amerikan sinemasının büyük ustalarından.",
+    "photo": "foto/Coppola.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "yapımcı",
+      "senarist"
+    ],
+    "paragraphs": [
+      {
+        "text": "Francis Ford Coppola 7 Nisan 1939'da Detroit'te doğdu, ama New York'ta, yaratıcı ve destekleyici bir İtalyan-Amerikan ailede büyüdü (Apple TV). UCLA'da yüksek lisans yaptı; \"You're a Big Boy Now\" (1966) filmiyle 1967'de yüksek lisans derecesini aldı (UCLA).",
+        "src": [
+          3,
+          6,
+          8
+        ]
+      },
+      {
+        "text": "Coppola'nın ilk gerçek çıkışı, \"Patton\" (1970) filminin senaryosunu ortak yazarak En İyi Uyarlama Senaryo Oscar'ını paylaşması oldu (Akademi). Aynı sıralarda arkadaşı George Lucas'la birlikte American Zoetrope'u kurdu. 32 yaşındayken ikinci büyük filmi \"The Godfather\"ı (Baba, 1972) çekti.",
+        "src": [
+          10
+        ]
+      },
+      {
+        "text": "Mario Puzo'nun romanından uyarlanan \"Baba\" (1972), İtalyan-Amerikan bir mafya ailesi olan Corleone'leri anlatır. BFI'ye göre film En İyi Film, En İyi Erkek Oyuncu (Marlon Brando ödülü reddetti) ve senaryo Oscar'larını kazandı. \"Baba 2\" (1974) 11 Oscar adaylığı aldı; Coppola En İyi Yönetmen, En İyi Film (yapımcı olarak) ve senaryo Oscar'larını kazandı. Empire'a göre bu, En İyi Film Oscar'ını kazanan ilk devam filmidir. IMDb'ye göre Coppola, aynı filmle En İyi Film, Yönetmen ve Senaryo ödüllerini kazanan yedi yönetmenden biridir.",
+        "src": [
+          0,
+          1,
+          2,
+          7,
+          4,
+          9
+        ]
+      },
+      {
+        "text": "Bu iki film arasında \"The Conversation\" (1974) filmini yazdı, yönetti ve yapımcılığını üstlendi; film Cannes'da Altın Palmiye'yi kazandı. \"Apocalypse Now\" (1979), Joseph Conrad'ın \"Karanlığın Yüreği\"nden esinlenen bir Vietnam Savaşı destanıydı; Akademi'ye göre sekiz Oscar adaylığı aldı. Zorlu bir çekim sürecinin ardından Cannes'da ikinci Altın Palmiye'sini kazandı. IMDb'ye göre Coppola filmin Vietnam hakkında bir film olmadığını, filmin bizzat Vietnam olduğunu söylemişti.",
+        "src": [
+          7,
+          10,
+          4,
+          8
+        ]
+      },
+      {
+        "text": "BFI'ye göre \"One from the Heart\" (1981), teknolojik yeniliklerle dolu bir para tuzağı olarak Zoetrope'u neredeyse bitirdi; \"Apocalypse Now\"ın zorlu çekimi bunu daha da ağırlaştırmıştı. Sonraki yıllarda \"The Outsiders\" (1983), \"The Godfather Part III\" (1990, yedi Oscar adaylığı) ve \"Bram Stoker's Dracula\" (1992, üç Oscar) geldi (UCLA).",
+        "src": [
+          9,
+          8
+        ]
+      },
+      {
+        "text": "IMDb'ye göre 1986'da oğlu Gio bir tekne kazasında öldü. 1997'deki \"The Rainmaker\"dan sonra yönetmenlikten bir süre uzaklaştı ve 2007'de \"Youth Without Youth\" ile geri döndü. Gelirlerinin bir kısmıyla Napa ve Sonoma bölgelerinde bağlar satın aldı ve bugün Francis Ford Coppola Şarapçılığı'nın sahibidir (Shmoop). EBSCO'ya göre 2019'da \"Megalopolis\" adlı projeyi duyurdu.",
+        "src": [
+          13,
+          5,
+          3,
+          12,
+          11
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biography.com – Francis Ford Coppola",
+        "url": "https://www.biography.com/movies-tv/francis-ford-coppola",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Francis Ford Coppola (Baba)",
+        "url": "https://www.biography.com/filmmaker/francis-ford-coppola",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Francis Ford Coppola (Oscar'lar)",
+        "url": "https://www.biography.com/director/francis-ford-coppola",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Francis Ford Coppola (hayatı)",
+        "url": "https://www.biography.com/personality/francis-ford-coppola",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Francis Ford Coppola biyografisi",
+        "url": "https://www.imdb.com/name/nm0000338/bio",
+        "quote": "my movie is Vietnam",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Francis Ford Coppola (yönetmenlikten uzaklaşma)",
+        "url": "https://www.biography.com/people/francis-ford-coppola-9257168",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Apple TV – Francis Ford Coppola",
+        "url": "https://tv.apple.com/dm/person/francis-ford-coppola/umc.cpc.1wt2ra4nt81fsjusk1plpus82",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Empire – Francis Ford Coppola",
+        "url": "https://www.empireonline.com/people/francis-ford-coppola/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "UCLA Film ve Televizyon Okulu – Francis Ford Coppola",
+        "url": "https://www.tft.ucla.edu/?p=479",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "BFI – Francis Ford Coppola",
+        "url": "https://www2.bfi.org.uk/node/55367",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sinema Akademisi (Oscar) – Francis Ford Coppola, Governors Award",
+        "url": "https://www.oscars.org/governors-awards/francis-ford-coppola",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "EBSCO Research Starters – Francis Ford Coppola",
+        "url": "https://www.ebsco.com/research-starters/literature-and-writing/francis-ford-coppola",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Shmoop – Apocalypse Now: yönetmen",
+        "url": "https://www.shmoop.com/study-guides/apocalypse-now/director.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb (Almanca) – Francis Ford Coppola biyografisi",
+        "url": "https://IMDB.de/name/nm0000338/bio",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Hayao Miyazaki",
+    "group": "Sinemacı",
+    "years": "1941 –",
+    "tagline": "Studio Ghibli'nin kurucu ortağı; \"Ruhların Kaçışı\"nın yönetmeni.",
+    "photo": "foto/Miyazaki.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "animatör",
+      "senarist"
+    ],
+    "paragraphs": [
+      {
+        "text": "Hayao Miyazaki 5 Ocak 1941'de Tokyo'da doğdu. AllMovie'ye göre babasının ailesi bir uçak parçaları fabrikası işletiyordu. 1963'te Gakushuin Üniversitesi'nden siyaset bilimi ve iktisat diplomasıyla mezun oldu ve Toei Animation'da animatör olarak işe girdi.",
+        "src": [
+          6,
+          8,
+          7,
+          3
+        ]
+      },
+      {
+        "text": "Toei Animation'da yıllarca çalıştıktan sonra yönetmen olarak ün kazandı. 1985'te (Nippon.com'a göre haziranda), Isao Takahata, yapımcı Toshio Suzuki ve Yasuyoshi Tokuma'yla birlikte Studio Ghibli'yi kurdu (Mental Floss). Akademi'ye göre Miyazaki dokuz uzun metraj yönetti.",
+        "src": [
+          1,
+          9,
+          2
+        ]
+      },
+      {
+        "text": "Nippon.com'a göre Nisan 1988'de Miyazaki'nin \"Komşum Totoro\"su, Takahata'nın \"Ateşböceklerinin Mezarı\"yla birlikte çift gösterimle vizyona girdi.",
+        "src": [
+          1
+        ]
+      },
+      {
+        "text": "\"Ruhların Kaçışı\" (Spirited Away, 2001), Akademi'ye göre Japonya'da tüm gişe rekorlarını kırdı; 2002 Berlin Film Festivali'nde Altın Ayı'yı ve 2003 Akademi Ödülleri'nde En İyi Animasyon Oscar'ını kazandı. Mental Floss'a göre bu ödüle layık görülen ilk yabancı dilli filmdi; Miyazaki, Irak Savaşı'nın başlaması nedeniyle 2003 Oscar töreninde bulunmayı reddetti. Nippon.com'a göre 2001'de Tokyo'nun Mitaka semtinde Ghibli Müzesi açıldı.",
+        "src": [
+          2,
+          9,
+          1
+        ]
+      },
+      {
+        "text": "\"Yürüyen Şato\" (Howl's Moving Castle, 2004), Nippon.com'a göre Venedik'te Altın Osella aldı. \"Rüzgâr Yükseliyor\" (2013), Mitsubishi Zero savaş uçağını tasarlayan mühendis Jiro Horikoshi'nin hayatından esinlenen bir animasyondur (Mental Floss). 2014'te Akademi, Miyazaki'ye tüm kariyeri için Governors Awards'ta Fahri Ödül verdi.",
+        "src": [
+          1,
+          9,
+          5
+        ]
+      },
+      {
+        "text": "Miyazaki birkaç kez emekli olduğunu açıkladı; Asialogy'ye göre 2013'te \"Rüzgâr Yükseliyor\"dan sonra yine bıraktığını söyledi ve on yıl sonra \"Çocuk ve Balıkçıl\" (The Boy and the Heron, 2023) ile döndü. Film Temmuz 2023'te çıktı ve 2024'te En İyi Animasyon Oscar'ını kazandı; SCMP onu 83 yaşında ikinci Oscar'ını kazanan isim olarak anar. New Straits Times, filmi \"büyük olasılıkla son filmi\" diye niteler. Mayıs 2024'te Studio Ghibli, Cannes Film Festivali'nde fahri Altın Palmiye aldı.",
+        "src": [
+          6,
+          1,
+          0,
+          4
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "South China Morning Post – Hayao Miyazaki: 83 yaşında anime efsanesi, ikinci Oscar'ını kazandı",
+        "url": "https://www.scmp.com/lifestyle/entertainment/article/3254890/hayao-miyazaki-career-anime-legend-83-behind-studio-ghibli-who-won-his-second-oscar-his-final-film",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Nippon.com – Studio Ghibli'nin kısa tarihi",
+        "url": "https://www.nippon.com/en/japan-topics/b21000/a-short-history-of-studio-ghibli-four-decades-of-anime-classics.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sinema Akademisi (Oscar) – Hayao Miyazaki",
+        "url": "https://www.oscars.org/node/65186",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Gold House – Hayao Miyazaki",
+        "url": "https://www.goldhouse.org/people/hayaomiyazaki/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "New Straits Times – Miyazaki",
+        "url": "https://www.nst.com.my/node/1024063/amp",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sinema Akademisi (Oscar) – Hayao Miyazaki koleksiyon özeti",
+        "url": "https://www.oscars.org/collection-highlights/hayao-miyazaki",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Asialogy – Hayao Miyazaki",
+        "url": "https://asialogy.com/en/japan/famous-person/hayao-miyazaki.md",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "VIZ – Starting Point 1979-1996",
+        "url": "https://www.viz.com/starting-point-1979-1996",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "AllMovie – Hayao Miyazaki",
+        "url": "https://www.allmovie.com/artist/p167694",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Mental Floss – Hayao Miyazaki hakkında gerçekler",
+        "url": "https://www.mentalfloss.com/entertainment/movies/hayao-miyazaki-facts",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Andrei Tarkovski",
+    "group": "Sinemacı",
+    "years": "1932 – 1986",
+    "tagline": "Sovyet sinemasının şiirsel ustası; Solaris, Ayna ve Stalker'ın yönetmeni.",
+    "photo": "foto/Tarkovski.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "senarist",
+      "yazar"
+    ],
+    "paragraphs": [
+      {
+        "text": "Andrei Tarkovski 1932'de Sovyetler Birliği'nde doğdu (IMDb). Google Arts & Culture'a göre Moskova'daki VGIK'te (Devlet Sinema Enstitüsü) yönetmen Mihail Romm'un öğrencisi oldu ve ilk uzun metrajlı filmlerini Sovyetler Birliği'nde çekti.",
+        "src": [
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Oxford Bibliographies'e göre 1962'de ilk uzun metrajı \"İvan'ın Çocukluğu\"yla Venedik Film Festivali'nde Altın Aslan'ı kazandı. EBSCO'ya göre film, İkinci Dünya Savaşı'nda bir Rus çocuğun cesur keşif girişimlerini anlatır.",
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Oxford'a göre \"Solaris\" (1972), \"Ayna\" (1975) ve \"Stalker\" (1979), onun Sovyetler Birliği'ndeki başlıca filmleridir. EBSCO'ya göre \"Solaris\" ölümsüzlük üzerine bir tür düşünce, \"Ayna\" ise onun en otobiyografik filmidir.",
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Temmuz 1984'te Batı'ya geçti ve Sovyetler Birliği'ne geri dönmedi (EBSCO). Oxford'a göre yurt dışında kalarak sığınmacı oldu.",
+        "src": [
+          4,
+          0
+        ]
+      },
+      {
+        "text": "Son filmi \"Kurban\"ı (The Sacrifice, 1986) İsveç'te çekti; IMDb'ye göre İngmar Bergman'ın düzenli ekip arkadaşlarının birçoğuyla çalıştı ve film Cannes'da dört ödül kazandı. Oxford'a göre filmin kurgusunu Paris'te bir kliniğin yatağından tamamladı. Yazılarını ve röportajlarını \"Zamanda Yontmak\" (Sculpting in Time) adlı kitapta derledi.",
+        "src": [
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "text": "Tarkovski 29 Aralık 1986'da Paris'te akciğer kanserinden öldü; 54 yaşındaydı (EBSCO 56 yazar; kaynaklar yaşta ayrışıyor). IMDb'ye göre eşi ve uzun yıllardır çalıştığı oyuncu Anatoliy Solonitsyn de aynı türden akciğer kanserinden öldü. Ingmar Bergman onu \"çağımızın en önemli yönetmeni\" diye niteledi (Bookshare).",
+        "src": [
+          0,
+          4,
+          2,
+          5
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Oxford Bibliographies – Andrei Tarkovsky",
+        "url": "https://academic.oup.com/reference/62339/reference-article-abstract/554202143",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Andrei Tarkovsky",
+        "url": "https://m.imdb.com/name/nm0001789",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Andrei Tarkovsky biyografisi",
+        "url": "https://www.imdb.com:443/name/nm0001789/bio",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Google Arts & Culture – Andrei Tarkovsky",
+        "url": "https://artsandculture.google.com/entity/andrei-tarkovsky/m0hy8?hl=en",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "EBSCO Research Starters – Andrey Tarkovsky",
+        "url": "https://www.ebsco.com/research-starters/history/andrey-tarkovsky",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Bookshare – Sculpting in Time",
+        "url": "https://www.bookshare.org/browse/book/956107",
+        "quote": "the most important director of our time",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Ömer Lütfi Akad",
+    "group": "Sinemacı",
+    "years": "1916 – 2011",
+    "tagline": "Türk sinemasının \"koca çınarı\"; Kanun Namına'dan Gelin-Düğün-Diyet üçlemesine.",
+    "photo": "foto/Akad.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "senarist"
+    ],
+    "paragraphs": [
+      {
+        "text": "Ömer Lütfi Akad 2 Eylül 1916'da İstanbul'da doğdu. Biyografya'ya göre İstanbul'da iktisat ve ticaret alanında okudu; Beyazperde'ye göre sinema sektörüne aslında muhasebeciyken \"tesadüfen\" girdi.",
+        "src": [
+          8,
+          9,
+          1
+        ]
+      },
+      {
+        "text": "NTV'ye göre ilk filmi \"Vurun Kahpeye\"yi 1948'de yönetti; film dönemin hasılat rekorlarını kırdı. 1952'de gerçek bir olaydan esinlenilen \"Kanun Namına\", Ayhan Işık'ı üne kavuşturan ve Akad'ın başyapıtlarından sayılan bir film oldu; Son Dakika'ya göre Türk sinemasında polisiye türünün gelişmesine katkı sağladı. Biyografya'ya göre sinema tarihçisi Nejat Özön \"Vesikalı Yarim\" ile \"Kanun Namına\"yı Türk sinemasında sinema dilinin başlangıç noktası olarak değerlendirdi.",
+        "src": [
+          0,
+          4,
+          8
+        ]
+      },
+      {
+        "text": "Bianet'e göre Akad sonraki otuz yıl boyunca yılda bir ya da iki film çekti; bu Yeşilçam için düşük bir rakamdı ama filmlerin neredeyse hepsi düşünülerek yapılmış, satış kaygısı taşımıyordu. Küre Ansiklopedi'ye göre Akad, Yeşilçam'ın kalıplaşmış melodramlarından gerçekçi ve toplumsal konulu anlatıma geçişi sağlayan yönetmenlerdendir; sinemayı tiyatrodan ayırıp dinamik kamera kullanımına ve görsel anlatıma önem verdi.",
+        "src": [
+          2,
+          7
+        ]
+      },
+      {
+        "text": "1966'da \"Hudutların Kanunu\"yla Yeşilçam'ı köye götürdü; Bianet'e göre Yılmaz Güney'in oynadığı bu film seyirciyi dönüşü olmayan bir yola soktu. \"Hudutların Kanunu\", \"Vesikalı Yarim\" ve \"Yaralı Kurt\" ödül kazanan yapımları arasındadır (Haberler.com).",
+        "src": [
+          2,
+          3
+        ]
+      },
+      {
+        "text": "1973-1975 arasında çektiği \"Gelin\", \"Düğün\" ve \"Diyet\" filmleri Türk sinemasının en önemli üçlemelerinden biri sayılır. Haberler.com'a göre \"Gelin\"de Yozgat'tan İstanbul'a göç eden bir ailenin büyük kentteki yaşam mücadelesini, \"Düğün\"de Şanlıurfalı bir ailenin geçim ve gelenekler arasındaki sıkışmışlığını, \"Diyet\"te emekçilerin çalışma hayatındaki sorunlarını anlattı. DergiPark'taki bir çalışmaya göre taşradan büyük şehirlere gelen insanların portresini çizdi; Bianet üçlemenin Yeşilçam'da kadına biçilen rollerin dışında bir öykü anlatması bakımından da önemli olduğunu belirtir. \"Gelin\" 1973 Adana Altın Koza'da En İyi Film, \"Düğün\" ise 1974 Altın Portakal'da En İyi Yönetmen Ödülü'nü kazandı (İletişim Yayınları).",
+        "src": [
+          3,
+          10,
+          2,
+          5
+        ]
+      },
+      {
+        "text": "1975'ten sonra TRT için Ömer Seyfettin'in öykülerinden \"Ferman\", \"Pembe İncili Kaftan\", \"Diyet\" ve \"Topuz\"u filme aldı (Sinemalar.com). IEÜ'ye göre 1964-1974 arasında 10'a yakın belgesel ve televizyon filmi çekti. 2004'te anı ve deneme türündeki \"Işıkla Karanlık Arasında\" kitabı yayımlandı. Küre Ansiklopedi'ye göre 1998'de Antalya Altın Portakal Film Festivali Yaşam Boyu Başarı Ödülü'nü, 2002'de Ankara Uluslararası Film Festivali Fahri Ödülü'nü aldı.",
+        "src": [
+          11,
+          6,
+          8,
+          7
+        ]
+      },
+      {
+        "text": "Ömer Lütfi Akad 19 Kasım 2011'de İstanbul'daki evinde, 95 yaşında öldü. Cenazesi Levent Camii'nde kılınan namazın ardından Ulus Mezarlığı'na defnedildi (Hürriyet).",
+        "src": [
+          1,
+          3
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "NTV – Türk sinemasının koca çınarı hayatını kaybetti",
+        "url": "https://www.ntv.com.tr/turkiye/turk-sinemasinin-koca-cinari-hayatini-kaybetti,aRyB76uaKUygV0T2NmL_3w",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Hürriyet – Sinema ustasını kaybetti",
+        "url": "https://www.hurriyet.com.tr/kelebek/sinema-ustasini-kaybetti-19285375",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Bianet – Yeşilçam ormanının çınarı",
+        "url": "https://bianet.org/yazi/yesilcam-ormaninin-cinari-134318",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Haberler.com – Ömer Lütfi Akad vefatının 15. yılında anılıyor",
+        "url": "https://www.haberler.com/guncel/omer-lutfi-akad-vefatinin-15-yilinda-filmleri-ve-20438272-haberi/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Son Dakika – Ömer Lütfi Akad, Anadolu Üçlemesi'yle anılıyor",
+        "url": "https://www.sondakika.com/guncel/haber-omer-lutfi-akad-anadolu-uclemesi-yle-olumunun-15-y-20438315/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "İletişim Yayınları – Lütfi Ö. Akad",
+        "url": "https://iletisim.com.tr/kisi/lutfi-o-akad/11563",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "İzmir Ekonomi Üniversitesi – Lütfi Akad filmleri",
+        "url": "https://www.ieu.edu.tr/tr/news/type/read/id/2137",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Küre Ansiklopedi – Lütfi Ömer Akad",
+        "url": "https://kureansiklopedi.com/en/detay/lutfi-omer-akad-af00e",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Biyografya – Lütfi Ö. Akad",
+        "url": "https://www.biyografya.com/biyografi/11963?lang=en",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Beyazperde – Lütfi Ömer Akad",
+        "url": "https://www.beyazperde.com/sanatcilar/sanatci-415944/biyografi/",
+        "quote": "tesadüfen",
+        "verified": true
+      },
+      {
+        "title": "DergiPark – Türk sinemasında bir yönetmen biyografisi: Lütfi Ömer Akad",
+        "url": "https://dergipark.org.tr/en/download/article-file/3435332",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sinemalar.com – Ö. Lütfi Akad",
+        "url": "https://www.sinemalar.com/sanatci/40496/a",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Billy Wilder",
+    "group": "Sinemacı",
+    "years": "1906 – 2002",
+    "tagline": "Some Like It Hot ve The Apartment'ın yönetmeni; Hollywood'un en çok yönlü ustalarından.",
+    "photo": "foto/Wilder.jpg",
+    "tags": [
+      "sinemacı",
+      "yönetmen",
+      "senarist",
+      "yapımcı"
+    ],
+    "paragraphs": [
+      {
+        "text": "Billy Wilder 22 Haziran 1906'da, o dönem Avusturya-Macaristan sınırlarında olan Sucha'da doğdu (Kennedy Center doğum yerini Viyana olarak yazar); asıl adı Samuel Wilder'dı. IMDb'ye göre önce avukat olmayı planlıyordu ama bunu bırakıp Viyana'da bir gazetede muhabir oldu. PBS'in \"Cinema's Exiles\" dizisi onu, Avrupa'dan ABD'ye gelen yönetmenler arasında anar.",
+        "src": [
+          6,
+          4,
+          3,
+          0
+        ]
+      },
+      {
+        "text": "IMDb'ye göre Wilder, Charles Brackett'le 1942'den itibaren yapımcı-yönetmen ortaklığı kurdu; PBS'e göre ortaklık on iki yıl sürdü. ABD'deki ilk yönetmenlik denemesi \"The Major and the Minor\" (1942) oldu.",
+        "src": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "text": "PBS'e göre üçüncü filmi olan \"Double Indemnity\" (1944), James M. Cain'in romanından Raymond Chandler'la yazdığı bir film noir; onu büyük bir yönetmen olarak kabul ettirdi. 1945'te alkolik bir yazarın üç günlük çöküşünü anlatan \"The Lost Weekend\", IMDb'ye göre Wilder'a En İyi Yönetmen ve En İyi Senaryo Oscar'larını, filme de En İyi Film Oscar'ını getirdi; Encyclopedia.com'a göre film 1946'da Cannes'da Altın Palmiye de kazandı.",
+        "src": [
+          0,
+          2,
+          8,
+          7
+        ]
+      },
+      {
+        "text": "1950'de \"Sunset Boulevard\"ı yazıp yönetti; TCM filmi Hollywood yıldızlığının ters gitmesini anlatan bir portre olarak niteler. Film Wilder'a En İyi Senaryo Oscar'ını getirdi. Brackett'le ortaklıkları bu filmden sonra sona erdi (IMDb). Wilder'ın sonraki yıllarda \"Ace in the Hole\" (1951) ve \"Stalag 17\" (1953) gibi daha sert ve alaycı filmleri de vardır.",
+        "src": [
+          7,
+          3,
+          2
+        ]
+      },
+      {
+        "text": "1950'lerin ortasından itibaren çoğunlukla komedi çekti: \"Sabrina\" (1954), \"The Seven Year Itch\" (1955), \"Some Like It Hot\" (1959) ve satir olarak \"The Apartment\" (1960). Kennedy Center'a göre Wilder yaklaşık 20 kez Oscar'a aday gösterildi ve altı Oscar kazandı; \"The Apartment\" için yönetmenlik, senaryo ve (yapımcı olarak) En İyi Film Oscar'larını aldı. IMDb'ye göre on dört farklı oyuncuyu Oscar adaylığı alan performanslara yönlendirdi.",
+        "src": [
+          5,
+          4,
+          2
+        ]
+      },
+      {
+        "text": "Encyclopedia.com'a göre Amerikan Film Enstitüsü, \"Double Indemnity\", \"Sunset Boulevard\", \"Some Like It Hot\" ve \"The Apartment\"ı tüm zamanların en iyi 100 filmi arasında sayar. Wilder 27 Mart 2002'de, TCM'ye göre zatürreden, 95 yaşında öldü (PBS ölüm yerini West Los Angeles olarak yazar).",
+        "src": [
+          8,
+          6,
+          0
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "PBS – Cinema's Exiles: Billy Wilder",
+        "url": "https://www.pbs.org/wnet/cinemasexiles/biographies/the-directors/billy-wilder/107",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "PBS American Masters – Billy Wilder hakkında",
+        "url": "https://www.pbs.org/wnet/americanmasters/episodes/billy-wilder/about-billy-wilder/733/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Billy Wilder biyografisi",
+        "url": "https://m.imdb.com/name/nm0000697/bio",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "IMDb – Billy Wilder (mini biyografi)",
+        "url": "https://s.media-imdb.com/name/nm0000697/?ref_=sr",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Kennedy Center – Billy Wilder",
+        "url": "https://www.kennedy-center.org/artists/w/wa-wn/billy-wilder/",
+        "quote": "one movie masterpiece after another",
+        "verified": true
+      },
+      {
+        "title": "Empire – Billy Wilder",
+        "url": "https://www.empireonline.com/people/billy-wilder/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TCM – Billy Wilder (TCMDB)",
+        "url": "https://tcm.com/tcmdb/person/206104%7C22099/Billy-Wilder",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TCM – Billy Wilder profili",
+        "url": "https://www.tcm.com/articles/featured-directors/62603/billy-wilder-profile",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Wilder, Billy",
+        "url": "https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/billy-wilder",
+        "quote": "",
+        "verified": true
+      }
+    ]
   }
 ]);

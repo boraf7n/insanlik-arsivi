@@ -1871,5 +1871,747 @@ window.PEOPLE = window.PEOPLE.concat([
         "verified": true
       }
     ]
+  },
+  {
+    "name": "İsmet İnönü",
+    "group": "Tarihi asker",
+    "years": "1884 – 1973",
+    "tagline": "Kurtuluş Savaşı'nın Batı Cephesi komutanı, Lozan'ın başmüzakerecisi, Cumhuriyet'in ilk başbakanı ve ikinci cumhurbaşkanı.",
+    "photo": "foto/Inonu.jpg",
+    "tags": [
+      "tarihi asker",
+      "devlet adamı",
+      "komutan",
+      "cumhurbaşkanı"
+    ],
+    "paragraphs": [
+      {
+        "text": "Mustafa İsmet (İnönü) 24 Eylül 1884'te İzmir'de doğdu. İlkokulu ve askerî rüştiyeyi Sivas'ta bitirdi; 1897'de İstanbul'da topçu okuluna (Mühendishane idadisi, ardından Harbiye) girdi. Balkan Savaşı sırasında Çatalca'da bulundu; Birinci Dünya Savaşı'nda Başkomutanlık Karargâhı'nda Harekât Şubesi Müdürlüğü yaptı ve 1914'te yarbaylığa yükseldi.",
+        "src": [
+          8,
+          5
+        ]
+      },
+      {
+        "text": "4 Mayıs 1921'de Batı Cephesi Komutanlığı'na atandı ve Birinci (Ocak 1921) ve İkinci İnönü Savaşları'nı kazandı. Bu zaferlerle generalliğe yükseldi ve \"İsmet Paşa\" diye anılmaya başladı. Sakarya ve Başkomutanlık Meydan Muharebesi'nde etkili oldu. 1934'te Soyadı Kanunu çıkınca Atatürk'ün verdiği \"İnönü\" soyadını aldı.",
+        "src": [
+          5,
+          1,
+          7,
+          2
+        ]
+      },
+      {
+        "text": "Zaferin ardından Mudanya Ateşkes görüşmelerini yürüttü. TDV'ye göre 26 Ekim 1922'de Hariciye Vekili, 2 Kasım'da Lozan Konferansı Türk heyeti başkanı seçildi. 24 Temmuz 1923'te Lozan Barış Antlaşması'nı imzaladı. Biyografiler.com, onun Lozan'da adeta \"kurtlar sofrası\"nda mücadele ettiğini yazar.",
+        "src": [
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "text": "30 Ekim 1923'te, 39 yaşında Cumhuriyet'in ilk başbakanı oldu. Başbakanlık görevini 1923-24 ve 1925-37 yıllarında (daha sonra 1961-65'te) sürdürdü; Eylül 1937'de başbakanlıktan ayrıldı. TDV'ye göre 1930 başlarından itibaren sıkı bir devletçilik programına geçti ve ikinci çok partili denemeyi (Serbest Fırka) sonuçsuz bıraktı.",
+        "src": [
+          3,
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "text": "Atatürk'ün ölümünün ardından 11 Kasım 1938'de TBMM onu oybirliğiyle ikinci cumhurbaşkanı seçti; 26 Aralık 1938'de CHP kurultayında \"değişmez genel başkan\" ve \"milli şef\" unvanını aldı. TDV'ye göre cumhurbaşkanlığı boyunca mutlak yetkilerle devleti yönetti. Medyascope'a göre II. Dünya Savaşı'nda Türkiye'yi büyük ölçüde savaşın dışında tuttu; ancak savaş yıllarının ağır ekonomik ve toplumsal sonuçları oldu.",
+        "src": [
+          0,
+          5,
+          6,
+          4
+        ]
+      },
+      {
+        "text": "1945'ten sonra çok partili hayata geçişte rol oynadı ve 14 Mayıs 1950 seçimlerinin ardından iktidarı seçimle devretti (görevi 22 Mayıs 1950'de bıraktı). Sonraki yıllarda CHP Genel Başkanı ve ana muhalefet lideri olarak siyasetteki yerini korudu, 1961-65'te yeniden başbakan oldu. 8 Mayıs 1972'de CHP Genel Başkanlığı'ndan istifa etti. 25 Aralık 1973'te Ankara'da bir haftalık rahatsızlıktan sonra öldü ve Anıtkabir'e defnedildi.",
+        "src": [
+          4,
+          2,
+          1,
+          9
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "T.C. Dışişleri Bakanlığı – İsmet İnönü'nün özgeçmişi",
+        "url": "https://www.mfa.gov.tr/sayin-ismet-inonu-_pasa__nin-ozgecmisi.tr.mfa",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Sözcü – İsmet İnönü vefatının 50. yılında anılıyor",
+        "url": "https://www.sozcu.com.tr/ismet-inonu-vefatinin-50-yilinda-aniliyor-p10817",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "NTV – İsmet İnönü ölüm yıl dönümünde anılıyor",
+        "url": "https://www.ntv.com.tr/turkiye/galeri-ismet-inonu-olum-yil-donumunde-aniliyor,tPIJOSurI0iwvY_n_PAZXg",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Haberler.com – Cumhuriyet'in en genç başbakanı",
+        "url": "https://www.haberler.com/haber/turkiye-cumhuriyeti-tarihinde-en-genc-yasta-20469924-haberi/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Medyascope – İsmet İnönü kimdir?",
+        "url": "https://medyascope.tv/2025/05/14/ismet-inonu-kimdir/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "En Son Haber – İsmet İnönü 49 yıl önce bugün yaşamını yitirdi",
+        "url": "https://www.ensonhaber.com/gundem/ismet-inonu-49-yil-once-bugun-yasamini-yitirdi",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi – İnönü, Mustafa İsmet",
+        "url": "https://islamansiklopedisi.org.tr/inonu-mustafa-ismet",
+        "quote": "değişmez genel başkan",
+        "verified": true
+      },
+      {
+        "title": "Biyografiler.com – İsmet İnönü",
+        "url": "https://biyografiler.com/kisi/ismet-inonu",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "HMDB – İsmet İnönü",
+        "url": "https://www.hmdb.org/m.asp?m=83979",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Kitapyurdu – Millî Mücadele kahramanı İsmet İnönü",
+        "url": "https://www.kitapyurdu.com/kitap/milli-mucadele-kahramani-ismet-inonu/428372.html",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Mareşal Fevzi Çakmak",
+    "group": "Tarihi asker",
+    "years": "1876 – 1950",
+    "tagline": "Kurtuluş Savaşı'nın Genelkurmay Başkanı ve Cumhuriyet'in mareşali; 23 yıl Genelkurmay Başkanlığı yapan komutan.",
+    "photo": "foto/Cakmak.jpg",
+    "tags": [
+      "tarihi asker",
+      "mareşal",
+      "devlet adamı"
+    ],
+    "paragraphs": [
+      {
+        "text": "Mustafa Fevzi (Çakmak) 12 Ocak 1876'da İstanbul'da, Cihangir'de doğdu. Babası Tophane kâtibi Miralay Ali Sırrı Bey, annesi Hasene Hanım'dı. Harp Okulu'ndan 1896'da teğmen, Harp Akademisi'nden 1898'de kurmay yüzbaşı olarak mezun oldu.",
+        "src": [
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "Birinci Dünya Savaşı'nda Çanakkale, Kafkas ve Suriye cephelerinde savaştı. TDV'ye göre Çanakkale muharebelerinde Kerevizdere ve Kanlıdere mevzilerini başarıyla savundu. 22 Aralık 1914'te 5. Kolordu komutanı, 10 Aralık 1915'te Anafartalar Grubu komutan vekili oldu.",
+        "src": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "text": "28 Temmuz 1918'de korgeneralliğe yükseldi, 24 Aralık 1918'de Osmanlı Genelkurmay Başkanı oldu (14 Mayıs 1919'a kadar). TDV'ye göre Mustafa Kemal'in Dokuzuncu Ordu Müfettişliği görevine ve geniş yetkilerle Anadolu'ya gönderilmesi konusunda Fevzi Paşa'nın gayretleri etkili oldu. Fevzi Paşa da Anadolu'ya geçti ve Ankara hükûmetine katıldı.",
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "text": "24 Ocak 1921'de, diğer görevlerinin yanında Heyet-i Vekile (Bakanlar Kurulu) başkanı da oldu; 3 Nisan 1921'de orgeneralliğe terfi etti. 5 Ağustos 1921'de Millî Savunma Bakanlığı'ndan çekilip asaleten Genelkurmay Başkanı olarak atandı; 10 Temmuz 1922'de Heyet-i Vekile Başkanlığı'ndan istifa etti.",
+        "src": [
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Genelkurmay Başkanı olarak Büyük Taarruz'un askerî planlarını hazırladı. 31 Ağustos 1922'de, Dumlupınar Meydan Muharebesi'nin ardından mareşalliğe terfi etti; bir akademik makale mareşalliği Sakarya Meydan Muharebesi'ndeki hizmetine bağlıyor. Kurtuluş Savaşı'nın ardından 1924'e kadar milletvekilliği yaptı, sonra yalnızca askerlik görevine devam etmek istediğini belirterek milletvekilliğinden istifa etti.",
+        "src": [
+          3,
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "text": "Cumhuriyet'te 23 yıl Genelkurmay Başkanlığı yaptı ve 12 Ocak 1944'te yaş haddinden, 68 yaşında emekli oldu. 1946'da Demokrat Parti'nin listesinden bağımsız aday olarak İstanbul milletvekili seçildi; 1950 seçimlerinde Millet Partisi'nden aday oldu.",
+        "src": [
+          0,
+          4,
+          1,
+          3
+        ]
+      },
+      {
+        "text": "Fevzi Çakmak 10 Nisan 1950'de, bir ameliyatın ardından beklenmedik biçimde İstanbul'da öldü. Milli Gazete, eşi Fitnat Hanım'a dayanarak ona hastanede yanlış kan verildiğini ve olayın üzerinin örtüldüğünü yazar; baktığım kaynaklarda bu iddiayı doğrulayan resmî bir bulgu yer almıyor. Cenaze namazı Eyüp Sultan Camii'nde kılındı ve Eyüp Sultan Mezarlığı'ndaki aile kabristanına defnedildi. Cenaze töreni ve \"Radyoevi hadisesi\" üzerine DergiPark'ta ayrıntılı bir makale vardır.",
+        "src": [
+          3,
+          1,
+          4
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "T.C. Millî Savunma Bakanlığı – Mustafa Fevzi Çakmak",
+        "url": "https://www.msb.gov.tr/DevletBuyuklerimizDetay/mustafa-fevzi-cakmak",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Habertürk – Fevzi Çakmak kimdir?",
+        "url": "https://www.haberturk.com/fevzi-cakmak-kimdir-hangi-cephede-savasmistir-maresal-fevzi-cakmak-nerede-mucadele-etmistir-hteg-3524590",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi – Çakmak, Fevzi",
+        "url": "https://islamansiklopedisi.org.tr/cakmak-fevzi",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Milli Gazete – Şüpheli ölümün 65. yıldönümü",
+        "url": "https://www.milligazete.com.tr/supheli-olumun-65-yildonumu",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "DergiPark – Mareşal Fevzi Çakmak'ın vefatının Türk basınına yansıması",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1552151",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Duke of Wellington",
+    "group": "Tarihi asker",
+    "years": "1769 – 1852",
+    "tagline": "Waterloo'da Napolyon'u yenen komutan ve iki kez başbakan olan \"Demir Dük\".",
+    "photo": "foto/Wellington.jpg",
+    "tags": [
+      "tarihi asker",
+      "devlet adamı",
+      "komutan",
+      "başbakan"
+    ],
+    "paragraphs": [
+      {
+        "text": "Arthur Wellesley, 1 Mayıs 1769'da İrlanda'nın Dublin kentinde doğdu. İrlandalı bir aristokratın, 1. Mornington Kontu Garrett Wesley'in dördüncü oğluydu ve 1798'e kadar \"Wesley\" adını kullandı. 1787'de orduya girdi. Napolyon sonradan onu küçümsemek için \"sepoy generali\" diye çağırdı, ama National Army Museum'a göre Wellesley Hindistan'da, Yarımada Savaşı kampanyalarında işine yarayacak çok şey öğrendi.",
+        "src": [
+          2,
+          3,
+          0,
+          9
+        ]
+      },
+      {
+        "text": "1807'de Danimarka'ya bir sefer yaptı, 1808'de Yarımada Savaşı'nda (Portekiz ve İspanya'da Fransızlara karşı) İngiliz birliklerinin komutasını aldı. Encyclopedia.com'a göre Badajoz ve Ciudad Rodrigo kalelerine saldırılarında cesurdu, Salamanca, Vitoria ve Pireneler muharebelerinde saldırıda da savunmadaki kadar becerikliydi. Yarımada Savaşı'nın sonunda Marlborough'dan beri en ünlü İngiliz generali sayıldı.",
+        "src": [
+          3,
+          4
+        ]
+      },
+      {
+        "text": "Napolyon'un 1814'te tahttan çekilmesinin ardından kahraman olarak eve döndü ve Wellington Dükü unvanını aldı. NPG'ye göre 1805'te İngiltere'ye dönmesinden sonra Yarımada Savaşı'nda öne çıktı ve 1813'te müttefik güçleri Vitoria zaferine taşıdı.",
+        "src": [
+          1,
+          7
+        ]
+      },
+      {
+        "text": "18 Haziran 1815'te Belçika'daki Waterloo Muharebesi'nde Napolyon'u yendi. NAM'a göre savaş sırasında askerlerine, bunun çetin bir vuruşma olduğunu ve bakalım kimin daha uzun dayanacağını gördüklerini söylemişti. Waterloo, Napolyon Savaşları'nı bitiren zaferdi ve Wellington'ın kahraman statüsünü pekiştirdi.",
+        "src": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "1818'de Parlamento'ya girdi. 22 Ocak 1828'den 16 Kasım 1830'a kadar ve 1834'te yaklaşık bir ay (17 Kasım-9 Aralık) başbakan oldu. Number10 sitesine göre ilk Kabine toplantısından sonra, \"ben onlara emirlerini verdim\" demiş ve bakanların tartışmak istemesine şaşırmıştı.",
+        "src": [
+          7,
+          6,
+          5
+        ]
+      },
+      {
+        "text": "Başbakanlığı sırasında, kişisel olarak karşı olmasına rağmen, İrlanda'da iç savaş riskini göze almamak için 1829'da Katolik Özgürlükleri'ni (Katolik Kurtuluşu) kabul eden yasayı yürüttü; bu karar yüzünden aşırı muhafazakârların öfkesini çekti ve Lord Winchilsea'yla düello yaptı; iki adam da havaya ateş etti. Öte yandan 1832 Reform Yasası'na karşı çıktı ve RMG'ye göre bu yüzden halk arasında çok sevilmez oldu; hükûmeti 15 Kasım 1830'da Avam Kamarası'ndaki oylamada düştü.",
+        "src": [
+          4,
+          6,
+          8,
+          0
+        ]
+      },
+      {
+        "text": "Wellington 14 Eylül 1852'de, bir dizi nöbetten sonra (NAM: inme) Kent'teki Walmer Castle'da öldü. Kraliçe Victoria onu \"bu ülkenin yetiştirdiği en büyük adam\" diye niteledi. Devlet töreniyle uğurlandı; Nottingham Üniversitesi'ne göre cenazesini bir milyon beş yüz bin kişinin izlediği söylenir. St Paul Katedrali'ne, Nelson'ın yanına gömüldü.",
+        "src": [
+          2,
+          0,
+          3,
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Army Museum – Old Nosey: Wellington Dükü",
+        "url": "https://www.nam.ac.uk/explore/old-nosey-duke-wellington",
+        "quote": "Hard pounding this, gentlemen; let's see who will pound longest.",
+        "verified": true
+      },
+      {
+        "title": "National Army Museum – Wellington Dükü",
+        "url": "https://www.nam.ac.uk/explore/duke-wellington",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "GOV.UK – Arthur Wellesley, 1. Wellington Dükü",
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/arthur-wellesley-1st-duke-of-wellington",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Nottingham Üniversitesi – Arthur Wellesley (1769-1852)",
+        "url": "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/learning/biographies/arthurwellesley,1stdukeofwellington(1769-1852).aspx",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Wellington, Arthur Wellesley, 1. dük",
+        "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/wellington-arthur-wellesley-1st-duke",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "10 Downing Street – Wellington Dükü",
+        "url": "https://www.number10.gov.uk/history-and-tour/duke-of-wellington/",
+        "quote": "I gave them their orders",
+        "verified": true
+      },
+      {
+        "title": "Victorian Web – Wellington Dükü",
+        "url": "https://www.victorianweb.org/victorian/history/pms/wellington.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "National Portrait Gallery – Arthur Wellesley, 1. Wellington Dükü",
+        "url": "https://www.npg.org.uk/collections/search/portrait/mw06652/visit/eat-and-drink/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Royal Museums Greenwich – Wellington Dükü",
+        "url": "https://rmg.co.uk/collections/objects/rmgc-object-158529",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Brown Üniversitesi – Arthur W. Wellington",
+        "url": "https://library.brown.edu/cds/napoleon/wellington.html",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Attila",
+    "group": "Tarihi asker",
+    "years": "406 civarı – 453",
+    "tagline": "Hun İmparatorluğu'nun en güçlü kralı; Roma'yı korkutan \"Tanrı'nın Kırbacı\".",
+    "photo": "foto/Attila.jpg",
+    "tags": [
+      "tarihi asker",
+      "hükümdar",
+      "komutan"
+    ],
+    "paragraphs": [
+      {
+        "text": "Attila yaklaşık 406'da, Roma'nın Pannonia eyaletinde (bugünkü Macaristan'ın Transdanubia bölgesi) doğdu. Hunların kralı Rugila ölünce (kaynaklar 433 ya da 434 diyor) yeğenleri Attila ve ağabeyi Bleda Hun İmparatorluğu'nun yönetimini ele aldı. Attila, Hunlar'ın 434'ten 453'e kadar lideriydi.",
+        "src": [
+          4,
+          7,
+          0,
+          2
+        ]
+      },
+      {
+        "text": "Attila'nın ordusuna Ostrogotlar, Alanlar, Rugiler, Gepidler ve Herullar gibi halklar katıldı; OUP'a göre Attila 440'larda Doğu Roma'yı korkuttu ve tonlarca altını haraç olarak aldı. 439'da Margus Antlaşması yapıldı; Attila ve Bleda 441-442'de antlaşmayı bozarak Doğu Roma'ya saldırdı. 445'te Bleda öldü; Encyclopedia.com, Attila'nın Bleda'yı öldürdüğünü yazar. Attila tek hükümdar oldu.",
+        "src": [
+          3,
+          1,
+          2
+        ]
+      },
+      {
+        "text": "446-447'de Balkanlar'ı yağmaladı. 451'de Batı Roma topraklarına, Galya'ya girdi; Batı Roma İmparatoru III. Valentinianus'un kızkardeşi Honoria'nın bir yüzük göndermesini bir evlilik teklifi olarak yorumlaması bahane edildi (History Hit'e göre bazı tarihçiler Honoria'yı yalnızca bir bahane sayar). Roma generali Aetius, Romalılar ve Vizigotlar arasında bir ittifak kurdu.",
+        "src": [
+          1,
+          5,
+          2
+        ]
+      },
+      {
+        "text": "20 Haziran 451'de Kataloniya Ovaları (Chalons) Muharebesi'nde Aetius ve Vizigot Kralı I. Theodoric'in komutasındaki müttefik ordu Attila'yı durdurdu. Theodoric savaşta öldü ve Batı Roma ordusunun büyük bölümü yok oldu; World History Encyclopedia'ya göre sonuç belirsizdi ama Attila sahayı önce terk etti. History Hit bu savaşı onun tek yenilgisi olarak niteler.",
+        "src": [
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "text": "Ertesi yıl, 452'de İtalya'ya saldırdı ve Aquileia ile Milano gibi şehirleri yağmaladı. Papa I. Leo'nun, Roma senatörlerinden oluşan bir heyetle onun kampına gelip görüşmesinden sonra geri çekildi. Encyclopedia.com, heyetin etkili sayıldığını ama veba ve kıtlık korkusunun kararı belirlemiş olabileceğini belirtir. Efsaneye göre Aziz Petrus ve Aziz Pavlus ona görünüp tehdit etmişti.",
+        "src": [
+          0,
+          6,
+          2,
+          4
+        ]
+      },
+      {
+        "text": "Romalı elçi Priscus, Attila'yı kısa boylu, geniş göğüslü, basık burunlu ve sakalı kırlaşmış biri olarak anlatır. Attila 453'te, yeni eşi Ildico'yla evlilik gecesindeki şölenden sonra ölü bulundu; kaynaklar kanama (burun ya da beyin kanaması) ve aşırı içkiyi neden olarak gösterir. OUP'a göre ölümü gizemli kaldı ve imparatorluğu hemen çöktü; tâbi halklar dağıldı. World History Encyclopedia'ya göre imparatorluk 469'da, oğullarının beceriksiz yönetimi sonucu tamamen dağıldı.",
+        "src": [
+          2,
+          0,
+          3,
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "History.com – Attila",
+        "url": "https://www.history.com/topics/ancient-rome/attila",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "World History Encyclopedia – Attila zaman çizelgesi",
+        "url": "https://www.worldhistory.org/timeline/Attila_the_Hun/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Attila",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/attila",
+        "quote": "beard sprinkled with gray",
+        "verified": true
+      },
+      {
+        "title": "Oxford Bibliographies – Hunlar ve Attila",
+        "url": "https://academic.oup.com/reference/62384/reference-article/555053481",
+        "quote": "extracted tons of gold in tribute",
+        "verified": true
+      },
+      {
+        "title": "Biography.com – Attila the Hun",
+        "url": "https://www.biography.com/military-figure/attila-the-hun",
+        "quote": "Flagellum Dei",
+        "verified": true
+      },
+      {
+        "title": "History Hit – Attila hakkında 10 gerçek",
+        "url": "https://www.historyhit.com/facts-about-atilla-the-hun/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Britannica 1911 (Thayer) – Attila",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/Attila/Britannica_1911*.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "World History Encyclopedia – Attila the Hun",
+        "url": "https://www.worldhistory.org/attila_the_hun/",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Jeanne d'Arc",
+    "group": "Tarihi asker",
+    "years": "1412 civarı – 1431",
+    "tagline": "Yüzyıl Savaşları'nda Fransız ordusunu zafere taşıyan \"Orléans Bakiresi\".",
+    "photo": "foto/JeanneDArc.jpg",
+    "tags": [
+      "tarihi asker",
+      "komutan",
+      "aziz"
+    ],
+    "paragraphs": [
+      {
+        "text": "Jeanne d'Arc (İngilizcesiyle Joan of Arc), 1412 civarında (LiveScience 1412 ya da 1413 yazar) Fransa'nın kuzeydoğusundaki Domrémy köyünde doğdu. Babası Jacques d'Arc kiracı bir çiftçiydi. Okuma yazma bilmiyordu: kendisi de \"A'yı B'den ayırt edemediğini\" söylemiştir.",
+        "src": [
+          4,
+          7,
+          8
+        ]
+      },
+      {
+        "text": "Jeanne 13 yaşından itibaren Tanrı'nın seslerini duyduğunu ve azizleri gördüğünü söyledi (National Geographic). O sırada İngiltere, Yüzyıl Savaşları'nda kuzey Fransa'nın büyük bölümünü işgal etmişti. World History Encyclopedia'ya göre bu sesler ona İngilizleri Fransa'dan çıkarmasını ve Dauphin Charles'ı taç giyme töreni için Reims'e götürmesini söylüyordu.",
+        "src": [
+          3,
+          1,
+          6
+        ]
+      },
+      {
+        "text": "1428 sonbaharında İngilizler Orléans'a saldırdı. Nisan 1429'da Jeanne, Charles tarafından bir birliğin kaptanı olarak Orléans'a gönderildi (Encyclopedia.com, onun tüm orduların komutanı olmadığını belirtir). EBSCO'ya göre Mayıs 1429'da Orléans kuşatmasının kaldırılması en önemli zaferiydi.",
+        "src": [
+          2,
+          1
+        ]
+      },
+      {
+        "text": "Orléans zaferinden sonra Charles'a bir an önce Reims'e gidip taç giymesini söyledi; Charles ve danışmanları temkinliydi, ama sonunda Reims'e gidildi ve Charles, 17 ya da 18 Temmuz 1429'da (kaynaklar farklı gün veriyor) VII. Charles olarak taç giydi. Jeanne törende onun yanındaydı. Encyclopedia.com'a göre Eylül 1429'dan 1430'un başlarına kadar kraliyet sarayı onu etkisiz tuttu.",
+        "src": [
+          2,
+          9,
+          0
+        ]
+      },
+      {
+        "text": "Nisan-Mayıs 1430'da Burgonyalılara karşı Compiègne'in savunmasına gönüllülerle gitti; EBSCO'ya göre bu, kraliyet barış politikasına aykırıydı. 23 Mayıs 1430'da Compiègne dışındaki bir çarpışmada Burgonyalı komutan John of Luxembourg'un adamlarınca yakalandı. Charles ve sarayı onu kurtarmak ya da fidyeyle almak için bir girişimde bulunmadı; sonunda İngilizlere satıldı.",
+        "src": [
+          1,
+          8,
+          5,
+          0
+        ]
+      },
+      {
+        "text": "Beaurevoir kulesinde tutuldu ve oradan kaçmaya çalıştı. 23 Aralık 1430'da Rouen'e getirildi; yargılaması 9 Ocak 1431'de başladı. Kilise mahkemesi onu sapkınlık (History.com'a göre büyücülük) suçlamasıyla yargıladı ve suçlu buldu. 30 Mayıs 1431'de Rouen'in pazar yerinde, yaklaşık 19 yaşında yakılarak idam edildi.",
+        "src": [
+          5,
+          6,
+          4,
+          2
+        ]
+      },
+      {
+        "text": "Charles VII, 1450-1456 arasında yeniden bir soruşturma başlattı; 7 Temmuz 1456'da Paris'te bir hâkimler kurulu Rouen mahkemesinin kararını geçersiz saydı. EBSCO'ya göre aradan yıllar geçince yapılan bu yeniden yargılamada ilk dava derin kusurlu bulundu. Jeanne 16 Mayıs 1920'de aziz ilan edildi; bu, EBSCO'ya göre Vatikan ile Fransa arasında diplomatik bir dönüm noktasıydı.",
+        "src": [
+          5,
+          10,
+          0
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Biography.com – Joan of Arc",
+        "url": "https://www.biography.com/military-figures/joan-of-arc",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "EBSCO Research Starters – Joan of Arc",
+        "url": "https://www.ebsco.com/research-starters/biography/joan-arc",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Joan of Arc",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/joan-arc-0",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "National Geographic – Joan of Arc: savaşçı, sapkın, aziz, şehit",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/joan-of-arc-warrior-heretic-saint-martyr",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "History.com – Aziz Joan of Arc",
+        "url": "https://www.history.com/.amp/topics/middle-ages/saint-joan-of-arc",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Notre Dame Church Life Journal – Tanrı, vatan ve Joan of Arc",
+        "url": "https://churchlifejournal.nd.edu/articles/god-country-and-joan-of-arc/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "World History Encyclopedia – Joan of Arc zaman çizelgesi",
+        "url": "https://www.worldhistory.org/timeline/Joan_of_Arc/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Live Science – Joan of Arc: gerçekler ve biyografi",
+        "url": "https://livescience.com/38288-joan-of-arc.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Encyclopedia.com – Joan of Arc (kişiler)",
+        "url": "https://encyclopedia.com/people/history/french-history-biographies/joan-arc",
+        "quote": "know A from B",
+        "verified": true
+      },
+      {
+        "title": "Vatikan Şehir Devleti – Aziz Joan of Arc",
+        "url": "https://vaticanstate.va/en/state-and-government/general-informations/saint-of-the-day/1981-may-30-saint-joan-of-arc.html",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "EBSCO Research Starters – Joan of Arc'ın aziz ilan edilmesi",
+        "url": "https://www.ebsco.com/research-starters/history/canonization-joan-arc",
+        "quote": "",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "name": "Yıldırım Bayezid",
+    "group": "Tarihi asker",
+    "years": "1354 civarı – 1403",
+    "tagline": "Niğbolu'da Haçlıları yenen, Ankara'da Timur'a esir düşen \"Yıldırım\" padişah.",
+    "photo": "foto/Bayezid.jpg",
+    "tags": [
+      "tarihi asker",
+      "padişah",
+      "komutan"
+    ],
+    "paragraphs": [
+      {
+        "text": "Yıldırım Bayezid Osmanlı'nın dördüncü padişahıdır. Edirne'de doğdu (kaynaklar doğum yılını 1354 ya da 1360 civarı olarak veriyor); babası I. Murad (Hüdavendigâr), annesi Gülçiçek Hatun'du. TDV'ye göre 1386'da babasının Karamanoğlu Alaeddin Bey'e karşı seferine katıldı ve Frenk Yazısı Savaşı'ndaki cesareti ve atılganlığı nedeniyle \"Yıldırım\" lakabını aldı.",
+        "src": [
+          3,
+          8,
+          0
+        ]
+      },
+      {
+        "text": "I. Murad ağır yaralanınca büyük oğul olması ve üstün yeteneği nedeniyle yerine Bayezid'in geçmesini vasiyet etti; Bayezid de 1389'da, 29 yaşında tahta çıktı. TDV'ye göre devlet erkânının tavsiyesiyle, iç savaşa yol açmasın diye hayatta kalan tek kardeşi Yâkub'u öldürttü. Sırp Prensi Stefan Lazareviç, barış için geldiği Edirne'de kız kardeşi Olivera'yı Bayezid'e verdi ve Osmanlı-Sırp dostluğu kuruldu.",
+        "src": [
+          0,
+          2
+        ]
+      },
+      {
+        "text": "1389-1390'da Anadolu'ya geçip Aydın, Saruhan, Menteşe, Hamid ve Germiyan beyliklerini Osmanlı yönetimi altında topladı; Karamanoğulları'na karşı da sefer düzenledi ve Akçay Savaşı'nda Alaeddin Bey'i yendi. Tarih Substack'ın deyişiyle Anadolu Türk Birliği'ni ilk kez o kurdu.",
+        "src": [
+          4,
+          0,
+          5
+        ]
+      },
+      {
+        "text": "Bayezid İstanbul'u birkaç kez kuşattı; haberler.com'a göre kuşatmalar sırasında Boğaz'ın Anadolu yakasında Anadoluhisarı'nı yaptırdı. 1396'da, Macar Kralı Sigismund yönetimindeki Haçlı ordusu Niğbolu'yu kuşatınca, İstanbul kuşatmasını kaldırıp Niğbolu önüne geldi ve 25 Eylül 1396'da Haçlıları bozguna uğrattı. Bu zafer üzerine Mısır'daki Abbasi halifesi ona \"Sultân-ı İklîm-i Rûm\" diye hitap etti; OMÜ'deki makaleye göre Avrupalı devletler Osmanlıların Rumeli'de kalıcı olacağına inandı.",
+        "src": [
+          6,
+          0,
+          2,
+          4
+        ]
+      },
+      {
+        "text": "1402'de Timur'la Ankara'da, Çubuk ovasında savaştı (28 Temmuz 1402). Timur'un topraklarını elinden aldığı Celayirli Ahmet ve Karakoyunlu Kara Yülük Osman Bayezid'e sığındı; iki hükümdar arasında tehdit dolu mektuplar gidip geldi. Savaşta Karatatarlar'ın ve Anadolu beyliklerinin askerlerinin saf değiştirmesi Osmanlı ordusunun yenilmesine ve Bayezid'in esir düşmesine yol açtı. Bu, Osmanlı tarihinde bir padişahın savaşta esir düştüğü ilk ve son olaydır.",
+        "src": [
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "text": "Bayezid 8 Mart 1403'te Akşehir'de, Timur'un elinde esirken öldü; Biyografya, bazı iddialarda intihar ettiğinin söylendiğini ama bunun kesin olmadığını aktarır. Timur'un onu kafeste şehir şehir gezdirdiği anlatısı halk arasında yaygındır, ancak bir köşe yazarı bunun uydurma olduğunu yazar. Bayezid'in sağ gözünü Niğbolu'da kaybettiği de söylenir.",
+        "src": [
+          3,
+          7
+        ]
+      },
+      {
+        "text": "Ankara yenilgisinden sonra Timur Anadolu beylerinin topraklarını iade etti, Anadolu Türk Birliği parçalandı ve Osmanlı Devleti Bayezid'in oğulları arasında 11 yıl süren (1402-1413) bir taht mücadelesine, \"Fetret Devri\"ne (Fâsıla-i Saltanat) girdi.",
+        "src": [
+          5,
+          4,
+          1
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "TDV İslâm Ansiklopedisi – Bayezid I",
+        "url": "https://islamansiklopedisi.org.tr/bayezid-i",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi – Bayezid I (ilişkili maddeler)",
+        "url": "https://islamansiklopedisi.org.tr/bayezid-i/iliskili-maddeler",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "İslam ve İhsan – Yıldırım Beyazıt kimdir?",
+        "url": "https://www.islamveihsan.com/yildirim-beyazit-kimdir.html/amp",
+        "quote": "Sultân-ı İklîm-i Rûm",
+        "verified": true
+      },
+      {
+        "title": "Biyografya – Bayezid I",
+        "url": "https://www.biyografya.com/biyografi/7440?lang=en",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "OMÜ – Fetret Devrinde Osmanlı (1402-1413) (PDF)",
+        "url": "https://avys.omu.edu.tr/storage/app/public/tugba.kara/145429/FETRET_DEVRINDE_OSMANLI_1402-1413_FASILA.pdf",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Tarih Substack – 1402 Ankara Savaşı ve Fetret Devri",
+        "url": "https://tarih.substack.com/p/1402-ankara-savas-ve-fetret-devri",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Haberler.com – Hangi Osmanlı padişahı İstanbul'u kuşatmamıştır?",
+        "url": "https://www.haberler.com/haber/hangi-osmanli-padisahi-istanbulu-kusatmamistir-20408166-haberi/",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "Haber7 – Gaffar Yakınca: Bir kör, bir topal",
+        "url": "https://www.haber7.com/yazarlar/gaffar-yakinca/3647981-bir-kor-bir-topal",
+        "quote": "",
+        "verified": true
+      },
+      {
+        "title": "İslam ve İhsan – Yıldırım Beyazıt kimdir? (hayatı)",
+        "url": "https://www.islamveihsan.com/yildirim-beyazit-kimdir.html",
+        "quote": "",
+        "verified": true
+      }
+    ]
   }
 ]);
