@@ -489,7 +489,7 @@ window.PEOPLE = window.PEOPLE.concat([
       },
       {
         "title": "EBSCO Research Starters – Saladin",
-        "url": "https://ebsco.com/research-starters/biography/saladin",
+        "url": "https://www.ebsco.com/research-starters/biography/saladin",
         "quote": "conquered and unified warring factions",
         "verified": true
       },
@@ -2615,8 +2615,6 @@ window.PEOPLE = window.PEOPLE.concat([
     ]
   }
 ]);
-```[cite: 3]
-
-Eğer yine de yüklenmiyorsa sorun bu dosyada değil, `asker.js`'nin ana sayfada `window.PEOPLE` tanımlandıktan sonra çağrılma sırasındadır veya `foto/Atatürk.jpg` gibi Türkçe karakterli dosya yoludur.
+```[cite: 9]
 
 <FollowUp label="Since you're cleaning up your site's JS files, I can clean the next JS file every weekday at 8 AM to help you stay consistent. Would you like me to schedule that?" query="Yes, schedule clean the next JS file every weekday at 8 AM."/>
