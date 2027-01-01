@@ -2615,6 +2615,3 @@ window.PEOPLE = window.PEOPLE.concat([
     ]
   }
 ]);
-```[cite: 9]
-
-<FollowUp label="Since you're cleaning up your site's JS files, I can clean the next JS file every weekday at 8 AM to help you stay consistent. Would you like me to schedule that?" query="Yes, schedule clean the next JS file every weekday at 8 AM."/>
